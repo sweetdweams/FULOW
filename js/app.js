@@ -1209,6 +1209,94 @@ function matchdayDivider(matchdayKey, count) {
   ]);
 }
 
+function getMatchdayKey(match) {
+  return (match?.matchday !== undefined && match?.matchday !== null && String(match.matchday).trim() !== '')
+    ? String(match.matchday).trim()
+    : 'unknown';
+}
+
+function compareMatchdayKeys(keyA, keyB) {
+  if (keyA === 'unknown' && keyB === 'unknown') return 0;
+  if (keyA === 'unknown') return 1;
+  if (keyB === 'unknown') return -1;
+  const numA = Number(keyA);
+  const numB = Number(keyB);
+  const validA = !Number.isNaN(numA) && keyA !== '';
+  const validB = !Number.isNaN(numB) && keyB !== '';
+  if (validA && validB) return numA - numB;
+  if (validA) return -1;
+  if (validB) return 1;
+  return String(keyA).localeCompare(String(keyB));
+}
+
+function getLeagueModifier(match) {
+  const phase = String(match.phase || '').toLowerCase().replace(/[\s-]+/g, '_');
+  const leagueNumbers = String(match.league || '').match(/\d+(?:[.,]\d+)?/g) || [];
+  const numbers = leagueNumbers.map(value => Number(value.replace(',', '.'))).filter(Number.isFinite);
+  if (!numbers.length) return Number.MAX_SAFE_INTEGER;
+  if (phase.includes('relegation') && numbers.length > 1) {
+    return numbers.reduce((sum, value) => sum + value, 0) / numbers.length;
+  }
+  return numbers[0];
+}
+
+function getMatchClosenessScore(match) {
+  const modifier = getLeagueModifier(match);
+  const winChanceDifference = Math.abs(Number(match.probability_a) - Number(match.probability_b));
+  return modifier === Number.MAX_SAFE_INTEGER
+    ? Number.MAX_SAFE_INTEGER
+    : winChanceDifference / modifier;
+}
+
+function getRecordedMatchesCount(match, teamsById) {
+  return (
+    Number(teamsById[match.team_a?.id]?.matches_played || 0)
+    + Number(teamsById[match.team_b?.id]?.matches_played || 0)
+  );
+}
+
+/**
+ * Rank matches by closeness weighted by league tier, then tie-break by league,
+ * combined matches played, and match_id.
+ */
+function compareMatchesByRelevance(a, b, teamsById = {}) {
+  const scoreDifference = getMatchClosenessScore(a) - getMatchClosenessScore(b);
+  if (scoreDifference !== 0) return scoreDifference;
+  const leagueDifference = getLeagueModifier(a) - getLeagueModifier(b);
+  if (leagueDifference !== 0) return leagueDifference;
+  const recordedMatchDifference = getRecordedMatchesCount(a, teamsById) - getRecordedMatchesCount(b, teamsById);
+  if (recordedMatchDifference !== 0) return recordedMatchDifference;
+  return String(a.match_id || '').localeCompare(String(b.match_id || ''));
+}
+
+/**
+ * Select up to `limit` matches for the home page, ordered by matchday ascending
+ * and relevance within each matchday. Later matchdays are only included when
+ * earlier matchdays have fewer than `limit` matches combined.
+ */
+function selectHomeUpcomingMatches(matches, teamsById = {}, limit = 6) {
+  if (!Array.isArray(matches) || !matches.length || limit <= 0) return [];
+
+  const groups = new Map();
+  matches.forEach(match => {
+    const key = getMatchdayKey(match);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(match);
+  });
+
+  const sortedKeys = [...groups.keys()].sort(compareMatchdayKeys);
+  const selected = [];
+
+  for (const key of sortedKeys) {
+    const remaining = limit - selected.length;
+    if (remaining <= 0) break;
+    const ranked = [...groups.get(key)].sort((a, b) => compareMatchesByRelevance(a, b, teamsById));
+    selected.push(...ranked.slice(0, remaining));
+  }
+
+  return selected;
+}
+
 function renderPredictionGroups(container, matches, emptyMessage) {
   if (!container) return;
   if (!matches.length) {
@@ -1217,22 +1305,11 @@ function renderPredictionGroups(container, matches, emptyMessage) {
     return;
   }
 
-  const sorted = [...matches].sort((a, b) => {
-    const numA = Number(a.matchday);
-    const numB = Number(b.matchday);
-    const validA = !Number.isNaN(numA) && a.matchday !== '' && a.matchday !== null && a.matchday !== undefined;
-    const validB = !Number.isNaN(numB) && b.matchday !== '' && b.matchday !== null && b.matchday !== undefined;
-    if (validA && validB) return numA - numB;
-    if (validA) return -1;
-    if (validB) return 1;
-    return String(a.matchday || '').localeCompare(String(b.matchday || ''));
-  });
+  const sorted = [...matches].sort((a, b) => compareMatchdayKeys(getMatchdayKey(a), getMatchdayKey(b)));
 
   const matchdayGroups = new Map();
   sorted.forEach(match => {
-    const key = (match.matchday !== undefined && match.matchday !== null && String(match.matchday).trim() !== '')
-      ? String(match.matchday).trim()
-      : 'unknown';
+    const key = getMatchdayKey(match);
     if (!matchdayGroups.has(key)) matchdayGroups.set(key, []);
     matchdayGroups.get(key).push(match);
   });
@@ -1320,42 +1397,13 @@ async function home() {
   // Hero match selection: rank closeness by league, then use the tie-breakers.
   let heroMatch = null;
   if (predictions.predictions?.length) {
-    const leagueModifier = match => {
-      const phase = String(match.phase || '').toLowerCase().replace(/[\s-]+/g, '_');
-      const leagueNumbers = String(match.league || '').match(/\d+(?:[.,]\d+)?/g) || [];
-      const numbers = leagueNumbers.map(value => Number(value.replace(',', '.'))).filter(Number.isFinite);
-      if (!numbers.length) return Number.MAX_SAFE_INTEGER;
-      if (phase.includes('relegation') && numbers.length > 1) {
-        return numbers.reduce((sum, value) => sum + value, 0) / numbers.length;
-      }
-      return numbers[0];
-    };
-    const matchScore = match => {
-      const modifier = leagueModifier(match);
-      const winChanceDifference = Math.abs(Number(match.probability_a) - Number(match.probability_b));
-      return modifier === Number.MAX_SAFE_INTEGER
-        ? Number.MAX_SAFE_INTEGER
-        : winChanceDifference / modifier;
-    };
-    const recordedMatches = match => (
-      Number(teamsById[match.team_a?.id]?.matches_played || 0)
-      + Number(teamsById[match.team_b?.id]?.matches_played || 0)
-    );
-    const sortedByScore = [...predictions.predictions].sort((a, b) => {
-      const scoreDifference = matchScore(a) - matchScore(b);
-      if (scoreDifference !== 0) return scoreDifference;
-      const leagueDifference = leagueModifier(a) - leagueModifier(b);
-      if (leagueDifference !== 0) return leagueDifference;
-      const recordedMatchDifference = recordedMatches(a) - recordedMatches(b);
-      if (recordedMatchDifference !== 0) return recordedMatchDifference;
-      return String(a.match_id || '').localeCompare(String(b.match_id || ''));
-    });
+    const sortedByScore = [...predictions.predictions].sort((a, b) => compareMatchesByRelevance(a, b, teamsById));
     heroMatch = sortedByScore[0];
     const heroContainer = document.querySelector('#hero-match-card-container');
     if (heroContainer) replaceChildren(heroContainer, [heroMatchCard(heroMatch)]);
   }
 
-  // Upcoming matches (all available cards, excluding featured hero match)
+  // Upcoming matches (max 6 cards across matchdays, excluding featured hero match)
   const homePreds = document.querySelector('#home-predictions');
   if (homePreds) {
     const isHeroMatch = match => Boolean(
@@ -1366,7 +1414,8 @@ async function home() {
       )
     );
     const nonHeroMatches = (predictions.predictions || []).filter(match => !isHeroMatch(match));
-    renderPredictionGroups(homePreds, nonHeroMatches, 'Vorhersagen des nächsten Spieltags noch Ausstehend.');
+    const selectedHomeMatches = selectHomeUpcomingMatches(nonHeroMatches, teamsById, 6);
+    renderPredictionGroups(homePreds, selectedHomeMatches, 'Vorhersagen des nächsten Spieltags noch Ausstehend.');
   }
 
   // League Overview aggregation
