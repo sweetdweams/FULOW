@@ -2139,6 +2139,39 @@ h2 {
   padding: 0;
 }
 
+.metric-note-collapsible {
+  display: block;
+  margin-top: 1.25rem;
+}
+
+.metric-note-collapsible summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.metric-note-collapsible summary::-webkit-details-marker {
+  display: none;
+}
+
+.metric-note-collapsible summary::after {
+  content: '+';
+  font-weight: 700;
+  color: var(--color-teal);
+  flex-shrink: 0;
+}
+
+.metric-note-collapsible[open] summary::after {
+  content: '−';
+}
+
+.metric-note-collapsible[open] .metric-list {
+  margin-top: 0.75rem;
+}
+
 .note-spaced {
   margin-top: 1.5rem;
 }
@@ -3077,9 +3110,10 @@ body[data-page='performance'] #performance-summary .performance-value-period,
 body[data-page='performance'] #performance-summary .performance-card-period .performance-value,
 body[data-page='performance'] #performance-summary .performance-card[data-metric='period'] .performance-value,
 body[data-page='performance'] #performance-summary .performance-card:last-child .performance-value {
-  font-size: clamp(1.95rem, 1.35vw, 1.35rem);
+  font-size: clamp(1.9rem, 1.4vw, 1.35rem);
   font-weight: 700;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: break-word;
   letter-spacing: -0.01em;
 }
 

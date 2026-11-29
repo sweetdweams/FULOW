@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.10.1 */
+/* Webseite version = 1.2.11 */
 
 const { page } = document.body.dataset;
 const ROOT = page === 'home' ? '' : '../';
@@ -33,7 +33,14 @@ const formatPercentage = value => {
   return `${percentage.toFixed(2)}%`;
 };
 const probabilityPercent = formatPercentage;
-const dateLabel = value => value || 'Datum nicht veröffentlicht';
+const dateLabel = value => value || 'Kein Datum hinterlegt';
+const periodDateLabel = value => {
+  if (typeof value !== 'string') return dateLabel(value);
+  const trimmed = value.trim();
+  if (!trimmed) return dateLabel(value);
+  const withoutTime = trimmed.replace(/(?:\s+|T)\d{1,2}:\d{2}(?::\d{2})?.*$/, '').trim();
+  return withoutTime || dateLabel(value);
+};
 const technicalDateLabel = value => {
   if (typeof value !== 'string') return dateLabel(value);
   const timestamp = new Date(value);
@@ -287,7 +294,7 @@ function renderTrendBadge(trend) {
   const formSign = formDiff > 0 ? '+' : '';
   const perfNode = element('small', {
     className: 'trend-performance',
-    text: `performance: ${formSign}${formDiff}`,
+    text: `durch performance: ${formSign}${formDiff}`,
     attributes: {
       title: `Form-Einfluss: ${formSign}${formDiff} Plätze (Rang ${trend.cRank} statt Basis-Rang ${trend.cBaseRank})`
     }
@@ -880,7 +887,7 @@ function weightsHistoryChart(history) {
 
       SIGNALS.forEach(s => {
         const val = Number(weightsObj[s.id]);
-        const percentStr = Number.isFinite(val) ? `${(val * 100).toFixed(1)}%` : '-';
+        const percentStr = Number.isFinite(val) ? `${(val * 100).toFixed(2)}%` : '-';
         const delta = Number.isFinite(val) ? (val - 0.25) * 100 : 0;
         const deltaStr = delta >= 0.05
           ? `+${delta.toFixed(1)}% vs. Start`
@@ -905,7 +912,7 @@ function weightsHistoryChart(history) {
       COMPARISON_SYSTEMS.forEach(sys => {
         const weightsObj = getSystemWeights(latestPoint, sys.id);
         const val = Number(weightsObj[activeSigObj.id]);
-        const percentStr = Number.isFinite(val) ? `${(val * 100).toFixed(1)}%` : '-';
+        const percentStr = Number.isFinite(val) ? `${(val * 100).toFixed(2)}%` : '-';
         const delta = Number.isFinite(val) ? (val - 0.25) * 100 : 0;
         const deltaStr = delta >= 0.05
           ? `+${delta.toFixed(1)}% vs. Start`
@@ -1202,6 +1209,49 @@ function matchdayDivider(matchdayKey, count) {
   ]);
 }
 
+function renderPredictionGroups(container, matches, emptyMessage) {
+  if (!container) return;
+  if (!matches.length) {
+    container.classList.remove('has-multiple-matchdays');
+    replaceChildren(container, [emptyState(emptyMessage)]);
+    return;
+  }
+
+  const sorted = [...matches].sort((a, b) => {
+    const numA = Number(a.matchday);
+    const numB = Number(b.matchday);
+    const validA = !Number.isNaN(numA) && a.matchday !== '' && a.matchday !== null && a.matchday !== undefined;
+    const validB = !Number.isNaN(numB) && b.matchday !== '' && b.matchday !== null && b.matchday !== undefined;
+    if (validA && validB) return numA - numB;
+    if (validA) return -1;
+    if (validB) return 1;
+    return String(a.matchday || '').localeCompare(String(b.matchday || ''));
+  });
+
+  const matchdayGroups = new Map();
+  sorted.forEach(match => {
+    const key = (match.matchday !== undefined && match.matchday !== null && String(match.matchday).trim() !== '')
+      ? String(match.matchday).trim()
+      : 'unknown';
+    if (!matchdayGroups.has(key)) matchdayGroups.set(key, []);
+    matchdayGroups.get(key).push(match);
+  });
+
+  const hasMultipleMatchdays = matchdayGroups.size > 1;
+  container.classList.toggle('has-multiple-matchdays', hasMultipleMatchdays);
+
+  if (hasMultipleMatchdays) {
+    const children = [];
+    matchdayGroups.forEach((groupMatches, key) => {
+      children.push(matchdayDivider(key, groupMatches.length));
+      groupMatches.forEach(match => children.push(card(match)));
+    });
+    replaceChildren(container, children);
+  } else {
+    replaceChildren(container, sorted.map(card));
+  }
+}
+
 function card(match) {
   const probA = probabilityPercent(match.probability_a);
   const probB = probabilityPercent(match.probability_b);
@@ -1305,7 +1355,7 @@ async function home() {
     if (heroContainer) replaceChildren(heroContainer, [heroMatchCard(heroMatch)]);
   }
 
-  // Upcoming matches (3 to 6 cards, excluding featured hero match)
+  // Upcoming matches (all available cards, excluding featured hero match)
   const homePreds = document.querySelector('#home-predictions');
   if (homePreds) {
     const isHeroMatch = match => Boolean(
@@ -1316,48 +1366,7 @@ async function home() {
       )
     );
     const nonHeroMatches = (predictions.predictions || []).filter(match => !isHeroMatch(match));
-
-    const sortedPredictions = [...nonHeroMatches].sort((a, b) => {
-      const numA = Number(a.matchday);
-      const numB = Number(b.matchday);
-      const validA = !Number.isNaN(numA) && a.matchday !== '' && a.matchday !== null && a.matchday !== undefined;
-      const validB = !Number.isNaN(numB) && b.matchday !== '' && b.matchday !== null && b.matchday !== undefined;
-      if (validA && validB) return numA - numB;
-      if (validA) return -1;
-      if (validB) return 1;
-      return String(a.matchday || '').localeCompare(String(b.matchday || ''));
-    });
-
-    const list = sortedPredictions.slice(0, 6);
-
-    if (!list.length) {
-      replaceChildren(homePreds, [emptyState('Vorhersagen des nächsten Spieltags noch Ausstehend.')]);
-    } else {
-      const matchdayGroups = new Map();
-      list.forEach(match => {
-        const key = (match.matchday !== undefined && match.matchday !== null && String(match.matchday).trim() !== '')
-          ? String(match.matchday).trim()
-          : 'unknown';
-        if (!matchdayGroups.has(key)) {
-          matchdayGroups.set(key, []);
-        }
-        matchdayGroups.get(key).push(match);
-      });
-
-      const hasMultipleMatchdays = matchdayGroups.size > 1;
-      homePreds.classList.toggle('has-multiple-matchdays', hasMultipleMatchdays);
-
-      if (hasMultipleMatchdays) {
-        const children = [];
-        matchdayGroups.forEach((matches, key) => {
-          children.push(matchdayDivider(key, matches.length));
-          matches.forEach(match => children.push(card(match)));
-        });
-        replaceChildren(homePreds, children);
-      } else {
-        replaceChildren(homePreds, list.map(card));
-      }
-    }
+    renderPredictionGroups(homePreds, nonHeroMatches, 'Vorhersagen des nächsten Spieltags noch Ausstehend.');
   }
 
   // League Overview aggregation
@@ -1422,7 +1431,7 @@ async function home() {
       element('div', { className: 'performance-overview' }, [
         element('div', { className: 'performance-period' }, [
           element('span', { className: 'eyebrow', text: `SAISON ${performanceSeason}` }),
-          element('strong', { text: `${dateLabel(performance.evaluation_start)} - ${dateLabel(performance.evaluation_end)}` }),
+          element('strong', { text: `${periodDateLabel(performance.evaluation_start)} - ${periodDateLabel(performance.evaluation_end)}` }),
           element('small', { className: 'muted', text: `${performance.predictions || 0} ausgewertete Spiele` })
         ]),
         element('div', { className: 'performance-metrics' }, [
@@ -1491,7 +1500,7 @@ async function predictionsPage() {
       const el = document.querySelector(`#${id}`);
       return !el || !el.value || el.value === item[key];
     }));
-    if (list)     replaceChildren(list, filtered.length ? filtered.map(card) : [emptyState('Keine Vorhersagen entsprechen diesen Filtern.')]);
+    renderPredictionGroups(list, filtered, 'Keine Vorhersagen entsprechen diesen Filtern.');
   };
   fields.forEach(([id]) => document.querySelector(`#${id}`)?.addEventListener('change', render));
   render();
@@ -2875,7 +2884,29 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
 }
 
 function resultsPanel(team, predictionHistory) {
-  const rows = predictionHistory.filter(row => row.team_a_id === team.id || row.team_b_id === team.id).slice(-10).reverse();
+  const isWildcardMatch = row => {
+    return String(row.matchday) === '0'
+      || String(row.phase || '').toLowerCase().includes('wildcard')
+      || String(row.rating_source || '').toLowerCase().includes('wildcard')
+      || String(row.league || '').toLowerCase().includes('wildcard');
+  };
+  const teamRows = (predictionHistory || []).filter(row =>
+    (row.team_a_id === team.id || row.team_b_id === team.id) &&
+    !isWildcardMatch(row)
+  );
+  const seenMatches = new Set();
+  const dedupedRows = [];
+  for (let i = teamRows.length - 1; i >= 0; i--) {
+    const row = teamRows[i];
+    const opponentId = row.team_a_id === team.id ? row.team_b_id : row.team_a_id;
+    const matchKey = `${row.season || ''}|${row.matchday || ''}|${opponentId}`;
+    if (!seenMatches.has(matchKey)) {
+      seenMatches.add(matchKey);
+      dedupedRows.push(row);
+      if (dedupedRows.length >= 10) break;
+    }
+  }
+  const rows = dedupedRows;
   if (!rows.length) return emptyState('Für dieses Team sind keine öffentlichen Spielergebnisse verfügbar.');
   const items = rows.map(row => {
     const isTeamA = row.team_a_id === team.id;
@@ -3133,7 +3164,7 @@ async function performancePage() {
         ['Brier Score', Number(period.brier_score).toFixed(3), 'brier-score'],
         ['Calibration Error', Number(period.calibration_error).toFixed(3), 'calibration-error'],
         ['Vorhersagen', period.predictions, 'predictions'],
-        ['Auswertungszeitraum', `${dateLabel(period.evaluation_start)} - ${dateLabel(period.evaluation_end)}`, 'period']
+        ['Auswertungszeitraum', `${periodDateLabel(period.evaluation_start)} - ${periodDateLabel(period.evaluation_end)}`, 'period']
       ];
       replaceChildren(
         target,

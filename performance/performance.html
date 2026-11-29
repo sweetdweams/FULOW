@@ -2,9 +2,9 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta name="application-version" content="1.2.10.1" />
-    <meta name="engine-version" content="1.1.5-stable" />
-    <meta name="dataset-updated" content="2026-11-26" />
+    <meta name="application-version" content="1.2.11" />
+    <meta name="engine-version" content="1.2.0-stable" />
+    <meta name="dataset-updated" content="2026-11-29" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script
       src="../js/site-metadata.js"
@@ -103,6 +103,29 @@
         <p class="loading">Loading public performance...</p>
       </section>
 
+      <details class="info-note metric-note metric-note-collapsible">
+        <summary><strong>Kurze Erläuterung der Metriken</strong></summary>
+        <ul class="metric-list">
+          <li>
+            <strong>Accuracy:</strong> Prozentsatz der Spiele, bei denen der
+            vorhergesagte Gewinner tatsächlich gewonnen hat.
+          </li>
+          <li>
+            <strong>Log Loss:</strong> Bestraft sichere, falsche Vorhersagen
+            (niedriger ist besser, optimal ~0.500-0.600).
+          </li>
+          <li>
+            <strong>Brier Score:</strong> Mittlere quadratische Differenz
+            zwischen Wahrscheinlichkeit und tatsächlichem Ergebnis (0 =
+            perfekt, niedriger ist besser).
+          </li>
+          <li>
+            <strong>Calibration Error:</strong> Misst, ob eine 70%ige
+            Vorhersage in der Praxis 70% der Zeit gewinnt.
+          </li>
+        </ul>
+      </details>
+
       <section
         class="history-panel analytics-history-panel"
         aria-labelledby="history-chart-title"
@@ -152,31 +175,6 @@
           <span class="loading">Wird geladen...</span>
         </div>
       </section>
-
-      <div class="info-note metric-note">
-        <div>
-          <strong>Kurze Erläuterung der Metriken:</strong>
-          <ul class="metric-list">
-            <li>
-              <strong>Accuracy:</strong> Prozentsatz der Spiele, bei denen der
-              vorhergesagte Gewinner tatsächlich gewonnen hat.
-            </li>
-            <li>
-              <strong>Log Loss:</strong> Bestraft sichere, falsche Vorhersagen
-              (niedriger ist besser, optimal ~0.500-0.600).
-            </li>
-            <li>
-              <strong>Brier Score:</strong> Mittlere quadratische Differenz
-              zwischen Wahrscheinlichkeit und tatsächlichem Ergebnis (0 =
-              perfekt, niedriger ist besser).
-            </li>
-            <li>
-              <strong>Calibration Error:</strong> Misst, ob eine 70%ige
-              Vorhersage in der Praxis 70% der Zeit gewinnt.
-            </li>
-          </ul>
-        </div>
-      </div>
     </main>
 
     <footer class="site-footer-rich">
