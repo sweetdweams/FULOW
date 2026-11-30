@@ -1,3 +1,7 @@
+# 1.2.12 -- 30.11.2026
+- Behoben: "Upcoming Matches" auf der Startseite hat alle Matches angezeigt
+- Matchdatum kann nun direkt auf der Webseite geändert werden.
+
 # 1.2.11 -- 29.11.2026
 - Datenaktualisierung und Datenkorrekturen
 - Engineversion geändert: 1.1.5-stable → 1.2.0-stable

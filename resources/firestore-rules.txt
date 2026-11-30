@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /match_dates/{matchId} {
+      allow read: if true;
+      allow create, update: if matchId.matches('^[A-Za-z0-9_-]{1,32}$')
+        && request.resource.data.keys().hasOnly(['date', 'updated_at'])
+        && request.resource.data.date is string
+        && request.resource.data.date.matches('^\\d{4}-\\d{2}-\\d{2}$')
+        && request.resource.data.updated_at is string
+        && request.resource.data.updated_at.size() <= 40;
+      allow delete: if matchId.matches('^[A-Za-z0-9_-]{1,32}$');
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

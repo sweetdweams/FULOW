@@ -1,4 +1,5 @@
-/* Webseite version = 1.2.11 */
+/* Webseite version = 1.2.12 */
+import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
 const ROOT = page === 'home' ? '' : '../';
@@ -15,6 +16,338 @@ const DATA = {
 };
 
 const cache = {};
+let matchDateOverrides = {};
+let matchDateLoadPromise = null;
+
+const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const GERMAN_DATE_RE = /^(\d{2})\.(\d{2})\.(\d{4})$/;
+const MATCH_ID_RE = /^[A-Za-z0-9_-]{1,32}$/;
+
+function isValidIsoDate(value) {
+  if (typeof value !== 'string' || !ISO_DATE_RE.test(value)) return false;
+  const [year, month, day] = value.split('-').map(Number);
+  const dt = new Date(Date.UTC(year, month - 1, day));
+  return dt.getUTCFullYear() === year && dt.getUTCMonth() === month - 1 && dt.getUTCDate() === day;
+}
+
+function stripDateTime(value) {
+  if (typeof value !== 'string') return '';
+  return value.trim().replace(/(?:\s+|T)\d{1,2}:\d{2}(?::\d{2})?.*$/, '').trim();
+}
+
+function toIsoDate(value) {
+  const cleaned = stripDateTime(value);
+  if (!cleaned) return '';
+  if (isValidIsoDate(cleaned)) return cleaned;
+  const match = cleaned.match(GERMAN_DATE_RE);
+  if (match) {
+    const iso = `${match[3]}-${match[2]}-${match[1]}`;
+    return isValidIsoDate(iso) ? iso : '';
+  }
+  return '';
+}
+
+function formatGermanDate(value) {
+  const iso = toIsoDate(value);
+  if (iso) {
+    const [year, month, day] = iso.split('-');
+    return `${day}.${month}.${year}`;
+  }
+  return dateLabel(value);
+}
+
+function firestoreCollectionUrl() {
+  return `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(FIREBASE_CONFIG.projectId)}/databases/(default)/documents/match_dates`;
+}
+
+async function loadMatchDateOverrides(force = false) {
+  if (!isFirebaseConfigured()) {
+    matchDateOverrides = {};
+    return matchDateOverrides;
+  }
+  if (matchDateLoadPromise && !force) return matchDateLoadPromise;
+
+  matchDateLoadPromise = (async () => {
+    try {
+      const url = `${firestoreCollectionUrl()}?pageSize=500&key=${encodeURIComponent(FIREBASE_CONFIG.apiKey)}`;
+      const response = await fetch(url, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`Firestore HTTP ${response.status}`);
+      const payload = await response.json();
+      const next = {};
+      for (const doc of payload.documents || []) {
+        const matchId = typeof doc.name === 'string' ? doc.name.split('/').pop() : '';
+        const dateVal = doc.fields?.date?.stringValue;
+        if (MATCH_ID_RE.test(matchId) && isValidIsoDate(dateVal)) {
+          next[matchId] = { date: dateVal, confirmed: true };
+        }
+      }
+      matchDateOverrides = next;
+    } catch (error) {
+      console.warn('Match-Daten aus Firestore konnten nicht geladen werden:', error);
+    }
+    return matchDateOverrides;
+  })();
+
+  return matchDateLoadPromise;
+}
+
+async function saveMatchDateOverride(matchId, isoDate) {
+  if (!isFirebaseConfigured()) {
+    throw new Error('Firebase ist noch nicht konfiguriert (js/firebase-config.js).');
+  }
+  if (!MATCH_ID_RE.test(String(matchId || ''))) {
+    throw new Error('Ungültige Match-ID.');
+  }
+  if (!isValidIsoDate(isoDate)) {
+    throw new Error('Bitte ein gültiges Datum wählen.');
+  }
+
+  const url = `${firestoreCollectionUrl()}/${encodeURIComponent(matchId)}?key=${encodeURIComponent(FIREBASE_CONFIG.apiKey)}`;
+  const response = await fetch(url, {
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      fields: {
+        date: { stringValue: isoDate },
+        updated_at: { stringValue: new Date().toISOString() }
+      }
+    })
+  });
+  if (!response.ok) {
+    throw new Error(`Speichern fehlgeschlagen (HTTP ${response.status}).`);
+  }
+  matchDateOverrides = {
+    ...matchDateOverrides,
+    [matchId]: { date: isoDate, confirmed: true }
+  };
+  document.dispatchEvent(new CustomEvent('fulow:match-dates-updated', { detail: { matchId } }));
+}
+
+async function deleteMatchDateOverride(matchId) {
+  if (!isFirebaseConfigured()) {
+    throw new Error('Firebase ist noch nicht konfiguriert (js/firebase-config.js).');
+  }
+  if (!MATCH_ID_RE.test(String(matchId || ''))) {
+    throw new Error('Ungültige Match-ID.');
+  }
+
+  const url = `${firestoreCollectionUrl()}/${encodeURIComponent(matchId)}?key=${encodeURIComponent(FIREBASE_CONFIG.apiKey)}`;
+  const response = await fetch(url, { method: 'DELETE' });
+  if (!response.ok && response.status !== 404) {
+    throw new Error(`Zurücksetzen fehlgeschlagen (HTTP ${response.status}).`);
+  }
+  const next = { ...matchDateOverrides };
+  delete next[matchId];
+  matchDateOverrides = next;
+  document.dispatchEvent(new CustomEvent('fulow:match-dates-updated', { detail: { matchId } }));
+}
+
+function resolveMatchDateInfo(match) {
+  const matchId = match?.match_id ? String(match.match_id) : '';
+  const override = matchId ? matchDateOverrides[matchId] : null;
+  if (override && isValidIsoDate(override.date)) {
+    return {
+      isoDate: override.date,
+      displayDate: formatGermanDate(override.date),
+      status: 'confirmed',
+      label: 'Bestätigt',
+      hasOverride: true
+    };
+  }
+  const rawDate = typeof match?.date === 'string' ? match.date.trim() : '';
+  if (rawDate) {
+    return {
+      isoDate: toIsoDate(rawDate),
+      displayDate: formatGermanDate(rawDate),
+      status: 'general',
+      label: 'Standard',
+      hasOverride: false
+    };
+  }
+  return {
+    isoDate: '',
+    displayDate: 'Kein Datum hinterlegt',
+    status: 'none',
+    label: '',
+    hasOverride: false
+  };
+}
+
+function pencilIconSvg() {
+  return svgElement('svg', {
+    className: 'match-date-pencil-icon',
+    attributes: {
+      viewBox: '0 0 16 16',
+      width: '13',
+      height: '13',
+      fill: 'none',
+      stroke: 'currentColor',
+      'stroke-width': '1.6',
+      'stroke-linecap': 'round',
+      'stroke-linejoin': 'round',
+      'aria-hidden': 'true'
+    }
+  }, [
+    svgElement('path', { attributes: { d: 'M11.5 2.5a1.4 1.4 0 0 1 2 2L5 13l-3 .75L2.75 10.75Z' } }),
+    svgElement('path', { attributes: { d: 'M9.75 4.25l2 2' } })
+  ]);
+}
+
+function editableMatchDate(match) {
+  const matchId = match?.match_id ? String(match.match_id) : '';
+  if (!MATCH_ID_RE.test(matchId)) {
+    return element('span', { text: dateLabel(match?.date) });
+  }
+
+  const container = element('div', { className: 'match-date-control' });
+  let isEditing = false;
+  let isSaving = false;
+  let feedbackMsg = '';
+
+  const renderControl = () => {
+    const info = resolveMatchDateInfo(match);
+    if (!isEditing) {
+      const editBtn = element('button', {
+        className: 'match-date-edit-btn',
+        attributes: {
+          type: 'button',
+          'aria-label': 'Match-Datum bearbeiten',
+          title: 'Match-Datum bearbeiten'
+        },
+        events: {
+          click: () => {
+            isEditing = true;
+            feedbackMsg = '';
+            renderControl();
+          }
+        }
+      }, [pencilIconSvg()]);
+
+      const dateSpan = element('span', {
+        className: `match-date-text${info.status === 'none' ? ' is-empty' : ''}`,
+        text: info.displayDate
+      });
+
+      const badge = info.status !== 'none'
+        ? element('span', {
+          className: `date-status-badge ${info.status}`,
+          text: info.label,
+          attributes: {
+            title: info.status === 'confirmed'
+              ? 'Bestätigtes Datum'
+              : 'Unbestätigtes Datum (Standard-Spieltag)'
+          }
+        })
+        : null;
+
+      replaceChildren(container, [editBtn, dateSpan, badge].filter(Boolean));
+      return;
+    }
+
+    const input = element('input', {
+      className: 'match-date-input',
+      attributes: {
+        type: 'date',
+        value: info.isoDate,
+        'aria-label': 'Neues Match-Datum wählen'
+      }
+    });
+
+    const saveBtn = element('button', {
+      className: 'match-date-action-btn is-primary',
+      text: isSaving ? 'Speichert...' : 'Speichern',
+      attributes: { type: 'button', ...(isSaving ? { disabled: 'true' } : {}) },
+      events: {
+        click: async () => {
+          if (isSaving) return;
+          const nextIso = input.value;
+          if (!isValidIsoDate(nextIso)) {
+            feedbackMsg = 'Bitte ein gültiges Datum wählen.';
+            renderControl();
+            return;
+          }
+          isSaving = true;
+          feedbackMsg = '';
+          renderControl();
+          try {
+            await saveMatchDateOverride(matchId, nextIso);
+            isEditing = false;
+          } catch (error) {
+            feedbackMsg = error.message || 'Fehler beim Speichern.';
+          } finally {
+            isSaving = false;
+            renderControl();
+          }
+        }
+      }
+    });
+
+    const cancelBtn = element('button', {
+      className: 'match-date-action-btn',
+      text: 'Abbrechen',
+      attributes: { type: 'button', ...(isSaving ? { disabled: 'true' } : {}) },
+      events: {
+        click: () => {
+          isEditing = false;
+          feedbackMsg = '';
+          renderControl();
+        }
+      }
+    });
+
+    const resetBtn = info.hasOverride
+      ? element('button', {
+        className: 'match-date-action-btn is-danger',
+        text: 'Zurücksetzen',
+        attributes: { type: 'button', ...(isSaving ? { disabled: 'true' } : {}) },
+        events: {
+          click: async () => {
+            if (isSaving) return;
+            isSaving = true;
+            feedbackMsg = '';
+            renderControl();
+            try {
+              await deleteMatchDateOverride(matchId);
+              isEditing = false;
+            } catch (error) {
+              feedbackMsg = error.message || 'Fehler beim Zurücksetzen.';
+            } finally {
+              isSaving = false;
+              renderControl();
+            }
+          }
+        }
+      })
+      : null;
+
+    const feedback = feedbackMsg
+      ? element('span', { className: 'match-date-feedback', text: feedbackMsg })
+      : null;
+
+    const editor = element('div', { className: 'match-date-editor' }, [
+      input,
+      element('div', { className: 'match-date-editor-actions' }, [saveBtn, cancelBtn, resetBtn].filter(Boolean)),
+      feedback
+    ].filter(Boolean));
+
+    replaceChildren(container, [editor]);
+    input.focus();
+  };
+
+  const onExternalUpdate = event => {
+    if (!container.isConnected) {
+      document.removeEventListener('fulow:match-dates-updated', onExternalUpdate);
+      return;
+    }
+    if (event.detail?.matchId === matchId && !isEditing) {
+      renderControl();
+    }
+  };
+  document.addEventListener('fulow:match-dates-updated', onExternalUpdate);
+
+  renderControl();
+  return container;
+}
 
 async function load(name) {
   if (!cache[name]) {
@@ -33,7 +366,7 @@ const formatPercentage = value => {
   return `${percentage.toFixed(2)}%`;
 };
 const probabilityPercent = formatPercentage;
-const dateLabel = value => value || 'Kein Datum hinterlegt';
+const dateLabel = value => stripDateTime(value) || 'Kein Datum hinterlegt';
 const periodDateLabel = value => {
   if (typeof value !== 'string') return dateLabel(value);
   const trimmed = value.trim();
@@ -448,7 +781,7 @@ function heroMatchCard(match) {
   return element('article', { className: 'featured-match-card' }, [
     element('div', { className: 'featured-card-top-title', text: 'HERVORGEHOBENES SPIEL' }),
     element('div', { className: 'featured-match-header' }, [
-      element('span', { text: dateLabel(match.date) }),
+      editableMatchDate(match),
       element('span', { text: `${match.league || 'Liga'} · Matchday ${match.id || match.matchday || '-'} · ${match.phase || 'Phase'}` })
     ]),
     element('div', { className: 'featured-match-teams' }, [
@@ -1347,7 +1680,7 @@ function card(match) {
 
   return element('article', { className: 'prediction-card', attributes: { 'data-matchday': String(match.matchday ?? '') } }, [
     element('div', { className: 'prediction-meta' }, [
-      element('span', { text: dateLabel(match.date) }),
+      editableMatchDate(match),
       element('span', { className: 'prediction-meta-right' }, [
         element('span', { text: `${match.league || 'Liga'} · ` }),
         element('span', { className: 'prediction-matchday-tag', text: matchdayStr })
@@ -1385,7 +1718,8 @@ async function home() {
     load('teams'),
     load('performance'),
     load('predictionHistory').catch(() => ({ history: [] })),
-    load('ratingHistory').catch(() => ({ history: [] }))
+    load('ratingHistory').catch(() => ({ history: [] })),
+    loadMatchDateOverrides()
   ]);
 
   const homeUpdated = document.querySelector('#home-updated');
@@ -1537,7 +1871,10 @@ async function home() {
 }
 
 async function predictionsPage() {
-  const data = await load('predictions');
+  const [data] = await Promise.all([
+    load('predictions'),
+    loadMatchDateOverrides()
+  ]);
   const list = document.querySelector('#prediction-list');
   const fields = [['prediction-league', 'league']];
   fields.forEach(([id, key]) => {

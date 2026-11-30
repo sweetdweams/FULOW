@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T18:09:52+00:00",
+  "generated_at": "2026-11-30T16:58:08+00:00",
   "matchday": 7,
   "predictions": [
     {
       "match_id": "M408",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -17,13 +17,13 @@
         "id": "T064",
         "name": "UEBertrieben gutaussehend"
       },
-      "probability_a": 0.362761,
-      "probability_b": 0.637239,
-      "confidence": 0.659137
+      "probability_a": 0.325589,
+      "probability_b": 0.674411,
+      "confidence": 0.701659
     },
     {
       "match_id": "M409",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -36,13 +36,13 @@
         "id": "T057",
         "name": "T\u00dc Wyvern"
       },
-      "probability_a": 0.74608,
-      "probability_b": 0.25392,
-      "confidence": 0.76691
+      "probability_a": 0.756438,
+      "probability_b": 0.243562,
+      "confidence": 0.744
     },
     {
       "match_id": "M410",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -55,13 +55,13 @@
         "id": "T040",
         "name": "DG Elysium"
       },
-      "probability_a": 0.765858,
-      "probability_b": 0.234142,
-      "confidence": 0.753935
+      "probability_a": 0.739601,
+      "probability_b": 0.260399,
+      "confidence": 0.740411
     },
     {
       "match_id": "M411",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -74,13 +74,13 @@
         "id": "T049",
         "name": "HSK Centauri"
       },
-      "probability_a": 0.948951,
-      "probability_b": 0.051049,
-      "confidence": 0.83409
+      "probability_a": 0.943165,
+      "probability_b": 0.056835,
+      "confidence": 0.830783
     },
     {
       "match_id": "M412",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -93,13 +93,13 @@
         "id": "T062",
         "name": "HGI Amber"
       },
-      "probability_a": 0.914244,
-      "probability_b": 0.085756,
-      "confidence": 0.840577
+      "probability_a": 0.890529,
+      "probability_b": 0.109471,
+      "confidence": 0.807983
     },
     {
       "match_id": "M447",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -112,13 +112,13 @@
         "id": "T050",
         "name": "DG Athena"
       },
-      "probability_a": 0.684261,
-      "probability_b": 0.315739,
-      "confidence": 0.741862
+      "probability_a": 0.602965,
+      "probability_b": 0.397035,
+      "confidence": 0.666156
     },
     {
       "match_id": "M448",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -131,13 +131,13 @@
         "id": "T066",
         "name": "clUEHless"
       },
-      "probability_a": 0.710076,
-      "probability_b": 0.289924,
-      "confidence": 0.728022
+      "probability_a": 0.709985,
+      "probability_b": 0.290015,
+      "confidence": 0.727604
     },
     {
       "match_id": "M449",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -150,13 +150,13 @@
         "id": "T069",
         "name": "KIT SC Holy Inting Gamblers"
       },
-      "probability_a": 0.194718,
-      "probability_b": 0.805282,
-      "confidence": 0.773888
+      "probability_a": 0.19827,
+      "probability_b": 0.80173,
+      "confidence": 0.771695
     },
     {
       "match_id": "M450",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -169,13 +169,13 @@
         "id": "T054",
         "name": "Mainhardt"
       },
-      "probability_a": 0.643824,
-      "probability_b": 0.356176,
-      "confidence": 0.648566
+      "probability_a": 0.670141,
+      "probability_b": 0.329859,
+      "confidence": 0.705152
     },
     {
       "match_id": "M475",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -188,13 +188,13 @@
         "id": "T047",
         "name": "LES Connewitz Crusaders"
       },
-      "probability_a": 0.739575,
-      "probability_b": 0.260425,
-      "confidence": 0.771459
+      "probability_a": 0.732564,
+      "probability_b": 0.267436,
+      "confidence": 0.736571
     },
     {
       "match_id": "M476",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -207,13 +207,13 @@
         "id": "T028",
         "name": "HSMW Esports Medics"
       },
-      "probability_a": 0.787518,
-      "probability_b": 0.212482,
-      "confidence": 0.789261
+      "probability_a": 0.768909,
+      "probability_b": 0.231091,
+      "confidence": 0.759414
     },
     {
       "match_id": "M477",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -226,13 +226,13 @@
         "id": "T065",
         "name": "DA Purrgatory"
       },
-      "probability_a": 0.190309,
-      "probability_b": 0.809691,
-      "confidence": 0.772728
+      "probability_a": 0.196736,
+      "probability_b": 0.803264,
+      "confidence": 0.769294
     },
     {
       "match_id": "M478",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "2. Liga",
       "phase": "Regular Season",
@@ -245,13 +245,13 @@
         "id": "T026",
         "name": "Bielefeld Sapphire"
       },
-      "probability_a": 0.643771,
-      "probability_b": 0.356229,
-      "confidence": 0.687011
+      "probability_a": 0.605738,
+      "probability_b": 0.394262,
+      "confidence": 0.640274
     },
     {
       "match_id": "M503",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -264,13 +264,13 @@
         "id": "T077",
         "name": "LUNA Void Veterans"
       },
-      "probability_a": 0.771958,
-      "probability_b": 0.228042,
-      "confidence": 0.754119
+      "probability_a": 0.75971,
+      "probability_b": 0.24029,
+      "confidence": 0.747562
     },
     {
       "match_id": "M504",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -283,13 +283,13 @@
         "id": "T071",
         "name": "DA Meowntain Dew"
       },
-      "probability_a": 0.83983,
-      "probability_b": 0.16017,
-      "confidence": 0.791508
+      "probability_a": 0.826848,
+      "probability_b": 0.173152,
+      "confidence": 0.784787
     },
     {
       "match_id": "M505",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -302,13 +302,13 @@
         "id": "T036",
         "name": "AIX Au Huur"
       },
-      "probability_a": 0.419223,
-      "probability_b": 0.580777,
-      "confidence": 0.605471
+      "probability_a": 0.414621,
+      "probability_b": 0.585379,
+      "confidence": 0.621033
     },
     {
       "match_id": "M506",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -321,13 +321,13 @@
         "id": "T029",
         "name": "LES GOOO"
       },
-      "probability_a": 0.806056,
-      "probability_b": 0.193944,
-      "confidence": 0.776742
+      "probability_a": 0.800966,
+      "probability_b": 0.199034,
+      "confidence": 0.774087
     },
     {
       "match_id": "M531",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -340,13 +340,13 @@
         "id": "T033",
         "name": "ESUG L\u00fcckenf\u00fcller"
       },
-      "probability_a": 0.756677,
-      "probability_b": 0.243323,
-      "confidence": 0.748738
+      "probability_a": 0.756098,
+      "probability_b": 0.243902,
+      "confidence": 0.748017
     },
     {
       "match_id": "M532",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -359,13 +359,13 @@
         "id": "T023",
         "name": "RUB Goats Venom"
       },
-      "probability_a": 0.240112,
-      "probability_b": 0.759888,
-      "confidence": 0.769592
+      "probability_a": 0.311313,
+      "probability_b": 0.688687,
+      "confidence": 0.713461
     },
     {
       "match_id": "M533",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -378,13 +378,13 @@
         "id": "T003",
         "name": "HSK Satyrus"
       },
-      "probability_a": 0.44798,
-      "probability_b": 0.55202,
-      "confidence": 0.577038
+      "probability_a": 0.350938,
+      "probability_b": 0.649062,
+      "confidence": 0.694692
     },
     {
       "match_id": "M534",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -397,13 +397,13 @@
         "id": "T018",
         "name": "DG Strix"
       },
-      "probability_a": 0.745744,
-      "probability_b": 0.254256,
-      "confidence": 0.737652
+      "probability_a": 0.716336,
+      "probability_b": 0.283664,
+      "confidence": 0.722655
     },
     {
       "match_id": "M625",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -416,13 +416,13 @@
         "id": "T038",
         "name": "THM Knights"
       },
-      "probability_a": 0.667128,
-      "probability_b": 0.332872,
-      "confidence": 0.670234
+      "probability_a": 0.691632,
+      "probability_b": 0.308368,
+      "confidence": 0.68233
     },
     {
       "match_id": "M626",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -435,13 +435,13 @@
         "id": "T081",
         "name": "DA Katerstrophe"
       },
-      "probability_a": 0.621266,
-      "probability_b": 0.378734,
-      "confidence": 0.520587
+      "probability_a": 0.621339,
+      "probability_b": 0.378661,
+      "confidence": 0.520473
     },
     {
       "match_id": "M627",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -454,13 +454,13 @@
         "id": "T002",
         "name": "HsGL Pumas"
       },
-      "probability_a": 0.367204,
-      "probability_b": 0.632796,
-      "confidence": 0.657434
+      "probability_a": 0.506525,
+      "probability_b": 0.493475,
+      "confidence": 0.433349
     },
     {
       "match_id": "M628",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -473,13 +473,13 @@
         "id": "T027",
         "name": "KIT SC [k\u0153ri]werk addicted tryhards"
       },
-      "probability_a": 0.350595,
-      "probability_b": 0.649405,
-      "confidence": 0.663339
+      "probability_a": 0.383356,
+      "probability_b": 0.616644,
+      "confidence": 0.646846
     },
     {
       "match_id": "M629",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -492,13 +492,13 @@
         "id": "T012",
         "name": "ESUG PlatParty"
       },
-      "probability_a": 0.543228,
-      "probability_b": 0.456772,
-      "confidence": 0.585126
+      "probability_a": 0.557194,
+      "probability_b": 0.442806,
+      "confidence": 0.56451
     },
     {
       "match_id": "M630",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -511,13 +511,13 @@
         "id": "T086",
         "name": "HSMW Esports Quacksalber"
       },
-      "probability_a": 0.461842,
-      "probability_b": 0.538158,
-      "confidence": 0.373191
+      "probability_a": 0.463934,
+      "probability_b": 0.536066,
+      "confidence": 0.370001
     },
     {
       "match_id": "M631",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -530,13 +530,13 @@
         "id": "T075",
         "name": "DA Wasted Pawtential"
       },
-      "probability_a": 0.390645,
-      "probability_b": 0.609355,
-      "confidence": 0.591791
+      "probability_a": 0.397491,
+      "probability_b": 0.602509,
+      "confidence": 0.588206
     },
     {
       "match_id": "M632",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -549,13 +549,13 @@
         "id": "T085",
         "name": "OVGU Esports"
       },
-      "probability_a": 0.461553,
-      "probability_b": 0.538447,
-      "confidence": 0.457618
+      "probability_a": 0.431925,
+      "probability_b": 0.568075,
+      "confidence": 0.551727
     },
     {
       "match_id": "M633",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -568,13 +568,13 @@
         "id": "T014",
         "name": "Hai Noon"
       },
-      "probability_a": 0.587646,
-      "probability_b": 0.412354,
-      "confidence": 0.542065
+      "probability_a": 0.573068,
+      "probability_b": 0.426932,
+      "confidence": 0.529036
     },
     {
       "match_id": "M634",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -587,13 +587,13 @@
         "id": "T084",
         "name": "UKGarKeinPlan"
       },
-      "probability_a": 0.254458,
-      "probability_b": 0.745542,
-      "confidence": 0.541568
+      "probability_a": 0.263006,
+      "probability_b": 0.736994,
+      "confidence": 0.537115
     },
     {
       "match_id": "M635",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -606,13 +606,13 @@
         "id": "T079",
         "name": "UKG GutGuterAmGutesten"
       },
-      "probability_a": 0.477058,
-      "probability_b": 0.522942,
-      "confidence": 0.257894
+      "probability_a": 0.47743,
+      "probability_b": 0.52257,
+      "confidence": 0.258336
     },
     {
       "match_id": "M636",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -625,13 +625,13 @@
         "id": "T080",
         "name": "DA Meowfia"
       },
-      "probability_a": 0.349221,
-      "probability_b": 0.650779,
-      "confidence": 0.646154
+      "probability_a": 0.325279,
+      "probability_b": 0.674721,
+      "confidence": 0.65974
     },
     {
       "match_id": "M637",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -644,13 +644,13 @@
         "id": "T017",
         "name": "LUNA Nova"
       },
-      "probability_a": 0.659812,
-      "probability_b": 0.340188,
-      "confidence": 0.633817
+      "probability_a": 0.635642,
+      "probability_b": 0.364358,
+      "confidence": 0.618095
     },
     {
       "match_id": "M638",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -663,13 +663,13 @@
         "id": "T073",
         "name": "AIX Super C9"
       },
-      "probability_a": 0.778856,
-      "probability_b": 0.221144,
-      "confidence": 0.727458
+      "probability_a": 0.747593,
+      "probability_b": 0.252407,
+      "confidence": 0.711609
     },
     {
       "match_id": "M639",
-      "date": "",
+      "date": "02.12.2026 00:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -682,9 +682,9 @@
         "id": "T013",
         "name": "UKGrrrS\u00fc\u00dfm\u00e4use"
       },
-      "probability_a": 0.793615,
-      "probability_b": 0.206385,
-      "confidence": 0.737974
+      "probability_a": 0.780369,
+      "probability_b": 0.219631,
+      "confidence": 0.731058
     }
   ]
 }

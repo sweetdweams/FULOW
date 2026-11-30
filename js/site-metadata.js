@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.11 */
+/* Webseite version = 1.2.12 */
 
 (async function syncSiteMetadata() {
   const sourcePath = document.currentScript?.dataset.source;
