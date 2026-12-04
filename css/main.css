@@ -39,12 +39,7 @@
   --rating-point: oklch(60.593% 0.21335 270.861);
   --rating-deviation-line: oklch(51.925% 0.16158 24.733);
   /*Mixer*/
-  --rating-deviation-area: color-mix(
-    in oklch,
-    var(--rating-deviation-line) 10%,
-    var(--rating-line),
-    5% rgb(255, 255, 255)
-);
+  --rating-deviation-area: #7b61ff;
 }
 
 [data-theme='dark'] {
@@ -76,12 +71,7 @@
   --rating-point: oklch(60.593% 0.21335 270.861);
   --rating-deviation-line: oklch(51.925% 0.16158 24.733);
   /*Mixer*/
-  --rating-deviation-area: color-mix(
-    in oklch,
-    var(--rating-deviation-line) 10%,
-    var(--rating-line),
-    5% rgb(255, 255, 255)
-);
+  --rating-deviation-area: #7b61ff;
 }
 
 /* Home dashboard */
