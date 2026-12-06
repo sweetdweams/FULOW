@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:35:57+00:00",
+  "generated_at": "2026-12-06T21:22:53+00:00",
   "season": "Season WiSe26/27",
   "available_seasons": [
     "Season SoSe26",
@@ -12,9 +12,9 @@
   "log_loss": 0.591208,
   "brier_score": 0.204829,
   "calibration_error": 0.070203,
-  "runtime_seconds": 3.3,
-  "runtime_display": "3,30 Sekunden",
-  "runtime_generated_at": "2026-12-06T20:35:58+00:00",
+  "runtime_seconds": 4.43,
+  "runtime_display": "4,43 Sekunden",
+  "runtime_generated_at": "2026-12-06T21:22:56+00:00",
   "periods": [
     {
       "id": "all_time",

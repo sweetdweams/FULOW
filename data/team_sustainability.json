@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:35:57+00:00",
+  "generated_at": "2026-12-06T21:22:53+00:00",
   "season": "Season WiSe26/27",
   "available_seasons": [
     "Season SoSe26",
@@ -18966,51 +18966,6 @@
       "date": "04.12.2026 21:00",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (7)",
       "teams": {
-        "T056": {
-          "name": "DG Infinite",
-          "rating": 3370.1751,
-          "power_rating": 3416.4563,
-          "form": 0.9667,
-          "rating_deviation": 159.5904,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.999815,
-          "league_probabilities": {
-            "1. Liga": 0.999815,
-            "2. Liga": 0.000185,
-            "3. Liga": 0.0,
-            "4. Liga": 0.0
-          }
-        },
-        "T028": {
-          "name": "HSMW Esports Medics",
-          "rating": 1706.9701,
-          "power_rating": 1684.8778,
-          "form": -0.6333,
-          "rating_deviation": 116.2754,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.58622,
-          "league_probabilities": {
-            "1. Liga": 2.2e-05,
-            "2. Liga": 0.412952,
-            "3. Liga": 0.58622,
-            "4. Liga": 0.000805
-          }
-        },
-        "T030": {
-          "name": "Haiground",
-          "rating": 839.3289,
-          "power_rating": 804.7882,
-          "form": -0.8667,
-          "rating_deviation": 132.8486,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.819331,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 1.7e-05,
-            "3. Liga": 0.180652,
-            "4. Liga": 0.819331
-          }
-        },
         "T032": {
           "name": "Mogontiacum",
           "rating": 1803.8494,
@@ -19024,261 +18979,6 @@
             "2. Liga": 0.644286,
             "3. Liga": 0.3555,
             "4. Liga": 6e-05
-          }
-        },
-        "T022": {
-          "name": "BUW Strays",
-          "rating": 590.1916,
-          "power_rating": 587.0797,
-          "form": -0.0833,
-          "rating_deviation": 124.4752,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.973068,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.0,
-            "3. Liga": 0.026932,
-            "4. Liga": 0.973068
-          }
-        },
-        "T001": {
-          "name": "Berlin Makaken",
-          "rating": 1225.4998,
-          "power_rating": 1221.6816,
-          "form": -0.1333,
-          "rating_deviation": 95.4567,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.845597,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.006128,
-            "3. Liga": 0.845597,
-            "4. Liga": 0.148275
-          }
-        },
-        "T052": {
-          "name": "Bremer Rush Dienst",
-          "rating": 1850.0,
-          "power_rating": 1850.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.582225,
-          "league_probabilities": {
-            "1. Liga": 0.035617,
-            "2. Liga": 0.582225,
-            "3. Liga": 0.365853,
-            "4. Liga": 0.016306
-          }
-        },
-        "T002": {
-          "name": "HsGL Pumas",
-          "rating": 974.6047,
-          "power_rating": 993.0576,
-          "form": 0.5333,
-          "rating_deviation": 115.3304,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.529723,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.000274,
-            "3. Liga": 0.470003,
-            "4. Liga": 0.529723
-          }
-        },
-        "T017": {
-          "name": "LUNA Nova",
-          "rating": 370.2108,
-          "power_rating": 363.5295,
-          "form": -0.1667,
-          "rating_deviation": 133.6277,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.998007,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.0,
-            "3. Liga": 0.001993,
-            "4. Liga": 0.998007
-          }
-        },
-        "T050": {
-          "name": "DG Athena",
-          "rating": 2066.6375,
-          "power_rating": 2084.8041,
-          "form": 0.5333,
-          "rating_deviation": 113.5411,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.93854,
-          "league_probabilities": {
-            "1. Liga": 0.012779,
-            "2. Liga": 0.93854,
-            "3. Liga": 0.048681,
-            "4. Liga": 0.0
-          }
-        },
-        "T037": {
-          "name": "UKG Gl\u00fccksb\u00e4rchis",
-          "rating": 1250.0,
-          "power_rating": 1250.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.619494,
-          "league_probabilities": {
-            "1. Liga": 0.000437,
-            "2. Liga": 0.109912,
-            "3. Liga": 0.619494,
-            "4. Liga": 0.270157
-          }
-        },
-        "T064": {
-          "name": "UEBertrieben gutaussehend",
-          "rating": 2944.3831,
-          "power_rating": 2966.4048,
-          "form": 0.5667,
-          "rating_deviation": 129.5392,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.966567,
-          "league_probabilities": {
-            "1. Liga": 0.966567,
-            "2. Liga": 0.033433,
-            "3. Liga": 0.0,
-            "4. Liga": 0.0
-          }
-        },
-        "T060": {
-          "name": "Darmadillos",
-          "rating": 2450.0,
-          "power_rating": 2450.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.576013,
-          "league_probabilities": {
-            "1. Liga": 0.389934,
-            "2. Liga": 0.576013,
-            "3. Liga": 0.033927,
-            "4. Liga": 0.000125
-          }
-        },
-        "T011": {
-          "name": "T\u00dc F\u00fcnf Freunde",
-          "rating": 810.0,
-          "power_rating": 810.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.69344,
-          "league_probabilities": {
-            "1. Liga": 4e-06,
-            "2. Liga": 0.00957,
-            "3. Liga": 0.296986,
-            "4. Liga": 0.69344
-          }
-        },
-        "T036": {
-          "name": "AIX Au Huur",
-          "rating": 1303.4142,
-          "power_rating": 1308.0895,
-          "form": 0.1333,
-          "rating_deviation": 116.883,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.894153,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.024124,
-            "3. Liga": 0.894153,
-            "4. Liga": 0.081722
-          }
-        },
-        "T021": {
-          "name": "UKG Gopniki",
-          "rating": 810.0,
-          "power_rating": 810.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.69344,
-          "league_probabilities": {
-            "1. Liga": 4e-06,
-            "2. Liga": 0.00957,
-            "3. Liga": 0.296986,
-            "4. Liga": 0.69344
-          }
-        },
-        "T048": {
-          "name": "UBTeufelsrochen",
-          "rating": 1850.0,
-          "power_rating": 1850.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.582225,
-          "league_probabilities": {
-            "1. Liga": 0.035617,
-            "2. Liga": 0.582225,
-            "3. Liga": 0.365853,
-            "4. Liga": 0.016306
-          }
-        },
-        "T034": {
-          "name": "RUB Goats Aqua",
-          "rating": 1450.3487,
-          "power_rating": 1455.2341,
-          "form": 0.1333,
-          "rating_deviation": 122.1344,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.878262,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.101625,
-            "3. Liga": 0.878262,
-            "4. Liga": 0.020113
-          }
-        },
-        "T012": {
-          "name": "ESUG PlatParty",
-          "rating": 1001.8694,
-          "power_rating": 1005.4418,
-          "form": 0.1,
-          "rating_deviation": 119.0802,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.506577,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.000381,
-            "3. Liga": 0.493042,
-            "4. Liga": 0.506577
-          }
-        },
-        "T046": {
-          "name": "DG Chronos",
-          "rating": 1556.5879,
-          "power_rating": 1563.5817,
-          "form": 0.2,
-          "rating_deviation": 116.563,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.779027,
-          "league_probabilities": {
-            "1. Liga": 2e-06,
-            "2. Liga": 0.216118,
-            "3. Liga": 0.779027,
-            "4. Liga": 0.004853
-          }
-        },
-        "T010": {
-          "name": "KIT SC Bober",
-          "rating": 907.9427,
-          "power_rating": 903.2891,
-          "form": -0.1333,
-          "rating_deviation": 116.3401,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.689074,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 5.5e-05,
-            "3. Liga": 0.310871,
-            "4. Liga": 0.689074
           }
         },
         "T005": {
@@ -19296,79 +18996,124 @@
             "4. Liga": 0.794093
           }
         },
-        "T014": {
-          "name": "Hai Noon",
-          "rating": 631.2578,
-          "power_rating": 638.5714,
-          "form": 0.2,
-          "rating_deviation": 121.8925,
+        "T010": {
+          "name": "KIT SC Bober",
+          "rating": 907.9427,
+          "power_rating": 903.2891,
+          "form": -0.1333,
+          "rating_deviation": 116.3401,
           "predicted_league": "4. Liga",
-          "league_confidence": 0.955809,
+          "league_confidence": 0.689074,
           "league_probabilities": {
             "1. Liga": 0.0,
-            "2. Liga": 0.0,
-            "3. Liga": 0.044191,
-            "4. Liga": 0.955809
+            "2. Liga": 5.5e-05,
+            "3. Liga": 0.310871,
+            "4. Liga": 0.689074
           }
         },
-        "T055": {
-          "name": "Hamburger Delfine",
-          "rating": 3452.6368,
-          "power_rating": 3500.9638,
-          "form": 0.9667,
-          "rating_deviation": 166.6446,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.999937,
+        "T045": {
+          "name": "T\u00dc Phoenix",
+          "rating": 1850.0,
+          "power_rating": 1850.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.582225,
           "league_probabilities": {
-            "1. Liga": 0.999937,
-            "2. Liga": 6.3e-05,
+            "1. Liga": 0.035617,
+            "2. Liga": 0.582225,
+            "3. Liga": 0.365853,
+            "4. Liga": 0.016306
+          }
+        },
+        "T064": {
+          "name": "UEBertrieben gutaussehend",
+          "rating": 2944.3831,
+          "power_rating": 2966.4048,
+          "form": 0.5667,
+          "rating_deviation": 129.5392,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.966567,
+          "league_probabilities": {
+            "1. Liga": 0.966567,
+            "2. Liga": 0.033433,
             "3. Liga": 0.0,
             "4. Liga": 0.0
           }
         },
-        "T018": {
-          "name": "DG Strix",
-          "rating": 1571.1239,
-          "power_rating": 1589.4237,
-          "form": 0.5333,
-          "rating_deviation": 114.3739,
+        "T046": {
+          "name": "DG Chronos",
+          "rating": 1556.5879,
+          "power_rating": 1563.5817,
+          "form": 0.2,
+          "rating_deviation": 116.563,
           "predicted_league": "3. Liga",
-          "league_confidence": 0.744859,
+          "league_confidence": 0.779027,
           "league_probabilities": {
-            "1. Liga": 3e-06,
-            "2. Liga": 0.25189,
-            "3. Liga": 0.744859,
-            "4. Liga": 0.003248
+            "1. Liga": 2e-06,
+            "2. Liga": 0.216118,
+            "3. Liga": 0.779027,
+            "4. Liga": 0.004853
           }
         },
-        "T049": {
-          "name": "HSK Centauri",
-          "rating": 2345.1771,
-          "power_rating": 2318.1152,
-          "form": -0.8333,
-          "rating_deviation": 108.2474,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.872626,
+        "T036": {
+          "name": "AIX Au Huur",
+          "rating": 1303.4142,
+          "power_rating": 1308.0895,
+          "form": 0.1333,
+          "rating_deviation": 116.883,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.894153,
           "league_probabilities": {
-            "1. Liga": 0.124742,
-            "2. Liga": 0.872626,
-            "3. Liga": 0.002632,
-            "4. Liga": 0.0
+            "1. Liga": 0.0,
+            "2. Liga": 0.024124,
+            "3. Liga": 0.894153,
+            "4. Liga": 0.081722
           }
         },
-        "T015": {
-          "name": "LES Leutzscher Lappen",
-          "rating": 593.6682,
-          "power_rating": 587.6185,
+        "T017": {
+          "name": "LUNA Nova",
+          "rating": 370.2108,
+          "power_rating": 363.5295,
           "form": -0.1667,
-          "rating_deviation": 120.9943,
+          "rating_deviation": 133.6277,
           "predicted_league": "4. Liga",
-          "league_confidence": 0.973984,
+          "league_confidence": 0.998007,
           "league_probabilities": {
             "1. Liga": 0.0,
             "2. Liga": 0.0,
-            "3. Liga": 0.026016,
-            "4. Liga": 0.973984
+            "3. Liga": 0.001993,
+            "4. Liga": 0.998007
+          }
+        },
+        "T034": {
+          "name": "RUB Goats Aqua",
+          "rating": 1450.3487,
+          "power_rating": 1455.2341,
+          "form": 0.1333,
+          "rating_deviation": 122.1344,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.878262,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.101625,
+            "3. Liga": 0.878262,
+            "4. Liga": 0.020113
+          }
+        },
+        "T047": {
+          "name": "LES Connewitz Crusaders",
+          "rating": 2136.6711,
+          "power_rating": 2145.0791,
+          "form": 0.2333,
+          "rating_deviation": 120.1137,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.94427,
+          "league_probabilities": {
+            "1. Liga": 0.027593,
+            "2. Liga": 0.94427,
+            "3. Liga": 0.028137,
+            "4. Liga": 0.0
           }
         },
         "T003": {
@@ -19386,199 +19131,34 @@
             "4. Liga": 0.01485
           }
         },
-        "T059": {
-          "name": "WUE X-Rays",
-          "rating": 2850.665,
-          "power_rating": 2844.0655,
-          "form": -0.1667,
-          "rating_deviation": 131.9912,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.898429,
-          "league_probabilities": {
-            "1. Liga": 0.898429,
-            "2. Liga": 0.101571,
-            "3. Liga": 0.0,
-            "4. Liga": 0.0
-          }
-        },
-        "T039": {
-          "name": "RUB Goats",
-          "rating": 2493.9268,
-          "power_rating": 2529.7959,
-          "form": 0.9,
-          "rating_deviation": 132.8487,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.553517,
-          "league_probabilities": {
-            "1. Liga": 0.446302,
-            "2. Liga": 0.553517,
-            "3. Liga": 0.000181,
-            "4. Liga": 0.0
-          }
-        },
-        "T023": {
-          "name": "RUB Goats Venom",
-          "rating": 1219.9494,
-          "power_rating": 1214.6429,
-          "form": -0.1667,
-          "rating_deviation": 106.1306,
+        "T031": {
+          "name": "Bremer Bestattungs Dienst",
+          "rating": 1250.0,
+          "power_rating": 1250.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
           "predicted_league": "3. Liga",
-          "league_confidence": 0.830829,
+          "league_confidence": 0.619494,
           "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.006645,
-            "3. Liga": 0.830829,
-            "4. Liga": 0.162525
+            "1. Liga": 0.000437,
+            "2. Liga": 0.109912,
+            "3. Liga": 0.619494,
+            "4. Liga": 0.270157
           }
         },
-        "T009": {
-          "name": "Bremer Wasch Dienst",
-          "rating": 451.3768,
-          "power_rating": 444.5783,
-          "form": -0.2,
-          "rating_deviation": 113.3082,
+        "T012": {
+          "name": "ESUG PlatParty",
+          "rating": 1001.8694,
+          "power_rating": 1005.4418,
+          "form": 0.1,
+          "rating_deviation": 119.0802,
           "predicted_league": "4. Liga",
-          "league_confidence": 0.996019,
+          "league_confidence": 0.506577,
           "league_probabilities": {
             "1. Liga": 0.0,
-            "2. Liga": 0.0,
-            "3. Liga": 0.003981,
-            "4. Liga": 0.996019
-          }
-        },
-        "T042": {
-          "name": "UwUwutch",
-          "rating": 1850.0,
-          "power_rating": 1850.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.582225,
-          "league_probabilities": {
-            "1. Liga": 0.035617,
-            "2. Liga": 0.582225,
-            "3. Liga": 0.365853,
-            "4. Liga": 0.016306
-          }
-        },
-        "T033": {
-          "name": "ESUG L\u00fcckenf\u00fcller",
-          "rating": 1029.2945,
-          "power_rating": 1009.794,
-          "form": -0.5333,
-          "rating_deviation": 121.8787,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.501011,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.000446,
-            "3. Liga": 0.501011,
-            "4. Liga": 0.498543
-          }
-        },
-        "T043": {
-          "name": "KIT SC White Lotus",
-          "rating": 1891.2685,
-          "power_rating": 1886.3878,
-          "form": -0.1333,
-          "rating_deviation": 122.0164,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.760162,
-          "league_probabilities": {
-            "1. Liga": 0.000975,
-            "2. Liga": 0.760162,
-            "3. Liga": 0.238835,
-            "4. Liga": 2.7e-05
-          }
-        },
-        "T024": {
-          "name": "UKG Fehler",
-          "rating": 1819.4341,
-          "power_rating": 1811.9587,
-          "form": -0.2,
-          "rating_deviation": 124.5906,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.642222,
-          "league_probabilities": {
-            "1. Liga": 0.000316,
-            "2. Liga": 0.642222,
-            "3. Liga": 0.357339,
-            "4. Liga": 0.000122
-          }
-        },
-        "T025": {
-          "name": "HsGL Fennecs",
-          "rating": 2002.76,
-          "power_rating": 1994.9088,
-          "form": -0.2333,
-          "rating_deviation": 112.1591,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.888591,
-          "league_probabilities": {
-            "1. Liga": 0.003856,
-            "2. Liga": 0.888591,
-            "3. Liga": 0.107552,
-            "4. Liga": 2e-06
-          }
-        },
-        "T006": {
-          "name": "PBE Mondhasen",
-          "rating": 1123.8625,
-          "power_rating": 1118.103,
-          "form": -0.1667,
-          "rating_deviation": 115.1903,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.693127,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.002035,
-            "3. Liga": 0.693127,
-            "4. Liga": 0.304838
-          }
-        },
-        "T040": {
-          "name": "DG Elysium",
-          "rating": 2386.7908,
-          "power_rating": 2365.9938,
-          "form": -0.6333,
-          "rating_deviation": 109.4579,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.820143,
-          "league_probabilities": {
-            "1. Liga": 0.178549,
-            "2. Liga": 0.820143,
-            "3. Liga": 0.001309,
-            "4. Liga": 0.0
-          }
-        },
-        "T063": {
-          "name": "KIT SC Eclipse",
-          "rating": 3035.3173,
-          "power_rating": 3053.857,
-          "form": 0.4667,
-          "rating_deviation": 132.4266,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.986447,
-          "league_probabilities": {
-            "1. Liga": 0.986447,
-            "2. Liga": 0.013553,
-            "3. Liga": 0.0,
-            "4. Liga": 0.0
-          }
-        },
-        "T044": {
-          "name": "LUNA Augsburg",
-          "rating": 1850.0,
-          "power_rating": 1850.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.582225,
-          "league_probabilities": {
-            "1. Liga": 0.035617,
-            "2. Liga": 0.582225,
-            "3. Liga": 0.365853,
-            "4. Liga": 0.016306
+            "2. Liga": 0.000381,
+            "3. Liga": 0.493042,
+            "4. Liga": 0.506577
           }
         },
         "T051": {
@@ -19596,19 +19176,319 @@
             "4. Liga": 0.000533
           }
         },
-        "T031": {
-          "name": "Bremer Bestattungs Dienst",
-          "rating": 1250.0,
-          "power_rating": 1250.0,
+        "T023": {
+          "name": "RUB Goats Venom",
+          "rating": 1219.9494,
+          "power_rating": 1214.6429,
+          "form": -0.1667,
+          "rating_deviation": 106.1306,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.830829,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.006645,
+            "3. Liga": 0.830829,
+            "4. Liga": 0.162525
+          }
+        },
+        "T022": {
+          "name": "BUW Strays",
+          "rating": 590.1916,
+          "power_rating": 587.0797,
+          "form": -0.0833,
+          "rating_deviation": 124.4752,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.973068,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.0,
+            "3. Liga": 0.026932,
+            "4. Liga": 0.973068
+          }
+        },
+        "T006": {
+          "name": "PBE Mondhasen",
+          "rating": 1123.8625,
+          "power_rating": 1118.103,
+          "form": -0.1667,
+          "rating_deviation": 115.1903,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.693127,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.002035,
+            "3. Liga": 0.693127,
+            "4. Liga": 0.304838
+          }
+        },
+        "T033": {
+          "name": "ESUG L\u00fcckenf\u00fcller",
+          "rating": 1029.2945,
+          "power_rating": 1009.794,
+          "form": -0.5333,
+          "rating_deviation": 121.8787,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.501011,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.000446,
+            "3. Liga": 0.501011,
+            "4. Liga": 0.498543
+          }
+        },
+        "T053": {
+          "name": "bUDSweiser",
+          "rating": 1370.0423,
+          "power_rating": 1375.8261,
+          "form": 0.1667,
+          "rating_deviation": 115.6761,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.908782,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.047993,
+            "3. Liga": 0.908782,
+            "4. Liga": 0.043226
+          }
+        },
+        "T044": {
+          "name": "LUNA Augsburg",
+          "rating": 1850.0,
+          "power_rating": 1850.0,
           "form": 0.0,
           "rating_deviation": 350.0,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.619494,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.582225,
           "league_probabilities": {
-            "1. Liga": 0.000437,
-            "2. Liga": 0.109912,
-            "3. Liga": 0.619494,
-            "4. Liga": 0.270157
+            "1. Liga": 0.035617,
+            "2. Liga": 0.582225,
+            "3. Liga": 0.365853,
+            "4. Liga": 0.016306
+          }
+        },
+        "T014": {
+          "name": "Hai Noon",
+          "rating": 631.2578,
+          "power_rating": 638.5714,
+          "form": 0.2,
+          "rating_deviation": 121.8925,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.955809,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.0,
+            "3. Liga": 0.044191,
+            "4. Liga": 0.955809
+          }
+        },
+        "T042": {
+          "name": "UwUwutch",
+          "rating": 1850.0,
+          "power_rating": 1850.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.582225,
+          "league_probabilities": {
+            "1. Liga": 0.035617,
+            "2. Liga": 0.582225,
+            "3. Liga": 0.365853,
+            "4. Liga": 0.016306
+          }
+        },
+        "T040": {
+          "name": "DG Elysium",
+          "rating": 2386.7908,
+          "power_rating": 2365.9938,
+          "form": -0.6333,
+          "rating_deviation": 109.4579,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.820143,
+          "league_probabilities": {
+            "1. Liga": 0.178549,
+            "2. Liga": 0.820143,
+            "3. Liga": 0.001309,
+            "4. Liga": 0.0
+          }
+        },
+        "T004": {
+          "name": "AIX Super C(lap)",
+          "rating": 810.0,
+          "power_rating": 810.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.69344,
+          "league_probabilities": {
+            "1. Liga": 4e-06,
+            "2. Liga": 0.00957,
+            "3. Liga": 0.296986,
+            "4. Liga": 0.69344
+          }
+        },
+        "T039": {
+          "name": "RUB Goats",
+          "rating": 2493.9268,
+          "power_rating": 2529.7959,
+          "form": 0.9,
+          "rating_deviation": 132.8487,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.553517,
+          "league_probabilities": {
+            "1. Liga": 0.446302,
+            "2. Liga": 0.553517,
+            "3. Liga": 0.000181,
+            "4. Liga": 0.0
+          }
+        },
+        "T011": {
+          "name": "T\u00dc F\u00fcnf Freunde",
+          "rating": 810.0,
+          "power_rating": 810.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.69344,
+          "league_probabilities": {
+            "1. Liga": 4e-06,
+            "2. Liga": 0.00957,
+            "3. Liga": 0.296986,
+            "4. Liga": 0.69344
+          }
+        },
+        "T056": {
+          "name": "DG Infinite",
+          "rating": 3370.1751,
+          "power_rating": 3416.4563,
+          "form": 0.9667,
+          "rating_deviation": 159.5904,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.999815,
+          "league_probabilities": {
+            "1. Liga": 0.999815,
+            "2. Liga": 0.000185,
+            "3. Liga": 0.0,
+            "4. Liga": 0.0
+          }
+        },
+        "T026": {
+          "name": "Bielefeld Sapphire",
+          "rating": 1661.3322,
+          "power_rating": 1640.6492,
+          "form": -0.5333,
+          "rating_deviation": 129.2684,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.657726,
+          "league_probabilities": {
+            "1. Liga": 1.7e-05,
+            "2. Liga": 0.340073,
+            "3. Liga": 0.657726,
+            "4. Liga": 0.002184
+          }
+        },
+        "T048": {
+          "name": "UBTeufelsrochen",
+          "rating": 1850.0,
+          "power_rating": 1850.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.582225,
+          "league_probabilities": {
+            "1. Liga": 0.035617,
+            "2. Liga": 0.582225,
+            "3. Liga": 0.365853,
+            "4. Liga": 0.016306
+          }
+        },
+        "T052": {
+          "name": "Bremer Rush Dienst",
+          "rating": 1850.0,
+          "power_rating": 1850.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.582225,
+          "league_probabilities": {
+            "1. Liga": 0.035617,
+            "2. Liga": 0.582225,
+            "3. Liga": 0.365853,
+            "4. Liga": 0.016306
+          }
+        },
+        "T059": {
+          "name": "WUE X-Rays",
+          "rating": 2850.665,
+          "power_rating": 2844.0655,
+          "form": -0.1667,
+          "rating_deviation": 131.9912,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.898429,
+          "league_probabilities": {
+            "1. Liga": 0.898429,
+            "2. Liga": 0.101571,
+            "3. Liga": 0.0,
+            "4. Liga": 0.0
+          }
+        },
+        "T041": {
+          "name": "LUnatics Ludwigshafen",
+          "rating": 2281.3383,
+          "power_rating": 2313.5769,
+          "form": 0.9,
+          "rating_deviation": 119.4024,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.869485,
+          "league_probabilities": {
+            "1. Liga": 0.126969,
+            "2. Liga": 0.869485,
+            "3. Liga": 0.003546,
+            "4. Liga": 0.0
+          }
+        },
+        "T021": {
+          "name": "UKG Gopniki",
+          "rating": 810.0,
+          "power_rating": 810.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.69344,
+          "league_probabilities": {
+            "1. Liga": 4e-06,
+            "2. Liga": 0.00957,
+            "3. Liga": 0.296986,
+            "4. Liga": 0.69344
+          }
+        },
+        "T020": {
+          "name": "Purrfect Aim",
+          "rating": 823.5801,
+          "power_rating": 821.4275,
+          "form": -0.0667,
+          "rating_deviation": 107.6314,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.814439,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 7e-06,
+            "3. Liga": 0.185554,
+            "4. Liga": 0.814439
+          }
+        },
+        "T024": {
+          "name": "UKG Fehler",
+          "rating": 1819.4341,
+          "power_rating": 1811.9587,
+          "form": -0.2,
+          "rating_deviation": 124.5906,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.642222,
+          "league_probabilities": {
+            "1. Liga": 0.000316,
+            "2. Liga": 0.642222,
+            "3. Liga": 0.357339,
+            "4. Liga": 0.000122
           }
         },
         "T019": {
@@ -19626,6 +19506,36 @@
             "4. Liga": 0.962972
           }
         },
+        "T061": {
+          "name": "404 Average Cake Enjoyer",
+          "rating": 2655.5467,
+          "power_rating": 2634.0399,
+          "form": -0.5667,
+          "rating_deviation": 126.511,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.631763,
+          "league_probabilities": {
+            "1. Liga": 0.631763,
+            "2. Liga": 0.368216,
+            "3. Liga": 2.1e-05,
+            "4. Liga": 0.0
+          }
+        },
+        "T027": {
+          "name": "KIT SC [k\u0153ri]werk addicted tryhards",
+          "rating": 990.5445,
+          "power_rating": 995.708,
+          "form": 0.1667,
+          "rating_deviation": 103.2707,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.525535,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.000194,
+            "3. Liga": 0.474271,
+            "4. Liga": 0.525535
+          }
+        },
         "T057": {
           "name": "T\u00dc Wyvern",
           "rating": 2578.0524,
@@ -19639,6 +19549,291 @@
             "2. Liga": 0.487085,
             "3. Liga": 0.000104,
             "4. Liga": 0.0
+          }
+        },
+        "T029": {
+          "name": "LES GOOO",
+          "rating": 1303.6664,
+          "power_rating": 1297.5693,
+          "form": -0.2,
+          "rating_deviation": 101.6182,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.900862,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.017789,
+            "3. Liga": 0.900862,
+            "4. Liga": 0.081349
+          }
+        },
+        "T060": {
+          "name": "Darmadillos",
+          "rating": 2450.0,
+          "power_rating": 2450.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.576013,
+          "league_probabilities": {
+            "1. Liga": 0.389934,
+            "2. Liga": 0.576013,
+            "3. Liga": 0.033927,
+            "4. Liga": 0.000125
+          }
+        },
+        "T043": {
+          "name": "KIT SC White Lotus",
+          "rating": 1891.2685,
+          "power_rating": 1886.3878,
+          "form": -0.1333,
+          "rating_deviation": 122.0164,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.760162,
+          "league_probabilities": {
+            "1. Liga": 0.000975,
+            "2. Liga": 0.760162,
+            "3. Liga": 0.238835,
+            "4. Liga": 2.7e-05
+          }
+        },
+        "T049": {
+          "name": "HSK Centauri",
+          "rating": 2345.1771,
+          "power_rating": 2318.1152,
+          "form": -0.8333,
+          "rating_deviation": 108.2474,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.872626,
+          "league_probabilities": {
+            "1. Liga": 0.124742,
+            "2. Liga": 0.872626,
+            "3. Liga": 0.002632,
+            "4. Liga": 0.0
+          }
+        },
+        "T055": {
+          "name": "Hamburger Delfine",
+          "rating": 3452.6368,
+          "power_rating": 3500.9638,
+          "form": 0.9667,
+          "rating_deviation": 166.6446,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.999937,
+          "league_probabilities": {
+            "1. Liga": 0.999937,
+            "2. Liga": 6.3e-05,
+            "3. Liga": 0.0,
+            "4. Liga": 0.0
+          }
+        },
+        "T013": {
+          "name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+          "rating": 154.0919,
+          "power_rating": 117.9655,
+          "form": -1.0,
+          "rating_deviation": 120.4212,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.999981,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.0,
+            "3. Liga": 1.9e-05,
+            "4. Liga": 0.999981
+          }
+        },
+        "T035": {
+          "name": "404 Average Cookie Enjoyer",
+          "rating": 1250.0,
+          "power_rating": 1250.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.619494,
+          "league_probabilities": {
+            "1. Liga": 0.000437,
+            "2. Liga": 0.109912,
+            "3. Liga": 0.619494,
+            "4. Liga": 0.270157
+          }
+        },
+        "T028": {
+          "name": "HSMW Esports Medics",
+          "rating": 1706.9701,
+          "power_rating": 1684.8778,
+          "form": -0.6333,
+          "rating_deviation": 116.2754,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.58622,
+          "league_probabilities": {
+            "1. Liga": 2.2e-05,
+            "2. Liga": 0.412952,
+            "3. Liga": 0.58622,
+            "4. Liga": 0.000805
+          }
+        },
+        "T009": {
+          "name": "Bremer Wasch Dienst",
+          "rating": 451.3768,
+          "power_rating": 444.5783,
+          "form": -0.2,
+          "rating_deviation": 113.3082,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.996019,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.0,
+            "3. Liga": 0.003981,
+            "4. Liga": 0.996019
+          }
+        },
+        "T050": {
+          "name": "DG Athena",
+          "rating": 2066.6375,
+          "power_rating": 2084.8041,
+          "form": 0.5333,
+          "rating_deviation": 113.5411,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.93854,
+          "league_probabilities": {
+            "1. Liga": 0.012779,
+            "2. Liga": 0.93854,
+            "3. Liga": 0.048681,
+            "4. Liga": 0.0
+          }
+        },
+        "T001": {
+          "name": "Berlin Makaken",
+          "rating": 1225.4998,
+          "power_rating": 1221.6816,
+          "form": -0.1333,
+          "rating_deviation": 95.4567,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.845597,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.006128,
+            "3. Liga": 0.845597,
+            "4. Liga": 0.148275
+          }
+        },
+        "T018": {
+          "name": "DG Strix",
+          "rating": 1571.1239,
+          "power_rating": 1589.4237,
+          "form": 0.5333,
+          "rating_deviation": 114.3739,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.744859,
+          "league_probabilities": {
+            "1. Liga": 3e-06,
+            "2. Liga": 0.25189,
+            "3. Liga": 0.744859,
+            "4. Liga": 0.003248
+          }
+        },
+        "T037": {
+          "name": "UKG Gl\u00fccksb\u00e4rchis",
+          "rating": 1250.0,
+          "power_rating": 1250.0,
+          "form": 0.0,
+          "rating_deviation": 350.0,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.619494,
+          "league_probabilities": {
+            "1. Liga": 0.000437,
+            "2. Liga": 0.109912,
+            "3. Liga": 0.619494,
+            "4. Liga": 0.270157
+          }
+        },
+        "T062": {
+          "name": "HGI Amber",
+          "rating": 2644.0818,
+          "power_rating": 2625.2347,
+          "form": -0.5,
+          "rating_deviation": 125.6472,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.616834,
+          "league_probabilities": {
+            "1. Liga": 0.616834,
+            "2. Liga": 0.383143,
+            "3. Liga": 2.4e-05,
+            "4. Liga": 0.0
+          }
+        },
+        "T038": {
+          "name": "THM Knights",
+          "rating": 1236.8018,
+          "power_rating": 1252.7415,
+          "form": 0.4667,
+          "rating_deviation": 113.8545,
+          "predicted_league": "3. Liga",
+          "league_confidence": 0.861554,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.012218,
+            "3. Liga": 0.861554,
+            "4. Liga": 0.126228
+          }
+        },
+        "T025": {
+          "name": "HsGL Fennecs",
+          "rating": 2002.76,
+          "power_rating": 1994.9088,
+          "form": -0.2333,
+          "rating_deviation": 112.1591,
+          "predicted_league": "2. Liga",
+          "league_confidence": 0.888591,
+          "league_probabilities": {
+            "1. Liga": 0.003856,
+            "2. Liga": 0.888591,
+            "3. Liga": 0.107552,
+            "4. Liga": 2e-06
+          }
+        },
+        "T007": {
+          "name": "DG Lotus",
+          "rating": 739.2733,
+          "power_rating": 739.2733,
+          "form": 0.0,
+          "rating_deviation": 116.0954,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.896035,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 2e-06,
+            "3. Liga": 0.103963,
+            "4. Liga": 0.896035
+          }
+        },
+        "T063": {
+          "name": "KIT SC Eclipse",
+          "rating": 3035.3173,
+          "power_rating": 3053.857,
+          "form": 0.4667,
+          "rating_deviation": 132.4266,
+          "predicted_league": "1. Liga",
+          "league_confidence": 0.986447,
+          "league_probabilities": {
+            "1. Liga": 0.986447,
+            "2. Liga": 0.013553,
+            "3. Liga": 0.0,
+            "4. Liga": 0.0
+          }
+        },
+        "T002": {
+          "name": "HsGL Pumas",
+          "rating": 974.6047,
+          "power_rating": 993.0576,
+          "form": 0.5333,
+          "rating_deviation": 115.3304,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.529723,
+          "league_probabilities": {
+            "1. Liga": 0.0,
+            "2. Liga": 0.000274,
+            "3. Liga": 0.470003,
+            "4. Liga": 0.529723
           }
         },
         "T054": {
@@ -19671,214 +19866,19 @@
             "4. Liga": 0.000125
           }
         },
-        "T047": {
-          "name": "LES Connewitz Crusaders",
-          "rating": 2136.6711,
-          "power_rating": 2145.0791,
-          "form": 0.2333,
-          "rating_deviation": 120.1137,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.94427,
-          "league_probabilities": {
-            "1. Liga": 0.027593,
-            "2. Liga": 0.94427,
-            "3. Liga": 0.028137,
-            "4. Liga": 0.0
-          }
-        },
-        "T045": {
-          "name": "T\u00dc Phoenix",
-          "rating": 1850.0,
-          "power_rating": 1850.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.582225,
-          "league_probabilities": {
-            "1. Liga": 0.035617,
-            "2. Liga": 0.582225,
-            "3. Liga": 0.365853,
-            "4. Liga": 0.016306
-          }
-        },
-        "T007": {
-          "name": "DG Lotus",
-          "rating": 739.2733,
-          "power_rating": 739.2733,
-          "form": 0.0,
-          "rating_deviation": 116.0954,
+        "T015": {
+          "name": "LES Leutzscher Lappen",
+          "rating": 593.6682,
+          "power_rating": 587.6185,
+          "form": -0.1667,
+          "rating_deviation": 120.9943,
           "predicted_league": "4. Liga",
-          "league_confidence": 0.896035,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 2e-06,
-            "3. Liga": 0.103963,
-            "4. Liga": 0.896035
-          }
-        },
-        "T016": {
-          "name": "BeK F\u00f6rdeschwimmer",
-          "rating": 663.0743,
-          "power_rating": 658.4593,
-          "form": -0.1333,
-          "rating_deviation": 115.3752,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.949451,
+          "league_confidence": 0.973984,
           "league_probabilities": {
             "1. Liga": 0.0,
             "2. Liga": 0.0,
-            "3. Liga": 0.050549,
-            "4. Liga": 0.949451
-          }
-        },
-        "T035": {
-          "name": "404 Average Cookie Enjoyer",
-          "rating": 1250.0,
-          "power_rating": 1250.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.619494,
-          "league_probabilities": {
-            "1. Liga": 0.000437,
-            "2. Liga": 0.109912,
-            "3. Liga": 0.619494,
-            "4. Liga": 0.270157
-          }
-        },
-        "T029": {
-          "name": "LES GOOO",
-          "rating": 1303.6664,
-          "power_rating": 1297.5693,
-          "form": -0.2,
-          "rating_deviation": 101.6182,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.900862,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.017789,
-            "3. Liga": 0.900862,
-            "4. Liga": 0.081349
-          }
-        },
-        "T020": {
-          "name": "Purrfect Aim",
-          "rating": 823.5801,
-          "power_rating": 821.4275,
-          "form": -0.0667,
-          "rating_deviation": 107.6314,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.814439,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 7e-06,
-            "3. Liga": 0.185554,
-            "4. Liga": 0.814439
-          }
-        },
-        "T004": {
-          "name": "AIX Super C(lap)",
-          "rating": 810.0,
-          "power_rating": 810.0,
-          "form": 0.0,
-          "rating_deviation": 350.0,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.69344,
-          "league_probabilities": {
-            "1. Liga": 4e-06,
-            "2. Liga": 0.00957,
-            "3. Liga": 0.296986,
-            "4. Liga": 0.69344
-          }
-        },
-        "T053": {
-          "name": "bUDSweiser",
-          "rating": 1370.0423,
-          "power_rating": 1375.8261,
-          "form": 0.1667,
-          "rating_deviation": 115.6761,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.908782,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.047993,
-            "3. Liga": 0.908782,
-            "4. Liga": 0.043226
-          }
-        },
-        "T061": {
-          "name": "404 Average Cake Enjoyer",
-          "rating": 2655.5467,
-          "power_rating": 2634.0399,
-          "form": -0.5667,
-          "rating_deviation": 126.511,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.631763,
-          "league_probabilities": {
-            "1. Liga": 0.631763,
-            "2. Liga": 0.368216,
-            "3. Liga": 2.1e-05,
-            "4. Liga": 0.0
-          }
-        },
-        "T041": {
-          "name": "LUnatics Ludwigshafen",
-          "rating": 2281.3383,
-          "power_rating": 2313.5769,
-          "form": 0.9,
-          "rating_deviation": 119.4024,
-          "predicted_league": "2. Liga",
-          "league_confidence": 0.869485,
-          "league_probabilities": {
-            "1. Liga": 0.126969,
-            "2. Liga": 0.869485,
-            "3. Liga": 0.003546,
-            "4. Liga": 0.0
-          }
-        },
-        "T038": {
-          "name": "THM Knights",
-          "rating": 1236.8018,
-          "power_rating": 1252.7415,
-          "form": 0.4667,
-          "rating_deviation": 113.8545,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.861554,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.012218,
-            "3. Liga": 0.861554,
-            "4. Liga": 0.126228
-          }
-        },
-        "T013": {
-          "name": "UKGrrrS\u00fc\u00dfm\u00e4use",
-          "rating": 154.0919,
-          "power_rating": 117.9655,
-          "form": -1.0,
-          "rating_deviation": 120.4212,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.999981,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.0,
-            "3. Liga": 1.9e-05,
-            "4. Liga": 0.999981
-          }
-        },
-        "T027": {
-          "name": "KIT SC [k\u0153ri]werk addicted tryhards",
-          "rating": 990.5445,
-          "power_rating": 995.708,
-          "form": 0.1667,
-          "rating_deviation": 103.2707,
-          "predicted_league": "4. Liga",
-          "league_confidence": 0.525535,
-          "league_probabilities": {
-            "1. Liga": 0.0,
-            "2. Liga": 0.000194,
-            "3. Liga": 0.474271,
-            "4. Liga": 0.525535
+            "3. Liga": 0.026016,
+            "4. Liga": 0.973984
           }
         },
         "T008": {
@@ -19896,34 +19896,34 @@
             "4. Liga": 0.996494
           }
         },
-        "T026": {
-          "name": "Bielefeld Sapphire",
-          "rating": 1661.3322,
-          "power_rating": 1640.6492,
-          "form": -0.5333,
-          "rating_deviation": 129.2684,
-          "predicted_league": "3. Liga",
-          "league_confidence": 0.657726,
+        "T030": {
+          "name": "Haiground",
+          "rating": 839.3289,
+          "power_rating": 804.7882,
+          "form": -0.8667,
+          "rating_deviation": 132.8486,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.819331,
           "league_probabilities": {
-            "1. Liga": 1.7e-05,
-            "2. Liga": 0.340073,
-            "3. Liga": 0.657726,
-            "4. Liga": 0.002184
+            "1. Liga": 0.0,
+            "2. Liga": 1.7e-05,
+            "3. Liga": 0.180652,
+            "4. Liga": 0.819331
           }
         },
-        "T062": {
-          "name": "HGI Amber",
-          "rating": 2644.0818,
-          "power_rating": 2625.2347,
-          "form": -0.5,
-          "rating_deviation": 125.6472,
-          "predicted_league": "1. Liga",
-          "league_confidence": 0.616834,
+        "T016": {
+          "name": "BeK F\u00f6rdeschwimmer",
+          "rating": 663.0743,
+          "power_rating": 658.4593,
+          "form": -0.1333,
+          "rating_deviation": 115.3752,
+          "predicted_league": "4. Liga",
+          "league_confidence": 0.949451,
           "league_probabilities": {
-            "1. Liga": 0.616834,
-            "2. Liga": 0.383143,
-            "3. Liga": 2.4e-05,
-            "4. Liga": 0.0
+            "1. Liga": 0.0,
+            "2. Liga": 0.0,
+            "3. Liga": 0.050549,
+            "4. Liga": 0.949451
           }
         },
         "T081": {
