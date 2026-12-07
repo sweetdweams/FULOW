@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.14-b */
+/* Webseite version = 1.2.14.1-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
@@ -1968,6 +1968,7 @@ async function teamsPage() {
     const selectedLeague = leagueSelect ? leagueSelect.value : (urlLeague || '');
 
     const teams = data.teams
+      .filter(team => !currentSeason || !team.season || team.season === currentSeason)
       .filter(team => team.name.toLowerCase().includes(query))
       .filter(team => !selectedLeague || team.league === selectedLeague)
       .sort((a,b) => sort === 'name' ? a.name.localeCompare(b.name) : sort === 'matches' ? b.matches_played - a.matches_played : (Number(b.power_rating ?? b.rating) - Number(a.power_rating ?? a.rating)));
@@ -3276,10 +3277,35 @@ function resultsPanel(team, predictionHistory) {
       || String(row.rating_source || '').toLowerCase().includes('wildcard')
       || String(row.league || '').toLowerCase().includes('wildcard');
   };
-  const teamRows = (predictionHistory || []).filter(row =>
-    (row.team_a_id === team.id || row.team_b_id === team.id) &&
-    !isWildcardMatch(row)
-  );
+  const parseMatchDateMs = rawDate => {
+    const clean = String(rawDate || '').split(';')[0].trim();
+    const m = clean.match(/^(\d{2})\.(\d{2})\.(\d{4})(?:\s+(\d{2}):(\d{2})(?::(\d{2}))?)?$/);
+    if (m) {
+      return Date.UTC(
+        Number(m[3]),
+        Number(m[2]) - 1,
+        Number(m[1]),
+        Number(m[4] || 0),
+        Number(m[5] || 0),
+        Number(m[6] || 0)
+      );
+    }
+    const parsed = Date.parse(clean);
+    return Number.isFinite(parsed) ? parsed : 0;
+  };
+  const teamRows = (predictionHistory || [])
+    .filter(row =>
+      (row.team_a_id === team.id || row.team_b_id === team.id) &&
+      !isWildcardMatch(row)
+    )
+    .sort((a, b) => {
+      const seasonCmp = String(a.season || '').localeCompare(String(b.season || ''));
+      if (seasonCmp !== 0) return seasonCmp;
+      const mdA = Number(a.matchday);
+      const mdB = Number(b.matchday);
+      if (Number.isFinite(mdA) && Number.isFinite(mdB) && mdA !== mdB) return mdA - mdB;
+      return parseMatchDateMs(a.date) - parseMatchDateMs(b.date);
+    });
   const seenMatches = new Set();
   const dedupedRows = [];
   for (let i = teamRows.length - 1; i >= 0; i--) {
@@ -3722,11 +3748,59 @@ function initTheme() {
 
   applyTheme();
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', mountHeaderControls);
-  } else {
+  const mountSharedUI = () => {
     mountHeaderControls();
+    mountMaintenanceBanner();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountSharedUI);
+  } else {
+    mountSharedUI();
   }
+}
+
+function mountMaintenanceBanner() {
+  if (!document.body || document.querySelector('#maintenance-toast')) return;
+
+  try {
+    if (sessionStorage.getItem('fulow-maintenance-dismissed') === '1') return;
+  } catch (error) {}
+
+  const title = element('strong', { className: 'maintenance-toast-title', text: 'Wartung' });
+  const closeBtn = element('button', {
+    className: 'maintenance-toast-close',
+    text: '×',
+    attributes: {
+      type: 'button',
+      'aria-label': 'Wartungshinweis schließen',
+      title: 'Schließen'
+    }
+  });
+
+  const headerRow = element('div', { className: 'maintenance-toast-header' }, [title, closeBtn]);
+  const bodyText = element('p', {
+    className: 'maintenance-toast-text',
+    text: 'Aktuell findet ein struktureller Umbau statt. Es kann daher vereinzelt zu Fehlern in den Daten kommen.'
+  });
+
+  const toast = element('aside', {
+    className: 'maintenance-toast',
+    attributes: {
+      id: 'maintenance-toast',
+      role: 'status',
+      'aria-live': 'polite'
+    }
+  }, [headerRow, bodyText]);
+
+  closeBtn.addEventListener('click', () => {
+    try {
+      sessionStorage.setItem('fulow-maintenance-dismissed', '1');
+    } catch (error) {}
+    toast.remove();
+  });
+
+  document.body.append(toast);
 }
 
 function initWelcomeModal() {
