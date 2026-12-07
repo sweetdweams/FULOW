@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T20:21:16+00:00",
-  "rating_updated_at": "2026-12-06T20:21:16+00:00",
+  "generated_at": "2026-12-06T23:02:10+00:00",
+  "rating_updated_at": "2026-12-06T23:02:10+00:00",
   "matchday_timestamps": {
     "0": "2026-11-29T10:23:54+00:00",
     "1": "2026-10-25T20:00:00+00:00",
@@ -10,9 +10,9 @@
     "5": "2026-11-25T11:02:07+00:00",
     "6": "2026-12-04T13:04:33+00:00",
     "17": "2026-11-29T09:40:11+00:00",
-    "7": "2026-12-06T20:21:16+00:00"
+    "7": "2026-12-06T23:02:10+00:00"
   },
-  "rating_date": "02.12.2026 22:43",
+  "rating_date": "06.12.2026 21:26",
   "season": "Season WiSe26/27",
   "matchday": 7,
   "published_matchdays": {
@@ -66,19 +66,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 974.6047,
-      "power_rating": 993.0576,
+      "rating": 974.7523,
+      "power_rating": 993.2548,
       "form": 0.5333,
-      "rating_deviation": 115.3304,
+      "rating_deviation": 115.6406,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.529723,
-      "league_uncertainty": 213.7782,
+      "league_confidence": 0.529333,
+      "league_uncertainty": 213.9456,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.000274,
-        "3. Liga": 0.470003,
-        "4. Liga": 0.529723
+        "2. Liga": 0.000277,
+        "3. Liga": 0.470389,
+        "4. Liga": 0.529333
       }
     },
     {
@@ -106,30 +106,6 @@
       }
     },
     {
-      "id": "T004",
-      "name": "AIX Super C(lap)",
-      "abbreviation": "AClap",
-      "season": "Season WiSe26/27",
-      "league": "4. Liga",
-      "group": "N",
-      "matchday": 7,
-      "initial_rating": 810.0,
-      "rating": 810.0,
-      "power_rating": 810.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "4. Liga",
-      "league_confidence": 0.69344,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 4e-06,
-        "2. Liga": 0.00957,
-        "3. Liga": 0.296986,
-        "4. Liga": 0.69344
-      }
-    },
-    {
       "id": "T005",
       "name": "Ilmenauer T.E.E.",
       "abbreviation": "TEE",
@@ -138,19 +114,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 821.0695,
-      "power_rating": 831.8008,
+      "rating": 821.3752,
+      "power_rating": 832.1334,
       "form": 0.3,
-      "rating_deviation": 119.2375,
+      "rating_deviation": 119.5358,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.794093,
-      "league_uncertainty": 215.9111,
+      "league_confidence": 0.793475,
+      "league_uncertainty": 216.0759,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 1.5e-05,
-        "3. Liga": 0.205892,
-        "4. Liga": 0.794093
+        "2. Liga": 1.6e-05,
+        "3. Liga": 0.206509,
+        "4. Liga": 0.793475
       }
     },
     {
@@ -186,19 +162,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 739.2733,
-      "power_rating": 739.2733,
+      "rating": 739.1097,
+      "power_rating": 739.1097,
       "form": 0.0,
-      "rating_deviation": 116.0954,
+      "rating_deviation": 116.4077,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.896035,
-      "league_uncertainty": 214.1918,
+      "league_confidence": 0.895993,
+      "league_uncertainty": 214.3612,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 2e-06,
-        "3. Liga": 0.103963,
-        "4. Liga": 0.896035
+        "3. Liga": 0.104005,
+        "4. Liga": 0.895993
       }
     },
     {
@@ -210,19 +186,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 461.9848,
-      "power_rating": 443.7093,
+      "rating": 462.0241,
+      "power_rating": 443.6873,
       "form": -0.5667,
-      "rating_deviation": 107.5028,
+      "rating_deviation": 107.8633,
       "matches_played": 9,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.996494,
-      "league_uncertainty": 209.6589,
+      "league_confidence": 0.99647,
+      "league_uncertainty": 209.8439,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.003506,
-        "4. Liga": 0.996494
+        "3. Liga": 0.00353,
+        "4. Liga": 0.99647
       }
     },
     {
@@ -234,19 +210,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 451.3768,
-      "power_rating": 444.5783,
+      "rating": 451.5559,
+      "power_rating": 444.7385,
       "form": -0.2,
-      "rating_deviation": 113.3082,
+      "rating_deviation": 113.6234,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.996019,
-      "league_uncertainty": 212.694,
+      "league_confidence": 0.995985,
+      "league_uncertainty": 212.8621,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.003981,
-        "4. Liga": 0.996019
+        "3. Liga": 0.004015,
+        "4. Liga": 0.995985
       }
     },
     {
@@ -258,43 +234,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 907.9427,
-      "power_rating": 903.2891,
+      "rating": 907.7633,
+      "power_rating": 903.0975,
       "form": -0.1333,
-      "rating_deviation": 116.3401,
+      "rating_deviation": 116.6447,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.689074,
-      "league_uncertainty": 214.3245,
+      "league_confidence": 0.689255,
+      "league_uncertainty": 214.49,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 5.5e-05,
-        "3. Liga": 0.310871,
-        "4. Liga": 0.689074
-      }
-    },
-    {
-      "id": "T011",
-      "name": "T\u00dc F\u00fcnf Freunde",
-      "abbreviation": "T\u00dcFF",
-      "season": "Season WiSe26/27",
-      "league": "4. Liga",
-      "group": "N",
-      "matchday": 7,
-      "initial_rating": 810.0,
-      "rating": 810.0,
-      "power_rating": 810.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "4. Liga",
-      "league_confidence": 0.69344,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 4e-06,
-        "2. Liga": 0.00957,
-        "3. Liga": 0.296986,
-        "4. Liga": 0.69344
+        "2. Liga": 5.6e-05,
+        "3. Liga": 0.310689,
+        "4. Liga": 0.689255
       }
     },
     {
@@ -306,19 +258,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 1001.8694,
-      "power_rating": 1005.4418,
+      "rating": 1002.0488,
+      "power_rating": 1005.63,
       "form": 0.1,
-      "rating_deviation": 119.0802,
+      "rating_deviation": 119.3744,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.506577,
-      "league_uncertainty": 215.8242,
+      "league_confidence": 0.506224,
+      "league_uncertainty": 215.9867,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.000381,
-        "3. Liga": 0.493042,
-        "4. Liga": 0.506577
+        "2. Liga": 0.000385,
+        "3. Liga": 0.49339,
+        "4. Liga": 0.506224
       }
     },
     {
@@ -330,19 +282,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 154.0919,
-      "power_rating": 117.9655,
+      "rating": 154.0525,
+      "power_rating": 117.8302,
       "form": -1.0,
-      "rating_deviation": 120.4212,
+      "rating_deviation": 120.7408,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.999981,
-      "league_uncertainty": 216.567,
+      "league_confidence": 0.99998,
+      "league_uncertainty": 216.7449,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 1.9e-05,
-        "4. Liga": 0.999981
+        "3. Liga": 2e-05,
+        "4. Liga": 0.99998
       }
     },
     {
@@ -354,19 +306,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 631.2578,
-      "power_rating": 638.5714,
+      "rating": 631.4193,
+      "power_rating": 638.7506,
       "form": 0.2,
-      "rating_deviation": 121.8925,
+      "rating_deviation": 122.1879,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.955809,
-      "league_uncertainty": 217.3885,
+      "league_confidence": 0.95561,
+      "league_uncertainty": 217.5543,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.044191,
-        "4. Liga": 0.955809
+        "3. Liga": 0.04439,
+        "4. Liga": 0.95561
       }
     },
     {
@@ -378,19 +330,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 593.6682,
-      "power_rating": 587.6185,
+      "rating": 593.8425,
+      "power_rating": 587.7783,
       "form": -0.1667,
-      "rating_deviation": 120.9943,
+      "rating_deviation": 121.2837,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.973984,
-      "league_uncertainty": 216.8862,
+      "league_confidence": 0.973852,
+      "league_uncertainty": 217.0478,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.026016,
-        "4. Liga": 0.973984
+        "3. Liga": 0.026148,
+        "4. Liga": 0.973852
       }
     },
     {
@@ -402,19 +354,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 663.0743,
-      "power_rating": 658.4593,
+      "rating": 662.9359,
+      "power_rating": 658.3082,
       "form": -0.1333,
-      "rating_deviation": 115.3752,
+      "rating_deviation": 115.6903,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.949451,
-      "league_uncertainty": 213.8024,
+      "league_confidence": 0.949389,
+      "league_uncertainty": 213.9725,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.050549,
-        "4. Liga": 0.949451
+        "3. Liga": 0.050611,
+        "4. Liga": 0.949389
       }
     },
     {
@@ -426,19 +378,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 370.2108,
-      "power_rating": 363.5295,
+      "rating": 370.0988,
+      "power_rating": 363.4039,
       "form": -0.1667,
-      "rating_deviation": 133.6277,
+      "rating_deviation": 133.8995,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.998007,
-      "league_uncertainty": 224.1793,
+      "league_confidence": 0.997997,
+      "league_uncertainty": 224.3414,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.001993,
-        "4. Liga": 0.998007
+        "3. Liga": 0.002003,
+        "4. Liga": 0.997997
       }
     },
     {
@@ -474,19 +426,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 621.9726,
-      "power_rating": 628.7888,
+      "rating": 621.8629,
+      "power_rating": 628.6988,
       "form": 0.2,
-      "rating_deviation": 113.6042,
+      "rating_deviation": 113.9328,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.962972,
-      "league_uncertainty": 212.8519,
+      "league_confidence": 0.962887,
+      "league_uncertainty": 213.0274,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.037028,
-        "4. Liga": 0.962972
+        "3. Liga": 0.037113,
+        "4. Liga": 0.962887
       }
     },
     {
@@ -498,43 +450,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 823.5801,
-      "power_rating": 821.4275,
+      "rating": 823.4255,
+      "power_rating": 821.2659,
       "form": -0.0667,
-      "rating_deviation": 107.6314,
+      "rating_deviation": 107.9752,
       "matches_played": 10,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.814439,
-      "league_uncertainty": 209.7249,
+      "league_confidence": 0.814444,
+      "league_uncertainty": 209.9015,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 7e-06,
-        "3. Liga": 0.185554,
-        "4. Liga": 0.814439
-      }
-    },
-    {
-      "id": "T021",
-      "name": "UKG Gopniki",
-      "abbreviation": "UKGG",
-      "season": "Season WiSe26/27",
-      "league": "4. Liga",
-      "group": "N",
-      "matchday": 7,
-      "initial_rating": 810.0,
-      "rating": 810.0,
-      "power_rating": 810.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "4. Liga",
-      "league_confidence": 0.69344,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 4e-06,
-        "2. Liga": 0.00957,
-        "3. Liga": 0.296986,
-        "4. Liga": 0.69344
+        "3. Liga": 0.185549,
+        "4. Liga": 0.814444
       }
     },
     {
@@ -546,19 +474,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 590.1916,
-      "power_rating": 587.0797,
+      "rating": 590.3754,
+      "power_rating": 587.2561,
       "form": -0.0833,
-      "rating_deviation": 124.4752,
+      "rating_deviation": 124.7719,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.973068,
-      "league_uncertainty": 218.8471,
+      "league_confidence": 0.972925,
+      "league_uncertainty": 219.016,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.026932,
-        "4. Liga": 0.973068
+        "3. Liga": 0.027075,
+        "4. Liga": 0.972925
       }
     },
     {
@@ -666,19 +594,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 990.5445,
-      "power_rating": 995.708,
+      "rating": 990.4243,
+      "power_rating": 995.6029,
       "form": 0.1667,
-      "rating_deviation": 103.2707,
+      "rating_deviation": 103.5707,
       "matches_played": 10,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.525535,
-      "league_uncertainty": 207.5207,
+      "league_confidence": 0.525719,
+      "league_uncertainty": 207.6702,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.000194,
-        "3. Liga": 0.474271,
-        "4. Liga": 0.525535
+        "2. Liga": 0.000196,
+        "3. Liga": 0.474086,
+        "4. Liga": 0.525719
       }
     },
     {
@@ -754,30 +682,6 @@
       }
     },
     {
-      "id": "T031",
-      "name": "Bremer Bestattungs Dienst",
-      "abbreviation": "BBD",
-      "season": "Season WiSe26/27",
-      "league": "3. Liga",
-      "group": "B",
-      "matchday": 7,
-      "initial_rating": 1250.0,
-      "rating": 1250.0,
-      "power_rating": 1250.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "3. Liga",
-      "league_confidence": 0.619494,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.000437,
-        "2. Liga": 0.109912,
-        "3. Liga": 0.619494,
-        "4. Liga": 0.270157
-      }
-    },
-    {
       "id": "T032",
       "name": "Mogontiacum",
       "abbreviation": "MOGO",
@@ -850,30 +754,6 @@
       }
     },
     {
-      "id": "T035",
-      "name": "404 Average Cookie Enjoyer",
-      "abbreviation": "404 KEKS",
-      "season": "Season WiSe26/27",
-      "league": "3. Liga",
-      "group": "B",
-      "matchday": 7,
-      "initial_rating": 1250.0,
-      "rating": 1250.0,
-      "power_rating": 1250.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "3. Liga",
-      "league_confidence": 0.619494,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.000437,
-        "2. Liga": 0.109912,
-        "3. Liga": 0.619494,
-        "4. Liga": 0.270157
-      }
-    },
-    {
       "id": "T036",
       "name": "AIX Au Huur",
       "abbreviation": "AIXAH",
@@ -898,30 +778,6 @@
       }
     },
     {
-      "id": "T037",
-      "name": "UKG Gl\u00fccksb\u00e4rchis",
-      "abbreviation": "UKGGB",
-      "season": "Season WiSe26/27",
-      "league": "3. Liga",
-      "group": "B",
-      "matchday": 7,
-      "initial_rating": 1250.0,
-      "rating": 1250.0,
-      "power_rating": 1250.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "3. Liga",
-      "league_confidence": 0.619494,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.000437,
-        "2. Liga": 0.109912,
-        "3. Liga": 0.619494,
-        "4. Liga": 0.270157
-      }
-    },
-    {
       "id": "T038",
       "name": "THM Knights",
       "abbreviation": "THM",
@@ -930,19 +786,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 1236.8018,
-      "power_rating": 1252.7415,
+      "rating": 1237.0877,
+      "power_rating": 1253.0716,
       "form": 0.4667,
-      "rating_deviation": 113.8545,
+      "rating_deviation": 114.1706,
       "matches_played": 7,
       "predicted_league": "3. Liga",
-      "league_confidence": 0.861554,
-      "league_uncertainty": 212.9855,
+      "league_confidence": 0.86158,
+      "league_uncertainty": 213.1547,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.012218,
-        "3. Liga": 0.861554,
-        "4. Liga": 0.126228
+        "2. Liga": 0.012325,
+        "3. Liga": 0.86158,
+        "4. Liga": 0.126095
       }
     },
     {
@@ -978,18 +834,18 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 2450,
-      "rating": 2386.7908,
-      "power_rating": 2365.9938,
+      "rating": 2386.7335,
+      "power_rating": 2365.8459,
       "form": -0.6333,
-      "rating_deviation": 109.4579,
+      "rating_deviation": 109.9347,
       "matches_played": 11,
       "predicted_league": "2. Liga",
-      "league_confidence": 0.820143,
-      "league_uncertainty": 210.6681,
+      "league_confidence": 0.820024,
+      "league_uncertainty": 210.9162,
       "league_probabilities": {
-        "1. Liga": 0.178549,
-        "2. Liga": 0.820143,
-        "3. Liga": 0.001309,
+        "1. Liga": 0.178649,
+        "2. Liga": 0.820024,
+        "3. Liga": 0.001327,
         "4. Liga": 0.0
       }
     },
@@ -1018,30 +874,6 @@
       }
     },
     {
-      "id": "T042",
-      "name": "UwUwutch",
-      "abbreviation": "UwU",
-      "season": "Season WiSe26/27",
-      "league": "2. Liga",
-      "group": "A",
-      "matchday": 7,
-      "initial_rating": 1850.0,
-      "rating": 1850.0,
-      "power_rating": 1850.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.582225,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.035617,
-        "2. Liga": 0.582225,
-        "3. Liga": 0.365853,
-        "4. Liga": 0.016306
-      }
-    },
-    {
       "id": "T043",
       "name": "KIT SC White Lotus",
       "abbreviation": "KITWL",
@@ -1063,54 +895,6 @@
         "2. Liga": 0.760162,
         "3. Liga": 0.238835,
         "4. Liga": 2.7e-05
-      }
-    },
-    {
-      "id": "T044",
-      "name": "LUNA Augsburg",
-      "abbreviation": "LUNA",
-      "season": "Season WiSe26/27",
-      "league": "2. Liga",
-      "group": "A",
-      "matchday": 7,
-      "initial_rating": 1850.0,
-      "rating": 1850.0,
-      "power_rating": 1850.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.582225,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.035617,
-        "2. Liga": 0.582225,
-        "3. Liga": 0.365853,
-        "4. Liga": 0.016306
-      }
-    },
-    {
-      "id": "T045",
-      "name": "T\u00dc Phoenix",
-      "abbreviation": "T\u00dcP",
-      "season": "Season WiSe26/27",
-      "league": "2. Liga",
-      "group": "A",
-      "matchday": 7,
-      "initial_rating": 1850.0,
-      "rating": 1850.0,
-      "power_rating": 1850.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.582225,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.035617,
-        "2. Liga": 0.582225,
-        "3. Liga": 0.365853,
-        "4. Liga": 0.016306
       }
     },
     {
@@ -1159,30 +943,6 @@
         "2. Liga": 0.94427,
         "3. Liga": 0.028137,
         "4. Liga": 0.0
-      }
-    },
-    {
-      "id": "T048",
-      "name": "UBTeufelsrochen",
-      "abbreviation": "UBT",
-      "season": "Season WiSe26/27",
-      "league": "2. Liga",
-      "group": "B",
-      "matchday": 7,
-      "initial_rating": 1850.0,
-      "rating": 1850.0,
-      "power_rating": 1850.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.582225,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.035617,
-        "2. Liga": 0.582225,
-        "3. Liga": 0.365853,
-        "4. Liga": 0.016306
       }
     },
     {
@@ -1255,30 +1015,6 @@
         "2. Liga": 0.461357,
         "3. Liga": 0.538072,
         "4. Liga": 0.000533
-      }
-    },
-    {
-      "id": "T052",
-      "name": "Bremer Rush Dienst",
-      "abbreviation": "BRD",
-      "season": "Season WiSe26/27",
-      "league": "2. Liga",
-      "group": "B",
-      "matchday": 7,
-      "initial_rating": 1850.0,
-      "rating": 1850.0,
-      "power_rating": 1850.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.582225,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.035617,
-        "2. Liga": 0.582225,
-        "3. Liga": 0.365853,
-        "4. Liga": 0.016306
       }
     },
     {
@@ -1402,30 +1138,6 @@
       }
     },
     {
-      "id": "T058",
-      "name": "Berlin B\u00fcrgergeld",
-      "abbreviation": "BBG",
-      "season": "Season WiSe26/27",
-      "league": "1. Liga",
-      "group": "N",
-      "matchday": 7,
-      "initial_rating": 2450,
-      "rating": 2450.0,
-      "power_rating": 2450.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.576013,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.389934,
-        "2. Liga": 0.576013,
-        "3. Liga": 0.033927,
-        "4. Liga": 0.000125
-      }
-    },
-    {
       "id": "T059",
       "name": "WUE X-Rays",
       "abbreviation": "WUE",
@@ -1434,43 +1146,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 2450,
-      "rating": 2850.665,
-      "power_rating": 2844.0655,
+      "rating": 2850.7349,
+      "power_rating": 2844.1164,
       "form": -0.1667,
-      "rating_deviation": 131.9912,
+      "rating_deviation": 132.3701,
       "matches_played": 7,
       "predicted_league": "1. Liga",
-      "league_confidence": 0.898429,
-      "league_uncertainty": 223.2077,
+      "league_confidence": 0.898243,
+      "league_uncertainty": 223.4319,
       "league_probabilities": {
-        "1. Liga": 0.898429,
-        "2. Liga": 0.101571,
+        "1. Liga": 0.898243,
+        "2. Liga": 0.101757,
         "3. Liga": 0.0,
         "4. Liga": 0.0
-      }
-    },
-    {
-      "id": "T060",
-      "name": "Darmadillos",
-      "abbreviation": "DA",
-      "season": "Season WiSe26/27",
-      "league": "1. Liga",
-      "group": "N",
-      "matchday": 7,
-      "initial_rating": 2450,
-      "rating": 2450.0,
-      "power_rating": 2450.0,
-      "form": 0.0,
-      "rating_deviation": 350.0,
-      "matches_played": 0,
-      "predicted_league": "2. Liga",
-      "league_confidence": 0.576013,
-      "league_uncertainty": 393.5734,
-      "league_probabilities": {
-        "1. Liga": 0.389934,
-        "2. Liga": 0.576013,
-        "3. Liga": 0.033927,
-        "4. Liga": 0.000125
       }
     },
     {
@@ -1722,19 +1410,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 968.0875,
-      "power_rating": 974.9315,
+      "rating": 968.206,
+      "power_rating": 975.0662,
       "form": 0.2,
-      "rating_deviation": 114.067,
+      "rating_deviation": 114.3357,
       "matches_played": 9,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.563509,
-      "league_uncertainty": 213.0992,
+      "league_confidence": 0.563218,
+      "league_uncertainty": 213.2432,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.000191,
-        "3. Liga": 0.4363,
-        "4. Liga": 0.563509
+        "2. Liga": 0.000193,
+        "3. Liga": 0.43659,
+        "4. Liga": 0.563218
       }
     },
     {
@@ -1746,19 +1434,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 357.3314,
-      "power_rating": 325.1786,
+      "rating": 357.1488,
+      "power_rating": 324.895,
       "form": -1.0,
-      "rating_deviation": 107.1761,
+      "rating_deviation": 107.5128,
       "matches_played": 9,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.999451,
-      "league_uncertainty": 209.4916,
+      "league_confidence": 0.999449,
+      "league_uncertainty": 209.664,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.000549,
-        "4. Liga": 0.999451
+        "3. Liga": 0.000551,
+        "4. Liga": 0.999449
       }
     },
     {
@@ -1770,19 +1458,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 1213.4966,
-      "power_rating": 1237.4341,
+      "rating": 1213.2236,
+      "power_rating": 1237.2131,
       "form": 0.6333,
-      "rating_deviation": 125.9868,
+      "rating_deviation": 126.2605,
       "matches_played": 7,
       "predicted_league": "3. Liga",
-      "league_confidence": 0.838568,
-      "league_uncertainty": 219.7104,
+      "league_confidence": 0.838143,
+      "league_uncertainty": 219.8675,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.012193,
-        "3. Liga": 0.838568,
-        "4. Liga": 0.149238
+        "2. Liga": 0.012212,
+        "3. Liga": 0.838143,
+        "4. Liga": 0.149645
       }
     },
     {
@@ -1794,19 +1482,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 837.5636,
-      "power_rating": 844.9216,
+      "rating": 837.6982,
+      "power_rating": 845.0734,
       "form": 0.2,
-      "rating_deviation": 122.6338,
+      "rating_deviation": 122.92,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.774373,
-      "league_uncertainty": 217.8051,
+      "league_confidence": 0.773996,
+      "league_uncertainty": 217.9663,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 2.3e-05,
-        "3. Liga": 0.225604,
-        "4. Liga": 0.774373
+        "2. Liga": 2.4e-05,
+        "3. Liga": 0.22598,
+        "4. Liga": 0.773996
       }
     },
     {
@@ -1866,19 +1554,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 609.1305,
-      "power_rating": 620.9445,
+      "rating": 609.2707,
+      "power_rating": 621.1076,
       "form": 0.3,
-      "rating_deviation": 131.2669,
+      "rating_deviation": 131.5206,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.959235,
-      "league_uncertainty": 222.7802,
+      "league_confidence": 0.959068,
+      "league_uncertainty": 222.9297,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.040765,
-        "4. Liga": 0.959235
+        "3. Liga": 0.040931,
+        "4. Liga": 0.959068
       }
     },
     {
@@ -1890,19 +1578,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 456.785,
-      "power_rating": 450.8172,
+      "rating": 456.6362,
+      "power_rating": 450.6537,
       "form": -0.1667,
-      "rating_deviation": 119.3545,
+      "rating_deviation": 119.6495,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.995124,
-      "league_uncertainty": 215.9757,
+      "league_confidence": 0.995107,
+      "league_uncertainty": 216.1389,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.004876,
-        "4. Liga": 0.995124
+        "3. Liga": 0.004893,
+        "4. Liga": 0.995107
       }
     },
     {
@@ -1914,19 +1602,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 490.1331,
-      "power_rating": 468.3325,
+      "rating": 489.9639,
+      "power_rating": 468.1124,
       "form": -0.6,
-      "rating_deviation": 121.1145,
+      "rating_deviation": 121.3971,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.99365,
-      "league_uncertainty": 216.9533,
+      "league_confidence": 0.993636,
+      "league_uncertainty": 217.1112,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.00635,
-        "4. Liga": 0.99365
+        "3. Liga": 0.006364,
+        "4. Liga": 0.993636
       }
     },
     {
@@ -1938,19 +1626,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 1162.0463,
-      "power_rating": 1169.6793,
+      "rating": 1162.3112,
+      "power_rating": 1169.9609,
       "form": 0.2,
-      "rating_deviation": 127.2165,
+      "rating_deviation": 127.4955,
       "matches_played": 7,
       "predicted_league": "3. Liga",
-      "league_confidence": 0.761623,
-      "league_uncertainty": 220.4179,
+      "league_confidence": 0.761802,
+      "league_uncertainty": 220.579,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.005368,
-        "3. Liga": 0.761623,
-        "4. Liga": 0.233008
+        "2. Liga": 0.005417,
+        "3. Liga": 0.761802,
+        "4. Liga": 0.232781
       }
     },
     {
@@ -1962,19 +1650,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 628.6992,
-      "power_rating": 619.1599,
+      "rating": 628.8037,
+      "power_rating": 619.2394,
       "form": -0.2667,
-      "rating_deviation": 119.2415,
+      "rating_deviation": 119.5537,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.964505,
-      "league_uncertainty": 215.9133,
+      "league_confidence": 0.964363,
+      "league_uncertainty": 216.0858,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 0.0,
-        "3. Liga": 0.035495,
-        "4. Liga": 0.964505
+        "3. Liga": 0.035637,
+        "4. Liga": 0.964363
       }
     },
     {
@@ -1986,19 +1674,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 1111.505,
-      "power_rating": 1115.2593,
+      "rating": 1111.2487,
+      "power_rating": 1115.0112,
       "form": 0.1,
-      "rating_deviation": 125.142,
+      "rating_deviation": 125.4174,
       "matches_played": 7,
       "predicted_league": "3. Liga",
-      "league_confidence": 0.683603,
-      "league_uncertainty": 219.2271,
+      "league_confidence": 0.683072,
+      "league_uncertainty": 219.3844,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.002452,
-        "3. Liga": 0.683603,
-        "4. Liga": 0.313945
+        "2. Liga": 0.002459,
+        "3. Liga": 0.683072,
+        "4. Liga": 0.314469
       }
     },
     {
@@ -2010,19 +1698,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 785.5451,
-      "power_rating": 789.3419,
+      "rating": 785.3596,
+      "power_rating": 789.165,
       "form": 0.1,
-      "rating_deviation": 126.5581,
+      "rating_deviation": 126.8482,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.840926,
-      "league_uncertainty": 220.0385,
+      "league_confidence": 0.840937,
+      "league_uncertainty": 220.2055,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 9e-06,
-        "3. Liga": 0.159065,
-        "4. Liga": 0.840926
+        "3. Liga": 0.159053,
+        "4. Liga": 0.840937
       }
     },
     {
@@ -2034,19 +1722,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 881.1181,
-      "power_rating": 890.7513,
+      "rating": 881.2797,
+      "power_rating": 890.9309,
       "form": 0.2333,
-      "rating_deviation": 137.6168,
+      "rating_deviation": 137.8737,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.699125,
-      "league_uncertainty": 226.5798,
+      "league_confidence": 0.698724,
+      "league_uncertainty": 226.7359,
       "league_probabilities": {
         "1. Liga": 0.0,
-        "2. Liga": 0.000102,
-        "3. Liga": 0.300773,
-        "4. Liga": 0.699125
+        "2. Liga": 0.000104,
+        "3. Liga": 0.301172,
+        "4. Liga": 0.698724
       }
     },
     {
@@ -2058,19 +1746,19 @@
       "group": "N",
       "matchday": 7,
       "initial_rating": 810.0,
-      "rating": 833.6557,
-      "power_rating": 814.4485,
+      "rating": 833.3489,
+      "power_rating": 814.0943,
       "form": -0.5333,
-      "rating_deviation": 120.0449,
+      "rating_deviation": 120.3413,
       "matches_played": 7,
       "predicted_league": "4. Liga",
-      "league_confidence": 0.81573,
-      "league_uncertainty": 216.358,
+      "league_confidence": 0.815983,
+      "league_uncertainty": 216.5226,
       "league_probabilities": {
         "1. Liga": 0.0,
         "2. Liga": 1.1e-05,
-        "3. Liga": 0.184259,
-        "4. Liga": 0.81573
+        "3. Liga": 0.184005,
+        "4. Liga": 0.815983
       }
     }
   ]

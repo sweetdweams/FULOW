@@ -2,6 +2,9 @@
 - Datenaktualisierung
 ## 1.2.14.1-b
 - Datenaktualisierung & vollständig MD8 Predictions
+## 1.2.14.2-b
+- Korrektur fehlerhafter Anzeige beim Performance Rating
+- Warnhinweis zugefügt
 
 # 1.2.13-b -- 04.12.2026
 - Datenaktualisierung

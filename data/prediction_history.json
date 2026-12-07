@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:22:53+00:00",
+  "generated_at": "2026-12-06T23:33:46+00:00",
   "crosszone_history": [
     {
       "key": "Season SoSe26|0",
@@ -593,7 +593,7 @@
       "key": "Season WiSe26/27|7",
       "season": "Season WiSe26/27",
       "matchday": "7",
-      "date": "04.12.2026 21:00",
+      "date": "06.12.2026 21:26",
       "phase": "regular_season",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (7)",
       "zones": [
@@ -601,7 +601,7 @@
           "id": "1_2",
           "label": "1. Liga \u2194 2. Liga",
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         {
           "id": "2_3",
@@ -612,8 +612,8 @@
         {
           "id": "3_4",
           "label": "3. Liga \u2194 4. Liga",
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       ]
     }
@@ -10252,6 +10252,158 @@
       }
     },
     {
+      "match_id": "M322",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "10",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T019",
+      "team_b_id": "T007",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "KIT SC Spezi auf 1",
+      "team_b": "DG Lotus",
+      "probability_a": 0.264807,
+      "probability_b": 0.735193,
+      "confidence": 0.470386,
+      "correct": true,
+      "actual_winner_id": "T007",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M323",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "10",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T016",
+      "team_b_id": "T018",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "BeK F\u00f6rdeschwimmer",
+      "team_b": "DG Strix",
+      "probability_a": 0.765509,
+      "probability_b": 0.234491,
+      "confidence": 0.531019,
+      "correct": false,
+      "actual_winner_id": "T018",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M324",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "10",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T009",
+      "team_b_id": "T015",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Bremer Wasch Dienst",
+      "team_b": "LES Leutzscher Lappen",
+      "probability_a": 0.494927,
+      "probability_b": 0.505073,
+      "confidence": 0.010146,
+      "correct": false,
+      "actual_winner_id": "T009",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M325",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "10",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T017",
+      "team_b_id": "T022",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "LUNA Nova",
+      "team_b": "BUW Strays",
+      "probability_a": 0.471899,
+      "probability_b": 0.528101,
+      "confidence": 0.056202,
+      "correct": true,
+      "actual_winner_id": "T022",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M352",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "12",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T019",
+      "team_b_id": "T016",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "KIT SC Spezi auf 1",
+      "team_b": "BeK F\u00f6rdeschwimmer",
+      "probability_a": 0.505253,
+      "probability_b": 0.494747,
+      "confidence": 0.010507,
+      "correct": false,
+      "actual_winner_id": "T016",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M353",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "12",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T007",
+      "team_b_id": "T018",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "DG Lotus",
+      "team_b": "DG Strix",
+      "probability_a": 0.764742,
+      "probability_b": 0.235258,
+      "confidence": 0.529483,
+      "correct": false,
+      "actual_winner_id": "T018",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M354",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "12",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T022",
+      "team_b_id": "T009",
+      "score_a": 2,
+      "score_b": 3,
+      "team_a": "BUW Strays",
+      "team_b": "Bremer Wasch Dienst",
+      "probability_a": 0.136922,
+      "probability_b": 0.863078,
+      "confidence": 0.726156,
+      "correct": true,
+      "actual_winner_id": "T009",
+      "crossover_zones": {}
+    },
+    {
+      "match_id": "M355",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "12",
+      "phase": "Showdown 4. Liga",
+      "team_a_id": "T017",
+      "team_b_id": "T015",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "LUNA Nova",
+      "team_b": "LES Leutzscher Lappen",
+      "probability_a": 0.126916,
+      "probability_b": 0.873084,
+      "confidence": 0.746169,
+      "correct": true,
+      "actual_winner_id": "T015",
+      "crossover_zones": {}
+    },
+    {
       "match_id": "M302",
       "date": "10.06.2026",
       "season": "Season SoSe26",
@@ -10892,82 +11044,6 @@
       }
     },
     {
-      "match_id": "M322",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "10",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T019",
-      "team_b_id": "T007",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "KIT SC Spezi auf 1",
-      "team_b": "DG Lotus",
-      "probability_a": 0.264807,
-      "probability_b": 0.735193,
-      "confidence": 0.470386,
-      "correct": true,
-      "actual_winner_id": "T007",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M323",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "10",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T016",
-      "team_b_id": "T018",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "BeK F\u00f6rdeschwimmer",
-      "team_b": "DG Strix",
-      "probability_a": 0.765509,
-      "probability_b": 0.234491,
-      "confidence": 0.531019,
-      "correct": false,
-      "actual_winner_id": "T018",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M324",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "10",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T009",
-      "team_b_id": "T015",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Bremer Wasch Dienst",
-      "team_b": "LES Leutzscher Lappen",
-      "probability_a": 0.494927,
-      "probability_b": 0.505073,
-      "confidence": 0.010146,
-      "correct": false,
-      "actual_winner_id": "T009",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M325",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "10",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T017",
-      "team_b_id": "T022",
-      "score_a": 1,
-      "score_b": 3,
-      "team_a": "LUNA Nova",
-      "team_b": "BUW Strays",
-      "probability_a": 0.471899,
-      "probability_b": 0.528101,
-      "confidence": 0.056202,
-      "correct": true,
-      "actual_winner_id": "T022",
-      "crossover_zones": {}
-    },
-    {
       "match_id": "M326",
       "date": "10.06.2026",
       "season": "Season SoSe26",
@@ -11016,6 +11092,134 @@
       "confidence": 0.699754,
       "correct": false,
       "actual_winner_id": "T061",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2482.1266,
+          "sigma": 131.2105
+        },
+        "2_3": {
+          "rating": 1600.1264,
+          "sigma": 103.0869
+        },
+        "3_4": {
+          "rating": 1041.8766,
+          "sigma": 92.0958
+        }
+      }
+    },
+    {
+      "match_id": "M346",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "14",
+      "phase": "Relegation",
+      "team_a_id": "T041",
+      "team_b_id": "T050",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "LUnatics Ludwigshafen",
+      "team_b": "DG Athena",
+      "probability_a": 0.679604,
+      "probability_b": 0.320396,
+      "confidence": 0.359209,
+      "correct": true,
+      "actual_winner_id": "T041",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2482.1266,
+          "sigma": 131.2105
+        },
+        "2_3": {
+          "rating": 1600.1264,
+          "sigma": 103.0869
+        },
+        "3_4": {
+          "rating": 1041.8766,
+          "sigma": 92.0958
+        }
+      }
+    },
+    {
+      "match_id": "M347",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "14",
+      "phase": "Relegation",
+      "team_a_id": "T048",
+      "team_b_id": "T040",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "UBTeufelsrochen",
+      "team_b": "DG Elysium",
+      "probability_a": 0.551973,
+      "probability_b": 0.448027,
+      "confidence": 0.103946,
+      "correct": true,
+      "actual_winner_id": "T048",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2482.1266,
+          "sigma": 131.2105
+        },
+        "2_3": {
+          "rating": 1600.1264,
+          "sigma": 103.0869
+        },
+        "3_4": {
+          "rating": 1041.8766,
+          "sigma": 92.0958
+        }
+      }
+    },
+    {
+      "match_id": "M348",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "14",
+      "phase": "Relegation",
+      "team_a_id": "T047",
+      "team_b_id": "T042",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "LES Connewitz Crusaders",
+      "team_b": "UwUwutch",
+      "probability_a": 0.668474,
+      "probability_b": 0.331526,
+      "confidence": 0.336947,
+      "correct": true,
+      "actual_winner_id": "T047",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2482.1266,
+          "sigma": 131.2105
+        },
+        "2_3": {
+          "rating": 1600.1264,
+          "sigma": 103.0869
+        },
+        "3_4": {
+          "rating": 1041.8766,
+          "sigma": 92.0958
+        }
+      }
+    },
+    {
+      "match_id": "M349",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "14",
+      "phase": "Relegation",
+      "team_a_id": "T039",
+      "team_b_id": "T049",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "RUB Goats",
+      "team_b": "HSK Centauri",
+      "probability_a": 0.585991,
+      "probability_b": 0.414009,
+      "confidence": 0.171982,
+      "correct": true,
+      "actual_winner_id": "T039",
       "crossover_zones": {
         "1_2": {
           "rating": 2482.1266,
@@ -11160,134 +11364,6 @@
       }
     },
     {
-      "match_id": "M332",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T030",
-      "team_b_id": "T008",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "Haiground",
-      "team_b": "Skill IssUEH",
-      "probability_a": 0.7051,
-      "probability_b": 0.2949,
-      "confidence": 0.410201,
-      "correct": true,
-      "actual_winner_id": "T030",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
-        }
-      }
-    },
-    {
-      "match_id": "M333",
-      "date": "10.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T003",
-      "team_b_id": "T014",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "HSK Satyrus",
-      "team_b": "Hai Noon",
-      "probability_a": 0.781672,
-      "probability_b": 0.218328,
-      "confidence": 0.563344,
-      "correct": true,
-      "actual_winner_id": "T003",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
-        }
-      }
-    },
-    {
-      "match_id": "M334",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T002",
-      "team_b_id": "T011",
-      "score_a": 3,
-      "score_b": 1,
-      "team_a": "HsGL Pumas",
-      "team_b": "T\u00dc F\u00fcnf Freunde",
-      "probability_a": 0.617435,
-      "probability_b": 0.382565,
-      "confidence": 0.23487,
-      "correct": true,
-      "actual_winner_id": "T002",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
-        }
-      }
-    },
-    {
-      "match_id": "M335",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T038",
-      "team_b_id": "T010",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "THM Knights",
-      "team_b": "KIT SC Bober",
-      "probability_a": 0.690521,
-      "probability_b": 0.309479,
-      "confidence": 0.381041,
-      "correct": true,
-      "actual_winner_id": "T038",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
-        }
-      }
-    },
-    {
       "match_id": "M336",
       "date": "17.06.2026",
       "season": "Season SoSe26",
@@ -11412,6 +11488,326 @@
         "3_4": {
           "rating": 1035.9946,
           "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M344",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Relegation",
+      "team_a_id": "T057",
+      "team_b_id": "T062",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "T\u00dc Wyvern",
+      "team_b": "HGI Amber",
+      "probability_a": 0.648392,
+      "probability_b": 0.351608,
+      "confidence": 0.296783,
+      "correct": false,
+      "actual_winner_id": "T062",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M345",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Relegation",
+      "team_a_id": "T064",
+      "team_b_id": "T063",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "UEBertrieben gutaussehend",
+      "team_b": "KIT SC Eclipse",
+      "probability_a": 0.709525,
+      "probability_b": 0.290475,
+      "confidence": 0.419049,
+      "correct": true,
+      "actual_winner_id": "T064",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M350",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Playoffs",
+      "team_a_id": "T056",
+      "team_b_id": "T060",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "DG Infinite",
+      "team_b": "Darmadillos",
+      "probability_a": 0.863479,
+      "probability_b": 0.136521,
+      "confidence": 0.726957,
+      "correct": true,
+      "actual_winner_id": "T056",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M351",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Playoffs",
+      "team_a_id": "T055",
+      "team_b_id": "T061",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Hamburger Delfine",
+      "team_b": "404 Average Cake Enjoyer",
+      "probability_a": 0.799577,
+      "probability_b": 0.200423,
+      "confidence": 0.599154,
+      "correct": true,
+      "actual_winner_id": "T055",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M356",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Relegation",
+      "team_a_id": "T047",
+      "team_b_id": "T039",
+      "score_a": 2,
+      "score_b": 3,
+      "team_a": "LES Connewitz Crusaders",
+      "team_b": "RUB Goats",
+      "probability_a": 0.533412,
+      "probability_b": 0.466588,
+      "confidence": 0.066824,
+      "correct": false,
+      "actual_winner_id": "T039",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M357",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "15",
+      "phase": "Relegation",
+      "team_a_id": "T041",
+      "team_b_id": "T048",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "LUnatics Ludwigshafen",
+      "team_b": "UBTeufelsrochen",
+      "probability_a": 0.810866,
+      "probability_b": 0.189134,
+      "confidence": 0.621731,
+      "correct": true,
+      "actual_winner_id": "T041",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2490.5172,
+          "sigma": 132.0034
+        },
+        "2_3": {
+          "rating": 1610.0219,
+          "sigma": 105.53
+        },
+        "3_4": {
+          "rating": 1035.9946,
+          "sigma": 93.217
+        }
+      }
+    },
+    {
+      "match_id": "M332",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T030",
+      "team_b_id": "T008",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "Haiground",
+      "team_b": "Skill IssUEH",
+      "probability_a": 0.7051,
+      "probability_b": 0.2949,
+      "confidence": 0.410201,
+      "correct": true,
+      "actual_winner_id": "T030",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
+        }
+      }
+    },
+    {
+      "match_id": "M333",
+      "date": "10.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T003",
+      "team_b_id": "T014",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "HSK Satyrus",
+      "team_b": "Hai Noon",
+      "probability_a": 0.781672,
+      "probability_b": 0.218328,
+      "confidence": 0.563344,
+      "correct": true,
+      "actual_winner_id": "T003",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
+        }
+      }
+    },
+    {
+      "match_id": "M334",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T002",
+      "team_b_id": "T011",
+      "score_a": 3,
+      "score_b": 1,
+      "team_a": "HsGL Pumas",
+      "team_b": "T\u00dc F\u00fcnf Freunde",
+      "probability_a": 0.617435,
+      "probability_b": 0.382565,
+      "confidence": 0.23487,
+      "correct": true,
+      "actual_winner_id": "T002",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
+        }
+      }
+    },
+    {
+      "match_id": "M335",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T038",
+      "team_b_id": "T010",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "THM Knights",
+      "team_b": "KIT SC Bober",
+      "probability_a": 0.690521,
+      "probability_b": 0.309479,
+      "confidence": 0.381041,
+      "correct": true,
+      "actual_winner_id": "T038",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
         }
       }
     },
@@ -11544,402 +11940,6 @@
       }
     },
     {
-      "match_id": "M344",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Relegation",
-      "team_a_id": "T057",
-      "team_b_id": "T062",
-      "score_a": 1,
-      "score_b": 3,
-      "team_a": "T\u00dc Wyvern",
-      "team_b": "HGI Amber",
-      "probability_a": 0.648392,
-      "probability_b": 0.351608,
-      "confidence": 0.296783,
-      "correct": false,
-      "actual_winner_id": "T062",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
-      "match_id": "M345",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Relegation",
-      "team_a_id": "T064",
-      "team_b_id": "T063",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "UEBertrieben gutaussehend",
-      "team_b": "KIT SC Eclipse",
-      "probability_a": 0.709525,
-      "probability_b": 0.290475,
-      "confidence": 0.419049,
-      "correct": true,
-      "actual_winner_id": "T064",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
-      "match_id": "M346",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "14",
-      "phase": "Relegation",
-      "team_a_id": "T041",
-      "team_b_id": "T050",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "LUnatics Ludwigshafen",
-      "team_b": "DG Athena",
-      "probability_a": 0.679604,
-      "probability_b": 0.320396,
-      "confidence": 0.359209,
-      "correct": true,
-      "actual_winner_id": "T041",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2482.1266,
-          "sigma": 131.2105
-        },
-        "2_3": {
-          "rating": 1600.1264,
-          "sigma": 103.0869
-        },
-        "3_4": {
-          "rating": 1041.8766,
-          "sigma": 92.0958
-        }
-      }
-    },
-    {
-      "match_id": "M347",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "14",
-      "phase": "Relegation",
-      "team_a_id": "T048",
-      "team_b_id": "T040",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "UBTeufelsrochen",
-      "team_b": "DG Elysium",
-      "probability_a": 0.551973,
-      "probability_b": 0.448027,
-      "confidence": 0.103946,
-      "correct": true,
-      "actual_winner_id": "T048",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2482.1266,
-          "sigma": 131.2105
-        },
-        "2_3": {
-          "rating": 1600.1264,
-          "sigma": 103.0869
-        },
-        "3_4": {
-          "rating": 1041.8766,
-          "sigma": 92.0958
-        }
-      }
-    },
-    {
-      "match_id": "M348",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "14",
-      "phase": "Relegation",
-      "team_a_id": "T047",
-      "team_b_id": "T042",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "LES Connewitz Crusaders",
-      "team_b": "UwUwutch",
-      "probability_a": 0.668474,
-      "probability_b": 0.331526,
-      "confidence": 0.336947,
-      "correct": true,
-      "actual_winner_id": "T047",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2482.1266,
-          "sigma": 131.2105
-        },
-        "2_3": {
-          "rating": 1600.1264,
-          "sigma": 103.0869
-        },
-        "3_4": {
-          "rating": 1041.8766,
-          "sigma": 92.0958
-        }
-      }
-    },
-    {
-      "match_id": "M349",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "14",
-      "phase": "Relegation",
-      "team_a_id": "T039",
-      "team_b_id": "T049",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "RUB Goats",
-      "team_b": "HSK Centauri",
-      "probability_a": 0.585991,
-      "probability_b": 0.414009,
-      "confidence": 0.171982,
-      "correct": true,
-      "actual_winner_id": "T039",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2482.1266,
-          "sigma": 131.2105
-        },
-        "2_3": {
-          "rating": 1600.1264,
-          "sigma": 103.0869
-        },
-        "3_4": {
-          "rating": 1041.8766,
-          "sigma": 92.0958
-        }
-      }
-    },
-    {
-      "match_id": "M350",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Playoffs",
-      "team_a_id": "T056",
-      "team_b_id": "T060",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "DG Infinite",
-      "team_b": "Darmadillos",
-      "probability_a": 0.863479,
-      "probability_b": 0.136521,
-      "confidence": 0.726957,
-      "correct": true,
-      "actual_winner_id": "T056",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
-      "match_id": "M351",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Playoffs",
-      "team_a_id": "T055",
-      "team_b_id": "T061",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Hamburger Delfine",
-      "team_b": "404 Average Cake Enjoyer",
-      "probability_a": 0.799577,
-      "probability_b": 0.200423,
-      "confidence": 0.599154,
-      "correct": true,
-      "actual_winner_id": "T055",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
-      "match_id": "M352",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "12",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T019",
-      "team_b_id": "T016",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "KIT SC Spezi auf 1",
-      "team_b": "BeK F\u00f6rdeschwimmer",
-      "probability_a": 0.505253,
-      "probability_b": 0.494747,
-      "confidence": 0.010507,
-      "correct": false,
-      "actual_winner_id": "T016",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M353",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "12",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T007",
-      "team_b_id": "T018",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "DG Lotus",
-      "team_b": "DG Strix",
-      "probability_a": 0.764742,
-      "probability_b": 0.235258,
-      "confidence": 0.529483,
-      "correct": false,
-      "actual_winner_id": "T018",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M354",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "12",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T022",
-      "team_b_id": "T009",
-      "score_a": 2,
-      "score_b": 3,
-      "team_a": "BUW Strays",
-      "team_b": "Bremer Wasch Dienst",
-      "probability_a": 0.136922,
-      "probability_b": 0.863078,
-      "confidence": 0.726156,
-      "correct": true,
-      "actual_winner_id": "T009",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M355",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "12",
-      "phase": "Showdown 4. Liga",
-      "team_a_id": "T017",
-      "team_b_id": "T015",
-      "score_a": 1,
-      "score_b": 3,
-      "team_a": "LUNA Nova",
-      "team_b": "LES Leutzscher Lappen",
-      "probability_a": 0.126916,
-      "probability_b": 0.873084,
-      "confidence": 0.746169,
-      "correct": true,
-      "actual_winner_id": "T015",
-      "crossover_zones": {}
-    },
-    {
-      "match_id": "M356",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Relegation",
-      "team_a_id": "T047",
-      "team_b_id": "T039",
-      "score_a": 2,
-      "score_b": 3,
-      "team_a": "LES Connewitz Crusaders",
-      "team_b": "RUB Goats",
-      "probability_a": 0.533412,
-      "probability_b": 0.466588,
-      "confidence": 0.066824,
-      "correct": false,
-      "actual_winner_id": "T039",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
-      "match_id": "M357",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "15",
-      "phase": "Relegation",
-      "team_a_id": "T041",
-      "team_b_id": "T048",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "LUnatics Ludwigshafen",
-      "team_b": "UBTeufelsrochen",
-      "probability_a": 0.810866,
-      "probability_b": 0.189134,
-      "confidence": 0.621731,
-      "correct": true,
-      "actual_winner_id": "T041",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2490.5172,
-          "sigma": 132.0034
-        },
-        "2_3": {
-          "rating": 1610.0219,
-          "sigma": 105.53
-        },
-        "3_4": {
-          "rating": 1035.9946,
-          "sigma": 93.217
-        }
-      }
-    },
-    {
       "match_id": "M358",
       "date": "17.06.2026",
       "season": "Season SoSe26",
@@ -11956,6 +11956,70 @@
       "confidence": 0.261061,
       "correct": false,
       "actual_winner_id": "T055",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
+        }
+      }
+    },
+    {
+      "match_id": "M367",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T057",
+      "team_b_id": "T039",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "T\u00dc Wyvern",
+      "team_b": "RUB Goats",
+      "probability_a": 0.767481,
+      "probability_b": 0.232519,
+      "confidence": 0.534962,
+      "correct": true,
+      "actual_winner_id": "T057",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2496.9882,
+          "sigma": 129.9849
+        },
+        "2_3": {
+          "rating": 1618.3934,
+          "sigma": 104.0564
+        },
+        "3_4": {
+          "rating": 1043.2633,
+          "sigma": 92.7641
+        }
+      }
+    },
+    {
+      "match_id": "M368",
+      "date": "17.06.2026",
+      "season": "Season SoSe26",
+      "matchday": "16",
+      "phase": "Relegation",
+      "team_a_id": "T063",
+      "team_b_id": "T041",
+      "score_a": 3,
+      "score_b": 1,
+      "team_a": "KIT SC Eclipse",
+      "team_b": "LUnatics Ludwigshafen",
+      "probability_a": 0.612476,
+      "probability_b": 0.387524,
+      "confidence": 0.224953,
+      "correct": true,
+      "actual_winner_id": "T063",
       "crossover_zones": {
         "1_2": {
           "rating": 2496.9882,
@@ -12224,70 +12288,6 @@
         "3_4": {
           "rating": 1063.071,
           "sigma": 93.5389
-        }
-      }
-    },
-    {
-      "match_id": "M367",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T057",
-      "team_b_id": "T039",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "T\u00dc Wyvern",
-      "team_b": "RUB Goats",
-      "probability_a": 0.767481,
-      "probability_b": 0.232519,
-      "confidence": 0.534962,
-      "correct": true,
-      "actual_winner_id": "T057",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
-        }
-      }
-    },
-    {
-      "match_id": "M368",
-      "date": "17.06.2026",
-      "season": "Season SoSe26",
-      "matchday": "16",
-      "phase": "Relegation",
-      "team_a_id": "T063",
-      "team_b_id": "T041",
-      "score_a": 3,
-      "score_b": 1,
-      "team_a": "KIT SC Eclipse",
-      "team_b": "LUnatics Ludwigshafen",
-      "probability_a": 0.612476,
-      "probability_b": 0.387524,
-      "confidence": 0.224953,
-      "correct": true,
-      "actual_winner_id": "T063",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2496.9882,
-          "sigma": 129.9849
-        },
-        "2_3": {
-          "rating": 1618.3934,
-          "sigma": 104.0564
-        },
-        "3_4": {
-          "rating": 1043.2633,
-          "sigma": 92.7641
         }
       }
     },
@@ -20279,15 +20279,47 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M628",
+      "date": "01.12.2026 20:21",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T072",
+      "team_b_id": "T027",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Mia san Meta",
+      "team_b": "KIT SC [k\u0153ri]werk addicted tryhards",
+      "probability_a": 0.374175,
+      "probability_b": 0.625825,
+      "confidence": 0.644378,
+      "correct": false,
+      "actual_winner_id": "T072",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20311,15 +20343,79 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M634",
+      "date": "02.12.2026 18:25",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T022",
+      "team_b_id": "T084",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "BUW Strays",
+      "team_b": "UKGarKeinPlan",
+      "probability_a": 0.263765,
+      "probability_b": 0.736235,
+      "confidence": 0.539485,
+      "correct": false,
+      "actual_winner_id": "T022",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M633",
+      "date": "02.12.2026 20:27",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T007",
+      "team_b_id": "T014",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "DG Lotus",
+      "team_b": "Hai Noon",
+      "probability_a": 0.597941,
+      "probability_b": 0.402059,
+      "confidence": 0.56715,
+      "correct": false,
+      "actual_winner_id": "T014",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20343,15 +20439,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20375,15 +20471,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20407,15 +20503,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20439,15 +20535,47 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M638",
+      "date": "02.12.2026 21:07",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T009",
+      "team_b_id": "T073",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Bremer Wasch Dienst",
+      "team_b": "AIX Super C9",
+      "probability_a": 0.762939,
+      "probability_b": 0.237061,
+      "confidence": 0.719808,
+      "correct": true,
+      "actual_winner_id": "T009",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20471,15 +20599,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20503,15 +20631,79 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M632",
+      "date": "02.12.2026 21:18",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T019",
+      "team_b_id": "T085",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "KIT SC Spezi auf 1",
+      "team_b": "OVGU Esports",
+      "probability_a": 0.409476,
+      "probability_b": 0.590524,
+      "confidence": 0.618964,
+      "correct": true,
+      "actual_winner_id": "T085",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M635",
+      "date": "02.12.2026 21:23",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T078",
+      "team_b_id": "T079",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "KIT SC Ragebait Raudis",
+      "team_b": "UKG GutGuterAmGutesten",
+      "probability_a": 0.559826,
+      "probability_b": 0.440174,
+      "confidence": 0.39207,
+      "correct": true,
+      "actual_winner_id": "T078",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20535,15 +20727,207 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M625",
+      "date": "02.12.2026 21:36",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T074",
+      "team_b_id": "T038",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "T\u00dc V\u00ed\u00f0\u00f3pnir",
+      "team_b": "THM Knights",
+      "probability_a": 0.662566,
+      "probability_b": 0.337434,
+      "confidence": 0.66103,
+      "correct": false,
+      "actual_winner_id": "T038",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M631",
+      "date": "02.12.2026 21:41",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T016",
+      "team_b_id": "T075",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "BeK F\u00f6rdeschwimmer",
+      "team_b": "DA Wasted Pawtential",
+      "probability_a": 0.414884,
+      "probability_b": 0.585116,
+      "confidence": 0.582488,
+      "correct": true,
+      "actual_winner_id": "T075",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M636",
+      "date": "02.12.2026 21:45",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T015",
+      "team_b_id": "T080",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "LES Leutzscher Lappen",
+      "team_b": "DA Meowfia",
+      "probability_a": 0.36105,
+      "probability_b": 0.63895,
+      "confidence": 0.613543,
+      "correct": false,
+      "actual_winner_id": "T015",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M630",
+      "date": "02.12.2026 21:48",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T005",
+      "team_b_id": "T086",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Ilmenauer T.E.E.",
+      "team_b": "HSMW Esports Quacksalber",
+      "probability_a": 0.490488,
+      "probability_b": 0.509512,
+      "confidence": 0.325758,
+      "correct": false,
+      "actual_winner_id": "T005",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M629",
+      "date": "02.12.2026 21:54",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T010",
+      "team_b_id": "T012",
+      "score_a": 2,
+      "score_b": 3,
+      "team_a": "KIT SC Bober",
+      "team_b": "ESUG PlatParty",
+      "probability_a": 0.562849,
+      "probability_b": 0.437151,
+      "confidence": 0.572931,
+      "correct": false,
+      "actual_winner_id": "T012",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M626",
+      "date": "02.12.2026 21:58",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T083",
+      "team_b_id": "T081",
+      "score_a": 2,
+      "score_b": 3,
+      "team_a": "OSGG Pink DinOS",
+      "team_b": "DA Katerstrophe",
+      "probability_a": 0.653671,
+      "probability_b": 0.346329,
+      "confidence": 0.537921,
+      "correct": false,
+      "actual_winner_id": "T081",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20567,15 +20951,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20599,15 +20983,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20631,15 +21015,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20663,15 +21047,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20695,15 +21079,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20727,15 +21111,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20759,15 +21143,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20791,15 +21175,111 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M627",
+      "date": "02.12.2026 22:35",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T020",
+      "team_b_id": "T002",
+      "score_a": 2,
+      "score_b": 3,
+      "team_a": "Purrfect Aim",
+      "team_b": "HsGL Pumas",
+      "probability_a": 0.530579,
+      "probability_b": 0.469421,
+      "confidence": 0.421792,
+      "correct": false,
+      "actual_winner_id": "T002",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M637",
+      "date": "02.12.2026 22:37",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T082",
+      "team_b_id": "T017",
+      "score_a": 3,
+      "score_b": 2,
+      "team_a": "DG Orion",
+      "team_b": "LUNA Nova",
+      "probability_a": 0.646407,
+      "probability_b": 0.353593,
+      "confidence": 0.654437,
+      "correct": true,
+      "actual_winner_id": "T082",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
+        }
+      }
+    },
+    {
+      "match_id": "M639",
+      "date": "02.12.2026 22:43",
+      "season": "Season WiSe26/27",
+      "matchday": "7",
+      "phase": "Regular Season",
+      "team_a_id": "T008",
+      "team_b_id": "T013",
+      "score_a": 3,
+      "score_b": 0,
+      "team_a": "Skill IssUEH",
+      "team_b": "UKGrrrS\u00fc\u00dfm\u00e4use",
+      "probability_a": 0.793132,
+      "probability_b": 0.206868,
+      "confidence": 0.734133,
+      "correct": true,
+      "actual_winner_id": "T008",
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2419.5519,
+          "sigma": 147.9338
+        },
+        "2_3": {
+          "rating": 1673.1465,
+          "sigma": 93.7245
+        },
+        "3_4": {
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20823,15 +21303,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20855,15 +21335,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
@@ -20879,29 +21359,29 @@
       "score_b": 1,
       "team_a": "WUE X-Rays",
       "team_b": "DG Elysium",
-      "probability_a": 0.783904,
-      "probability_b": 0.216096,
-      "confidence": 0.747708,
+      "probability_a": 0.745836,
+      "probability_b": 0.254164,
+      "confidence": 0.721549,
       "correct": true,
       "actual_winner_id": "T059",
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     },
     {
       "match_id": "M531",
-      "date": "",
+      "date": "06.12.2026 21:26",
       "season": "Season WiSe26/27",
       "matchday": "7",
       "phase": "Regular Season",
@@ -20911,503 +21391,23 @@
       "score_b": 0,
       "team_a": "bUDSweiser",
       "team_b": "ESUG L\u00fcckenf\u00fcller",
-      "probability_a": 0.756754,
-      "probability_b": 0.243246,
-      "confidence": 0.751723,
+      "probability_a": 0.756717,
+      "probability_b": 0.243283,
+      "confidence": 0.751708,
       "correct": true,
       "actual_winner_id": "T053",
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M628",
-      "date": "01.12.2026 20:21",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T072",
-      "team_b_id": "T027",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Mia san Meta",
-      "team_b": "KIT SC [k\u0153ri]werk addicted tryhards",
-      "probability_a": 0.376791,
-      "probability_b": 0.623209,
-      "confidence": 0.642814,
-      "correct": false,
-      "actual_winner_id": "T072",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M634",
-      "date": "02.12.2026 18:25",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T022",
-      "team_b_id": "T084",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "BUW Strays",
-      "team_b": "UKGarKeinPlan",
-      "probability_a": 0.264745,
-      "probability_b": 0.735255,
-      "confidence": 0.54089,
-      "correct": false,
-      "actual_winner_id": "T022",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M633",
-      "date": "02.12.2026 20:27",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T007",
-      "team_b_id": "T014",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "DG Lotus",
-      "team_b": "Hai Noon",
-      "probability_a": 0.595306,
-      "probability_b": 0.404694,
-      "confidence": 0.563557,
-      "correct": false,
-      "actual_winner_id": "T014",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M638",
-      "date": "02.12.2026 21:07",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T009",
-      "team_b_id": "T073",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Bremer Wasch Dienst",
-      "team_b": "AIX Super C9",
-      "probability_a": 0.761035,
-      "probability_b": 0.238965,
-      "confidence": 0.719058,
-      "correct": true,
-      "actual_winner_id": "T009",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M632",
-      "date": "02.12.2026 21:18",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T019",
-      "team_b_id": "T085",
-      "score_a": 0,
-      "score_b": 3,
-      "team_a": "KIT SC Spezi auf 1",
-      "team_b": "OVGU Esports",
-      "probability_a": 0.410172,
-      "probability_b": 0.589828,
-      "confidence": 0.618739,
-      "correct": true,
-      "actual_winner_id": "T085",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M635",
-      "date": "02.12.2026 21:23",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T078",
-      "team_b_id": "T079",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "KIT SC Ragebait Raudis",
-      "team_b": "UKG GutGuterAmGutesten",
-      "probability_a": 0.559622,
-      "probability_b": 0.440378,
-      "confidence": 0.395458,
-      "correct": true,
-      "actual_winner_id": "T078",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M625",
-      "date": "02.12.2026 21:36",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T074",
-      "team_b_id": "T038",
-      "score_a": 1,
-      "score_b": 3,
-      "team_a": "T\u00dc V\u00ed\u00f0\u00f3pnir",
-      "team_b": "THM Knights",
-      "probability_a": 0.664637,
-      "probability_b": 0.335363,
-      "confidence": 0.6624,
-      "correct": false,
-      "actual_winner_id": "T038",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M631",
-      "date": "02.12.2026 21:41",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T016",
-      "team_b_id": "T075",
-      "score_a": 1,
-      "score_b": 3,
-      "team_a": "BeK F\u00f6rdeschwimmer",
-      "team_b": "DA Wasted Pawtential",
-      "probability_a": 0.413773,
-      "probability_b": 0.586227,
-      "confidence": 0.583096,
-      "correct": true,
-      "actual_winner_id": "T075",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M636",
-      "date": "02.12.2026 21:45",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T015",
-      "team_b_id": "T080",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "LES Leutzscher Lappen",
-      "team_b": "DA Meowfia",
-      "probability_a": 0.36263,
-      "probability_b": 0.63737,
-      "confidence": 0.612316,
-      "correct": false,
-      "actual_winner_id": "T015",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M630",
-      "date": "02.12.2026 21:48",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T005",
-      "team_b_id": "T086",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Ilmenauer T.E.E.",
-      "team_b": "HSMW Esports Quacksalber",
-      "probability_a": 0.491669,
-      "probability_b": 0.508331,
-      "confidence": 0.326273,
-      "correct": false,
-      "actual_winner_id": "T005",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M629",
-      "date": "02.12.2026 21:54",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T010",
-      "team_b_id": "T012",
-      "score_a": 2,
-      "score_b": 3,
-      "team_a": "KIT SC Bober",
-      "team_b": "ESUG PlatParty",
-      "probability_a": 0.562729,
-      "probability_b": 0.437271,
-      "confidence": 0.572972,
-      "correct": false,
-      "actual_winner_id": "T012",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M626",
-      "date": "02.12.2026 21:58",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T083",
-      "team_b_id": "T081",
-      "score_a": 2,
-      "score_b": 3,
-      "team_a": "OSGG Pink DinOS",
-      "team_b": "DA Katerstrophe",
-      "probability_a": 0.65359,
-      "probability_b": 0.34641,
-      "confidence": 0.540001,
-      "correct": false,
-      "actual_winner_id": "T081",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M627",
-      "date": "02.12.2026 22:35",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T020",
-      "team_b_id": "T002",
-      "score_a": 2,
-      "score_b": 3,
-      "team_a": "Purrfect Aim",
-      "team_b": "HsGL Pumas",
-      "probability_a": 0.531672,
-      "probability_b": 0.468328,
-      "confidence": 0.423798,
-      "correct": false,
-      "actual_winner_id": "T002",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M637",
-      "date": "02.12.2026 22:37",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T082",
-      "team_b_id": "T017",
-      "score_a": 3,
-      "score_b": 2,
-      "team_a": "DG Orion",
-      "team_b": "LUNA Nova",
-      "probability_a": 0.644487,
-      "probability_b": 0.355513,
-      "confidence": 0.65366,
-      "correct": true,
-      "actual_winner_id": "T082",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
-        }
-      }
-    },
-    {
-      "match_id": "M639",
-      "date": "02.12.2026 22:43",
-      "season": "Season WiSe26/27",
-      "matchday": "7",
-      "phase": "Regular Season",
-      "team_a_id": "T008",
-      "team_b_id": "T013",
-      "score_a": 3,
-      "score_b": 0,
-      "team_a": "Skill IssUEH",
-      "team_b": "UKGrrrS\u00fc\u00dfm\u00e4use",
-      "probability_a": 0.792473,
-      "probability_b": 0.207527,
-      "confidence": 0.734004,
-      "correct": true,
-      "actual_winner_id": "T008",
-      "crossover_zones": {
-        "1_2": {
-          "rating": 2419.5519,
-          "sigma": 147.9314
-        },
-        "2_3": {
-          "rating": 1673.1465,
-          "sigma": 93.7245
-        },
-        "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     }

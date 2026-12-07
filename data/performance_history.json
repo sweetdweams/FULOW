@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:22:53+00:00",
+  "generated_at": "2026-12-06T23:33:46+00:00",
   "source": "performance.json",
   "description": "Historical cumulative performance metrics, dynamic crossover rating boundaries, and model correction weights by season and matchday.",
   "history": [
@@ -2067,63 +2067,63 @@
       "key": "Season WiSe26/27|7",
       "season": "Season WiSe26/27",
       "matchday": "7",
-      "date": "04.12.2026 21:00",
+      "date": "06.12.2026 21:26",
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (7)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (7)",
       "predictions": 653,
       "accuracy": 0.664625,
-      "log_loss": 0.591208,
-      "brier_score": 0.204829,
-      "calibration_error": 0.070203,
+      "log_loss": 0.5913,
+      "brier_score": 0.204864,
+      "calibration_error": 0.070264,
       "modes": {
         "cumulative": {
           "id": "history",
           "label": "History",
           "season": null,
           "evaluation_start": "22.04.2026",
-          "evaluation_end": "04.12.2026 21:00",
+          "evaluation_end": "06.12.2026 21:26",
           "predictions": 653,
           "accuracy": 0.664625,
-          "log_loss": 0.591208,
-          "brier_score": 0.204829,
-          "calibration_error": 0.070203
+          "log_loss": 0.5913,
+          "brier_score": 0.204864,
+          "calibration_error": 0.070264
         },
         "season_cumulative": {
           "id": "history",
           "label": "History",
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
-          "evaluation_end": "04.12.2026 21:00",
+          "evaluation_end": "06.12.2026 21:26",
           "predictions": 285,
           "accuracy": 0.666667,
-          "log_loss": 0.609754,
-          "brier_score": 0.211128,
-          "calibration_error": 0.063193
+          "log_loss": 0.609964,
+          "brier_score": 0.211209,
+          "calibration_error": 0.063303
         },
         "discrete": {
           "id": "history",
           "label": "History",
           "season": null,
           "evaluation_start": "30.11.2026 21:47",
-          "evaluation_end": "04.12.2026 21:00",
+          "evaluation_end": "06.12.2026 21:26",
           "predictions": 36,
           "accuracy": 0.611111,
-          "log_loss": 0.6315,
-          "brier_score": 0.223226,
-          "calibration_error": 0.210519
+          "log_loss": 0.633163,
+          "brier_score": 0.223864,
+          "calibration_error": 0.211678
         },
         "moving_average": {
           "id": "history",
           "label": "History",
           "season": null,
           "evaluation_start": "03.11.2026 22:40",
-          "evaluation_end": "04.12.2026 21:00",
+          "evaluation_end": "06.12.2026 21:26",
           "predictions": 180,
           "accuracy": 0.677778,
-          "log_loss": 0.584918,
-          "brier_score": 0.201556,
-          "calibration_error": 0.053175
+          "log_loss": 0.585251,
+          "brier_score": 0.201683,
+          "calibration_error": 0.053407
         }
       },
       "weights": {
@@ -2167,15 +2167,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2419.5519,
-          "sigma": 147.9314
+          "sigma": 147.9338
         },
         "2_3": {
           "rating": 1673.1465,
           "sigma": 93.7245
         },
         "3_4": {
-          "rating": 1038.0653,
-          "sigma": 85.3748
+          "rating": 1038.2083,
+          "sigma": 85.3775
         }
       }
     }
