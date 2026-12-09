@@ -9797,10 +9797,10 @@
       "matchday": "0",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 1138.0303,
-      "rating": 1232.4598,
-      "rd_before": 242.36438962605095,
-      "rd": 205.3137375022362
+      "rating_before": 1155.9631,
+      "rating": 1253.9774,
+      "rd_before": 257.74090539375794,
+      "rd": 214.6479257225581
     },
     {
       "match_id": "M012",
@@ -9811,9 +9811,9 @@
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
       "rating_before": 1112.5659,
-      "rating": 988.5746,
+      "rating": 994.815,
       "rd_before": 259.0755798377603,
-      "rd": 215.27072673112954
+      "rd": 216.0640549634741
     },
     {
       "match_id": "M009",
@@ -9920,20 +9920,20 @@
       "rd": 209.20605642495502
     },
     {
-      "match_id": "M015",
+      "match_id": "M359",
       "date": "17.10.2026 18:47",
       "season": "Season WiSe26/27",
       "rating_source": "wildcard",
       "matchday": "0",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 988.5746,
-      "rating": 1155.2015,
-      "rd_before": 215.2735595814323,
-      "rd": 186.19753490784294
+      "rating_before": 994.815,
+      "rating": 1160.2378,
+      "rd_before": 216.06687760130345,
+      "rd": 186.49186761447737
     },
     {
-      "match_id": "M015",
+      "match_id": "M359",
       "date": "17.10.2026 18:47",
       "season": "Season WiSe26/27",
       "rating_source": "wildcard",
@@ -9941,9 +9941,9 @@
       "team_id": "T001",
       "team_name": "Berlin Makaken",
       "rating_before": 1211.3297,
-      "rating": 1092.5176,
+      "rating": 1093.6954,
       "rd_before": 177.2999746710948,
-      "rd": 160.6938700038532
+      "rd": 160.5995833236643
     },
     {
       "match_id": "M014",
@@ -10474,9 +10474,9 @@
       "team_id": "T059",
       "team_name": "WUE X-Rays",
       "rating_before": 3052.6946,
-      "rating": 3136.6604,
+      "rating": 3131.4963,
       "rd_before": 235.24589231455002,
-      "rd": 214.9959836387682
+      "rd": 215.61058685643022
     },
     {
       "match_id": "M378",
@@ -10486,10 +10486,10 @@
       "matchday": "1",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2922.1389,
-      "rating": 2831.2933,
-      "rd_before": 229.63148307923726,
-      "rd": 203.16432811814516
+      "rating_before": 2888.6565,
+      "rating": 2800.6392,
+      "rd_before": 246.82698549648907,
+      "rd": 219.59602151616716
     },
     {
       "match_id": "M424",
@@ -10500,9 +10500,9 @@
       "team_id": "T050",
       "team_name": "DG Athena",
       "rating_before": 2077.1933,
-      "rating": 1901.2783,
+      "rating": 1904.1595,
       "rd_before": 250.06316648706732,
-      "rd": 207.90505919605474
+      "rd": 208.4177298685382
     },
     {
       "match_id": "M424",
@@ -10512,10 +10512,10 @@
       "matchday": "1",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 1930.2651,
-      "rating": 2054.437,
-      "rd_before": 205.4534778052439,
-      "rd": 180.4035043683945
+      "rating_before": 1933.3121,
+      "rating": 2064.5669,
+      "rd_before": 214.78259417653584,
+      "rd": 186.58932856593688
     },
     {
       "match_id": "M380",
@@ -10682,9 +10682,9 @@
       "team_id": "T039",
       "team_name": "RUB Goats",
       "rating_before": 2332.0084,
-      "rating": 2343.9066,
+      "rating": 2344.1437,
       "rd_before": 222.10625784485623,
-      "rd": 207.40184101158783
+      "rd": 207.2892393036229
     },
     {
       "match_id": "M451",
@@ -10694,10 +10694,10 @@
       "matchday": "1",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1743.8191,
-      "rating": 1732.6157,
-      "rd_before": 186.34853653443062,
-      "rd": 174.60379863191864
+      "rating_before": 1748.1,
+      "rating": 1736.6287,
+      "rd_before": 186.642593706233,
+      "rd": 174.77884424391706
     },
     {
       "match_id": "M479",
@@ -10890,9 +10890,9 @@
       "team_id": "T080",
       "team_name": "DA Meowfia",
       "rating_before": 810.0,
-      "rating": 927.1534,
+      "rating": 926.6703,
       "rd_before": 350.0,
-      "rd": 269.7006822224583
+      "rd": 269.25137885947004
     },
     {
       "match_id": "M547",
@@ -10902,10 +10902,10 @@
       "matchday": "1",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 651.5074,
-      "rating": 577.2419,
-      "rd_before": 247.71036173470566,
-      "rd": 214.37790302467246
+      "rating_before": 650.1447,
+      "rating": 578.8781,
+      "rd_before": 243.44829347365177,
+      "rd": 211.5986629400542
     },
     {
       "match_id": "M549",
@@ -11280,9 +11280,9 @@
       "team_id": "T001",
       "team_name": "Berlin Makaken",
       "rating_before": 1191.2835,
-      "rating": 1167.5706,
-      "rd_before": 160.99683288161006,
-      "rd": 148.36441547019385
+      "rating": 1167.5985,
+      "rd_before": 160.9027181913641,
+      "rd": 148.28719535132578
     },
     {
       "match_id": "M510",
@@ -11293,9 +11293,9 @@
       "team_id": "T076",
       "team_name": "UKG Runaway",
       "rating_before": 1486.2369,
-      "rating": 1535.5411,
+      "rating": 1535.5384,
       "rd_before": 256.4502719331441,
-      "rd": 218.84599734828902
+      "rd": 218.84304253402073
     },
     {
       "match_id": "M535",
@@ -11383,10 +11383,10 @@
       "matchday": "2",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2831.2933,
-      "rating": 2804.0913,
-      "rd_before": 203.3664485563974,
-      "rd": 185.98658388942636
+      "rating_before": 2800.6392,
+      "rating": 2773.6836,
+      "rd_before": 219.7873187597397,
+      "rd": 201.695360897234
     },
     {
       "match_id": "M385",
@@ -11397,9 +11397,9 @@
       "team_id": "T056",
       "team_name": "DG Infinite",
       "rating_before": 3307.3139,
-      "rating": 3328.907,
+      "rating": 3326.9472,
       "rd_before": 232.59613889912245,
-      "rd": 212.64335299689336
+      "rd": 213.8155427789678
     },
     {
       "match_id": "M511",
@@ -11436,9 +11436,9 @@
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
       "rating_before": 1113.3713,
-      "rating": 1085.078,
+      "rating": 1085.0778,
       "rd_before": 207.78594876235164,
-      "rd": 189.14760292598976
+      "rd": 189.1474931846315
     },
     {
       "match_id": "M513",
@@ -11448,10 +11448,10 @@
       "matchday": "2",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1535.5411,
-      "rating": 1559.8957,
-      "rd_before": 218.96448940899722,
-      "rd": 199.0927134646094
+      "rating_before": 1535.5384,
+      "rating": 1559.8927,
+      "rd_before": 218.96153611109094,
+      "rd": 199.09022505308727
     },
     {
       "match_id": "M564",
@@ -11540,9 +11540,9 @@
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
       "rating_before": 2533.8281,
-      "rating": 2863.7006,
+      "rating": 2862.4505,
       "rd_before": 248.89338390370312,
-      "rd": 231.23356465192796
+      "rd": 231.0618695847768
     },
     {
       "match_id": "M384",
@@ -11552,10 +11552,10 @@
       "matchday": "2",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 3136.6604,
-      "rating": 2931.8456,
-      "rd_before": 215.21358000678424,
-      "rd": 199.33217397654232
+      "rating_before": 3131.4963,
+      "rating": 2925.6943,
+      "rd_before": 215.8276272861532,
+      "rd": 199.93533757484553
     },
     {
       "match_id": "M383",
@@ -11591,10 +11591,10 @@
       "matchday": "2",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1732.6157,
-      "rating": 1615.7363,
-      "rd_before": 174.87175238394258,
-      "rd": 158.89008196313196
+      "rating_before": 1736.6287,
+      "rating": 1618.9371,
+      "rd_before": 175.0464588196275,
+      "rd": 159.1289817653315
     },
     {
       "match_id": "M456",
@@ -11605,9 +11605,9 @@
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
       "rating_before": 1505.2561,
-      "rating": 1670.8934,
+      "rating": 1671.9349,
       "rd_before": 210.36958559747944,
-      "rd": 183.6236132921501
+      "rd": 183.7713085040236
     },
     {
       "match_id": "M430",
@@ -11800,9 +11800,9 @@
       "team_id": "T030",
       "team_name": "Haiground",
       "rating_before": 992.9532,
-      "rating": 925.8906,
+      "rating": 925.8957,
       "rd_before": 227.22415081542917,
-      "rd": 191.51288762462187
+      "rd": 191.51041288034787
     },
     {
       "match_id": "M514",
@@ -11812,10 +11812,10 @@
       "matchday": "2",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1167.5706,
-      "rating": 1197.8519,
-      "rd_before": 148.5407792111474,
-      "rd": 136.27604029595008
+      "rating_before": 1167.5985,
+      "rating": 1197.8571,
+      "rd_before": 148.463650008719,
+      "rd": 136.21310951593375
     },
     {
       "match_id": "M557",
@@ -11851,10 +11851,10 @@
       "matchday": "2",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 927.1534,
-      "rating": 810.5341,
-      "rd_before": 269.8726630979057,
-      "rd": 223.8092289193334
+      "rating_before": 926.6703,
+      "rating": 810.4619,
+      "rd_before": 269.42364653835074,
+      "rd": 223.53256057659297
     },
     {
       "match_id": "M553",
@@ -11865,9 +11865,9 @@
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
       "rating_before": 931.3759,
-      "rating": 1052.3918,
+      "rating": 1052.3023,
       "rd_before": 275.8939793946344,
-      "rd": 226.92353878998287
+      "rd": 226.88149998834203
     },
     {
       "match_id": "M427",
@@ -11878,9 +11878,9 @@
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
       "rating_before": 2347.7126,
-      "rating": 2192.0342,
+      "rating": 2195.5454,
       "rd_before": 190.97531935331537,
-      "rd": 172.0564327532692
+      "rd": 171.86319431934956
     },
     {
       "match_id": "M427",
@@ -11890,10 +11890,10 @@
       "matchday": "2",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 2054.437,
-      "rating": 2191.2015,
-      "rd_before": 180.66436164915774,
-      "rd": 163.29166362011193
+      "rating_before": 2064.5669,
+      "rating": 2206.0972,
+      "rd_before": 186.84252573586758,
+      "rd": 167.54251906456835
     },
     {
       "match_id": "M560",
@@ -11929,10 +11929,10 @@
       "matchday": "2",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2343.9066,
-      "rating": 2446.2224,
-      "rd_before": 207.62643525803477,
-      "rd": 179.35606290776954
+      "rating_before": 2344.1437,
+      "rating": 2446.3144,
+      "rd_before": 207.51395541996112,
+      "rd": 179.27711920906347
     },
     {
       "match_id": "M455",
@@ -11943,9 +11943,9 @@
       "team_id": "T065",
       "team_name": "DA Purrgatory",
       "rating_before": 2358.4538,
-      "rating": 2242.1116,
+      "rating": 2242.1654,
       "rd_before": 223.18446775436504,
-      "rd": 188.9959893944564
+      "rd": 188.9882311462384
     },
     {
       "match_id": "M512",
@@ -12215,10 +12215,10 @@
       "matchday": "2",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 1901.2783,
-      "rating": 1941.9244,
-      "rd_before": 208.25644113844274,
-      "rd": 183.40594760807343
+      "rating_before": 1904.1595,
+      "rating": 1944.6592,
+      "rd_before": 208.76836271782713,
+      "rd": 183.85771758458733
     },
     {
       "match_id": "M429",
@@ -12229,9 +12229,9 @@
       "team_id": "T032",
       "team_name": "Mogontiacum",
       "rating_before": 1621.3068,
-      "rating": 1597.9774,
+      "rating": 1598.2112,
       "rd_before": 161.58230919977316,
-      "rd": 148.42412597050858
+      "rd": 148.483009707066
     },
     {
       "match_id": "M428",
@@ -12294,9 +12294,9 @@
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
       "rating_before": 551.8881,
-      "rating": 439.8112,
+      "rating": 440.0212,
       "rd_before": 249.04223080764524,
-      "rd": 206.0453557989489
+      "rd": 205.8328594584769
     },
     {
       "match_id": "M563",
@@ -12306,10 +12306,10 @@
       "matchday": "2",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 577.2419,
-      "rating": 655.7747,
-      "rd_before": 214.72555412590538,
-      "rd": 185.01010379188912
+      "rating_before": 578.8781,
+      "rating": 655.6789,
+      "rd_before": 211.95004166666288,
+      "rd": 183.14627721240095
     },
     {
       "match_id": "M461",
@@ -12319,10 +12319,10 @@
       "matchday": "3",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1615.7363,
-      "rating": 1588.9082,
-      "rd_before": 159.14625691212314,
-      "rd": 145.23112745753403
+      "rating_before": 1618.9371,
+      "rating": 1591.6991,
+      "rd_before": 159.3847264472406,
+      "rd": 145.36681452992025
     },
     {
       "match_id": "M461",
@@ -12333,9 +12333,9 @@
       "team_id": "T043",
       "team_name": "KIT SC White Lotus",
       "rating_before": 1870.692,
-      "rating": 1903.9254,
+      "rating": 1904.3005,
       "rd_before": 181.90697714575606,
-      "rd": 163.16396490069332
+      "rd": 163.0799818335356
     },
     {
       "match_id": "M570",
@@ -12371,10 +12371,10 @@
       "matchday": "3",
       "team_id": "T056",
       "team_name": "DG Infinite",
-      "rating_before": 3328.907,
-      "rating": 3330.2296,
-      "rd_before": 212.8893632682484,
-      "rd": 203.9102870187941
+      "rating_before": 3326.9472,
+      "rating": 3328.2979,
+      "rd_before": 214.06020576835724,
+      "rd": 205.0139459487356
     },
     {
       "match_id": "M388",
@@ -12385,9 +12385,9 @@
       "team_id": "T040",
       "team_name": "DG Elysium",
       "rating_before": 2341.9411,
-      "rating": 2341.0737,
+      "rating": 2341.0603,
       "rd_before": 141.3617330906088,
-      "rd": 135.80528648713337
+      "rd": 135.80155101115997
     },
     {
       "match_id": "M391",
@@ -12423,10 +12423,10 @@
       "matchday": "3",
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
-      "rating_before": 2192.0342,
-      "rating": 2230.0714,
-      "rd_before": 172.32623954567703,
-      "rd": 154.28653275365744
+      "rating_before": 2195.5454,
+      "rating": 2233.0872,
+      "rd_before": 172.1333037162167,
+      "rd": 154.21040684932484
     },
     {
       "match_id": "M431",
@@ -12437,9 +12437,9 @@
       "team_id": "T054",
       "team_name": "Mainhardt",
       "rating_before": 2012.504,
-      "rating": 1976.9812,
+      "rating": 1977.3931,
       "rd_before": 167.10454644185032,
-      "rd": 150.1096989310839
+      "rd": 150.178387645541
     },
     {
       "match_id": "M459",
@@ -12449,10 +12449,10 @@
       "matchday": "3",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2446.2224,
-      "rating": 2449.5066,
-      "rd_before": 179.6141571533935,
-      "rd": 171.33234967580526
+      "rating_before": 2446.3144,
+      "rating": 2449.6127,
+      "rd_before": 179.53532694166043,
+      "rd": 171.2519256454564
     },
     {
       "match_id": "M459",
@@ -12462,10 +12462,10 @@
       "matchday": "3",
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
-      "rating_before": 1670.8934,
-      "rating": 1667.0721,
-      "rd_before": 183.87806461922543,
-      "rd": 175.10312352952505
+      "rating_before": 1671.9349,
+      "rating": 1668.0901,
+      "rd_before": 184.02555114489925,
+      "rd": 175.232782804935
     },
     {
       "match_id": "M389",
@@ -12475,10 +12475,10 @@
       "matchday": "3",
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
-      "rating_before": 2863.7006,
-      "rating": 2945.8536,
-      "rd_before": 231.443198258254,
-      "rd": 192.76870485061713
+      "rating_before": 2862.4505,
+      "rating": 2937.9189,
+      "rd_before": 231.27165077013353,
+      "rd": 194.3767536970338
     },
     {
       "match_id": "M389",
@@ -12488,10 +12488,10 @@
       "matchday": "3",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2804.0913,
-      "rating": 2740.3754,
-      "rd_before": 186.2693985117785,
-      "rd": 169.32993067821653
+      "rating_before": 2773.6836,
+      "rating": 2710.5531,
+      "rd_before": 201.96313802100136,
+      "rd": 182.43366665023865
     },
     {
       "match_id": "M392",
@@ -12527,10 +12527,10 @@
       "matchday": "3",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 2931.8456,
-      "rating": 2901.1105,
-      "rd_before": 199.56889595363077,
-      "rd": 180.6865081582263
+      "rating_before": 2925.6943,
+      "rating": 2895.1939,
+      "rd_before": 200.1715121937017,
+      "rd": 181.21219739324565
     },
     {
       "match_id": "M390",
@@ -12541,9 +12541,9 @@
       "team_id": "T055",
       "team_name": "Hamburger Delfine",
       "rating_before": 3378.1279,
-      "rating": 3429.9958,
+      "rating": 3429.2428,
       "rd_before": 225.20499198370229,
-      "rd": 203.85368888186113
+      "rd": 203.84939251326048
     },
     {
       "match_id": "M433",
@@ -12605,10 +12605,10 @@
       "matchday": "3",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 2191.2015,
-      "rating": 2034.5041,
-      "rd_before": 163.58065764884262,
-      "rd": 154.82012428009187
+      "rating_before": 2206.0972,
+      "rating": 2040.2527,
+      "rd_before": 167.8246778226064,
+      "rd": 158.87938999036012
     },
     {
       "match_id": "M432",
@@ -12618,10 +12618,10 @@
       "matchday": "3",
       "team_id": "T032",
       "team_name": "Mogontiacum",
-      "rating_before": 1597.9774,
-      "rating": 1727.1294,
-      "rd_before": 148.5680941729323,
-      "rd": 141.2332214658949
+      "rating_before": 1598.2112,
+      "rating": 1727.2645,
+      "rd_before": 148.62692210877398,
+      "rd": 141.39323585500225
     },
     {
       "match_id": "M579",
@@ -12658,9 +12658,9 @@
       "team_id": "T073",
       "team_name": "AIX Super C9",
       "rating_before": 552.3363,
-      "rating": 460.8648,
+      "rating": 460.8769,
       "rd_before": 171.97991007914445,
-      "rd": 153.2723749636067
+      "rd": 153.26388951953155
     },
     {
       "match_id": "M576",
@@ -12670,10 +12670,10 @@
       "matchday": "3",
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
-      "rating_before": 439.8112,
-      "rating": 568.6668,
-      "rd_before": 206.14466234912973,
-      "rd": 176.54844234609797
+      "rating_before": 440.0212,
+      "rating": 568.6238,
+      "rd_before": 205.93225586175646,
+      "rd": 176.40682488728763
     },
     {
       "match_id": "M575",
@@ -12684,9 +12684,9 @@
       "team_id": "T082",
       "team_name": "DG Orion",
       "rating_before": 693.7143,
-      "rating": 770.9664,
+      "rating": 771.0431,
       "rd_before": 209.15449588340374,
-      "rd": 178.72433811454246
+      "rd": 178.63305253062688
     },
     {
       "match_id": "M575",
@@ -12696,10 +12696,10 @@
       "matchday": "3",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 655.7747,
-      "rating": 591.2489,
-      "rd_before": 185.1205278090913,
-      "rd": 162.46195197505176
+      "rating_before": 655.6789,
+      "rating": 592.5187,
+      "rd_before": 183.25765769261747,
+      "rd": 161.1221796812359
     },
     {
       "match_id": "M572",
@@ -12814,9 +12814,9 @@
       "team_id": "T020",
       "team_name": "Purrfect Aim",
       "rating_before": 730.3032,
-      "rating": 707.9819,
+      "rating": 707.9754,
       "rd_before": 158.42212945916583,
-      "rd": 146.00500411795267
+      "rd": 146.00321138405238
     },
     {
       "match_id": "M566",
@@ -12826,10 +12826,10 @@
       "matchday": "3",
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
-      "rating_before": 1052.3918,
-      "rating": 1088.3735,
-      "rd_before": 227.1310313892222,
-      "rd": 200.59902353552113
+      "rating_before": 1052.3023,
+      "rating": 1088.2849,
+      "rd_before": 227.08903099868783,
+      "rd": 200.56288180333974
     },
     {
       "match_id": "M567",
@@ -12918,9 +12918,9 @@
       "team_id": "T023",
       "team_name": "RUB Goats Venom",
       "rating_before": 1283.8681,
-      "rating": 1207.1026,
+      "rating": 1207.0986,
       "rd_before": 156.02034253293624,
-      "rd": 140.06183981871666
+      "rd": 140.06070394820514
     },
     {
       "match_id": "M517",
@@ -12930,10 +12930,10 @@
       "matchday": "3",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1197.8519,
-      "rating": 1261.6778,
-      "rd_before": 136.62436340780084,
-      "rd": 124.5167532748645
+      "rating_before": 1197.8571,
+      "rating": 1261.638,
+      "rd_before": 136.56159352170022,
+      "rd": 124.46722445802675
     },
     {
       "match_id": "M518",
@@ -12943,10 +12943,10 @@
       "matchday": "3",
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
-      "rating_before": 1085.078,
-      "rating": 1140.168,
-      "rd_before": 189.40116235523945,
-      "rd": 169.57298980667832
+      "rating_before": 1085.0778,
+      "rating": 1140.1685,
+      "rd_before": 189.40105276774472,
+      "rd": 169.57277299388443
     },
     {
       "match_id": "M518",
@@ -12956,10 +12956,10 @@
       "matchday": "3",
       "team_id": "T030",
       "team_name": "Haiground",
-      "rating_before": 925.8906,
-      "rating": 875.9543,
-      "rd_before": 191.76071060424047,
-      "rd": 168.5837118381296
+      "rating_before": 925.8957,
+      "rating": 875.9599,
+      "rd_before": 191.75823854984802,
+      "rd": 168.5819153952008
     },
     {
       "match_id": "M490",
@@ -13048,9 +13048,9 @@
       "team_id": "T003",
       "team_name": "HSK Satyrus",
       "rating_before": 1360.1669,
-      "rating": 1335.7936,
+      "rating": 1335.7933,
       "rd_before": 138.95118004153855,
-      "rd": 127.7735928811592
+      "rd": 127.77352606398425
     },
     {
       "match_id": "M516",
@@ -13060,10 +13060,10 @@
       "matchday": "3",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1559.8957,
-      "rating": 1604.9235,
-      "rd_before": 199.33336610384717,
-      "rd": 173.77033718604955
+      "rating_before": 1559.8927,
+      "rating": 1604.9201,
+      "rd_before": 199.33088056107195,
+      "rd": 173.76845594199617
     },
     {
       "match_id": "M573",
@@ -13073,10 +13073,10 @@
       "matchday": "3",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 810.5341,
-      "rating": 664.008,
-      "rd_before": 224.02032940450655,
-      "rd": 191.7193713041814
+      "rating_before": 810.4619,
+      "rating": 664.2428,
+      "rd_before": 223.74392209614373,
+      "rd": 191.5302054078878
     },
     {
       "match_id": "M573",
@@ -13087,9 +13087,9 @@
       "team_id": "T084",
       "team_name": "UKGarKeinPlan",
       "rating_before": 688.4488,
-      "rating": 825.0976,
+      "rating": 825.1268,
       "rd_before": 215.82874484052027,
-      "rd": 186.51343098097777
+      "rd": 186.4981228603689
     },
     {
       "match_id": "M578",
@@ -13177,10 +13177,10 @@
       "matchday": "3",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 1941.9244,
-      "rating": 2001.1659,
-      "rd_before": 183.63193525470172,
-      "rd": 160.89158905729028
+      "rating_before": 1944.6592,
+      "rating": 2003.7264,
+      "rd_before": 184.0831716761201,
+      "rd": 161.25090580741326
     },
     {
       "match_id": "M434",
@@ -13191,9 +13191,9 @@
       "team_id": "T068",
       "team_name": "RUB Goats N\u00f6 LG",
       "rating_before": 1866.5566,
-      "rating": 1813.0027,
+      "rating": 1813.374,
       "rd_before": 170.81489516439675,
-      "rd": 153.79485742086877
+      "rd": 153.80699900318106
     },
     {
       "match_id": "M574",
@@ -13229,10 +13229,10 @@
       "matchday": "3",
       "team_id": "T065",
       "team_name": "DA Purrgatory",
-      "rating_before": 2242.1116,
-      "rating": 2262.6334,
-      "rd_before": 189.381651521776,
-      "rd": 173.583094502306
+      "rating_before": 2242.1654,
+      "rating": 2262.6812,
+      "rd_before": 189.3739090733197,
+      "rd": 173.57828903163139
     },
     {
       "match_id": "M460",
@@ -13243,9 +13243,9 @@
       "team_id": "T051",
       "team_name": "BeK Flotten Sprotten",
       "rating_before": 1856.1549,
-      "rating": 1839.0935,
+      "rating": 1839.0973,
       "rd_before": 169.34140588233006,
-      "rd": 156.79669206268676
+      "rd": 156.79778543297297
     },
     {
       "match_id": "M394",
@@ -13255,10 +13255,10 @@
       "matchday": "4",
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
-      "rating_before": 2945.8536,
-      "rating": 2920.5461,
-      "rd_before": 193.0158235776405,
-      "rd": 174.95101716110142
+      "rating_before": 2937.9189,
+      "rating": 2912.7329,
+      "rd_before": 194.6221730512345,
+      "rd": 176.377668331353
     },
     {
       "match_id": "M394",
@@ -13268,10 +13268,10 @@
       "matchday": "4",
       "team_id": "T056",
       "team_name": "DG Infinite",
-      "rating_before": 3330.2296,
-      "rating": 3354.4455,
-      "rd_before": 204.13865529408324,
-      "rd": 185.82731177221248
+      "rating_before": 3328.2979,
+      "rating": 3352.223,
+      "rd_before": 205.24108606833167,
+      "rd": 186.9467230021854
     },
     {
       "match_id": "M584",
@@ -13333,10 +13333,10 @@
       "matchday": "4",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2449.5066,
-      "rating": 2455.6035,
-      "rd_before": 171.60442768468405,
-      "rd": 162.53838612448814
+      "rating_before": 2449.6127,
+      "rating": 2455.7011,
+      "rd_before": 171.52413122599538,
+      "rd": 162.46606737392736
     },
     {
       "match_id": "M463",
@@ -13346,10 +13346,10 @@
       "matchday": "4",
       "team_id": "T051",
       "team_name": "BeK Flotten Sprotten",
-      "rating_before": 1839.0935,
-      "rating": 1833.7705,
-      "rd_before": 156.92428244085997,
-      "rd": 149.0254618492434
+      "rating_before": 1839.0973,
+      "rating": 1833.7779,
+      "rd_before": 156.92537492216613,
+      "rd": 149.02754017838558
     },
     {
       "match_id": "M466",
@@ -13359,10 +13359,10 @@
       "matchday": "4",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1588.9082,
-      "rating": 1580.6871,
-      "rd_before": 145.59806941078796,
-      "rd": 137.39154414023824
+      "rating_before": 1591.6991,
+      "rating": 1583.3441,
+      "rd_before": 145.73335154946844,
+      "rd": 137.47790385515344
     },
     {
       "match_id": "M466",
@@ -13373,9 +13373,9 @@
       "team_id": "T047",
       "team_name": "LES Connewitz Crusaders",
       "rating_before": 2088.7592,
-      "rating": 2110.6961,
+      "rating": 2110.851,
       "rd_before": 156.58736880797565,
-      "rd": 146.4763240162847
+      "rd": 146.46583410577017
     },
     {
       "match_id": "M492",
@@ -13438,9 +13438,9 @@
       "team_id": "T053",
       "team_name": "bUDSweiser",
       "rating_before": 1330.4642,
-      "rating": 1307.7427,
+      "rating": 1307.7424,
       "rd_before": 157.7776873954397,
-      "rd": 144.73036054697562
+      "rd": 144.73027306575668
     },
     {
       "match_id": "M519",
@@ -13450,10 +13450,10 @@
       "matchday": "4",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1604.9235,
-      "rating": 1632.1774,
-      "rd_before": 174.0356567186302,
-      "rd": 157.5689216721993
+      "rating_before": 1604.9201,
+      "rating": 1632.1738,
+      "rd_before": 174.0337782394911,
+      "rd": 157.56732661732198
     },
     {
       "match_id": "M396",
@@ -13463,10 +13463,10 @@
       "matchday": "4",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2740.3754,
-      "rating": 2645.5896,
-      "rd_before": 169.60702231073523,
-      "rd": 155.06637274736752
+      "rating_before": 2710.5531,
+      "rating": 2614.8708,
+      "rd_before": 182.69660245247422,
+      "rd": 164.07022212321277
     },
     {
       "match_id": "M396",
@@ -13477,9 +13477,9 @@
       "team_id": "T062",
       "team_name": "HGI Amber",
       "rating_before": 2597.2858,
-      "rating": 2709.158,
+      "rating": 2701.1893,
       "rd_before": 177.9955554679853,
-      "rd": 157.97743317581075
+      "rd": 157.8205881679896
     },
     {
       "match_id": "M582",
@@ -13489,10 +13489,10 @@
       "matchday": "4",
       "team_id": "T020",
       "team_name": "Purrfect Aim",
-      "rating_before": 707.9819,
-      "rating": 779.8833,
-      "rd_before": 146.32110605298956,
-      "rd": 132.83903112373113
+      "rating_before": 707.9754,
+      "rating": 779.8763,
+      "rd_before": 146.31931703339617,
+      "rd": 132.83763630369887
     },
     {
       "match_id": "M582",
@@ -13503,9 +13503,9 @@
       "team_id": "T016",
       "team_name": "BeK F\u00f6rdeschwimmer",
       "rating_before": 817.2662,
-      "rating": 713.2532,
+      "rating": 713.2516,
       "rd_before": 172.17404488208192,
-      "rd": 152.0407841611009
+      "rd": 152.0408617584702
     },
     {
       "match_id": "M586",
@@ -13515,10 +13515,10 @@
       "matchday": "4",
       "team_id": "T082",
       "team_name": "DG Orion",
-      "rating_before": 770.9664,
-      "rating": 714.3032,
-      "rd_before": 178.983949903324,
-      "rd": 157.28380456489683
+      "rating_before": 771.0431,
+      "rating": 714.4184,
+      "rd_before": 178.89279251639098,
+      "rd": 157.21672699045425
     },
     {
       "match_id": "M586",
@@ -13529,9 +13529,9 @@
       "team_id": "T002",
       "team_name": "HsGL Pumas",
       "rating_before": 844.2355,
-      "rating": 897.3321,
+      "rating": 897.3467,
       "rd_before": 174.28199503620294,
-      "rd": 153.58183472867807
+      "rd": 153.5780473030349
     },
     {
       "match_id": "M589",
@@ -13541,10 +13541,10 @@
       "matchday": "4",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 664.008,
-      "rating": 539.0241,
-      "rd_before": 191.95855243200052,
-      "rd": 167.43130393969372
+      "rating_before": 664.2428,
+      "rating": 539.402,
+      "rd_before": 191.76962246953036,
+      "rd": 167.3019259813013
     },
     {
       "match_id": "M589",
@@ -13555,9 +13555,9 @@
       "team_id": "T019",
       "team_name": "KIT SC Spezi auf 1",
       "rating_before": 529.1402,
-      "rating": 619.7847,
+      "rating": 619.8485,
       "rd_before": 162.94790472543878,
-      "rd": 146.12514699911694
+      "rd": 146.12385612385683
     },
     {
       "match_id": "M437",
@@ -13567,10 +13567,10 @@
       "matchday": "4",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 2034.5041,
-      "rating": 1931.8627,
-      "rd_before": 155.12042222213083,
-      "rd": 141.28988622821882
+      "rating_before": 2040.2527,
+      "rating": 1931.1209,
+      "rd_before": 159.17262511639777,
+      "rd": 144.78070815128885
     },
     {
       "match_id": "M437",
@@ -13580,10 +13580,10 @@
       "matchday": "4",
       "team_id": "T068",
       "team_name": "RUB Goats N\u00f6 LG",
-      "rating_before": 1813.0027,
-      "rating": 1913.5056,
-      "rd_before": 153.9657287929026,
-      "rd": 140.84204119068121
+      "rating_before": 1813.374,
+      "rating": 1914.0777,
+      "rd_before": 153.97786191150342,
+      "rd": 140.9698111697811
     },
     {
       "match_id": "M438",
@@ -13594,9 +13594,9 @@
       "team_id": "T066",
       "team_name": "clUEHless",
       "rating_before": 1905.9747,
-      "rating": 1861.0098,
+      "rating": 1861.1672,
       "rd_before": 147.04635268540176,
-      "rd": 137.5342140990768
+      "rd": 137.5601781097682
     },
     {
       "match_id": "M438",
@@ -13606,10 +13606,10 @@
       "matchday": "4",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 2001.1659,
-      "rating": 2046.0674,
-      "rd_before": 161.05418985055957,
-      "rd": 143.50802741631568
+      "rating_before": 2003.7264,
+      "rating": 2048.4631,
+      "rd_before": 161.41315068850648,
+      "rd": 143.81166965658693
     },
     {
       "match_id": "M395",
@@ -13619,10 +13619,10 @@
       "matchday": "4",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 2901.1105,
-      "rating": 2807.4721,
-      "rd_before": 180.94385539517626,
-      "rd": 163.60646135880998
+      "rating_before": 2895.1939,
+      "rating": 2801.599,
+      "rd_before": 181.4688804864505,
+      "rd": 163.94248994713723
     },
     {
       "match_id": "M395",
@@ -13633,9 +13633,9 @@
       "team_id": "T064",
       "team_name": "UEBertrieben gutaussehend",
       "rating_before": 2894.2798,
-      "rating": 2989.5317,
+      "rating": 2988.1927,
       "rd_before": 188.90858486534336,
-      "rd": 165.39243895575623
+      "rd": 165.3827551538431
     },
     {
       "match_id": "M464",
@@ -13645,10 +13645,10 @@
       "matchday": "4",
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
-      "rating_before": 1667.0721,
-      "rating": 1634.0291,
-      "rd_before": 175.37091473266952,
-      "rd": 157.7008935009318
+      "rating_before": 1668.0901,
+      "rating": 1634.9302,
+      "rd_before": 175.50037101518703,
+      "rd": 157.78742390345198
     },
     {
       "match_id": "M464",
@@ -13658,10 +13658,10 @@
       "matchday": "4",
       "team_id": "T043",
       "team_name": "KIT SC White Lotus",
-      "rating_before": 1903.9254,
-      "rating": 1932.7397,
-      "rd_before": 163.49004544196177,
-      "rd": 148.54031143576032
+      "rating_before": 1904.3005,
+      "rating": 1933.1513,
+      "rd_before": 163.406227794776,
+      "rd": 148.46169038513878
     },
     {
       "match_id": "M393",
@@ -13724,9 +13724,9 @@
       "team_id": "T018",
       "team_name": "DG Strix",
       "rating_before": 1580.0269,
-      "rating": 1597.6845,
+      "rating": 1597.6814,
       "rd_before": 152.02159841035663,
-      "rd": 140.93347623018053
+      "rd": 140.93391407127334
     },
     {
       "match_id": "M520",
@@ -13736,10 +13736,10 @@
       "matchday": "4",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1261.6778,
-      "rating": 1248.8022,
-      "rd_before": 124.88903411008258,
-      "rd": 116.94071237290414
+      "rating_before": 1261.638,
+      "rating": 1248.7763,
+      "rd_before": 124.83965697646865,
+      "rd": 116.89853831274948
     },
     {
       "match_id": "M580",
@@ -13775,10 +13775,10 @@
       "matchday": "4",
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
-      "rating_before": 1088.3735,
-      "rating": 1208.4304,
-      "rd_before": 200.82926621717883,
-      "rd": 172.8575362208945
+      "rating_before": 1088.2849,
+      "rating": 1208.3307,
+      "rd_before": 200.79316592749453,
+      "rd": 172.83432372198035
     },
     {
       "match_id": "M581",
@@ -13789,9 +13789,9 @@
       "team_id": "T038",
       "team_name": "THM Knights",
       "rating_before": 1173.5977,
-      "rating": 1082.5367,
+      "rating": 1082.516,
       "rd_before": 170.65713841085835,
-      "rd": 151.7894593733552
+      "rd": 151.78949290373984
     },
     {
       "match_id": "M435",
@@ -13801,10 +13801,10 @@
       "matchday": "4",
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
-      "rating_before": 2230.0714,
-      "rating": 2238.4039,
-      "rd_before": 154.59082091770395,
-      "rd": 145.71683207414713
+      "rating_before": 2233.0872,
+      "rating": 2241.3055,
+      "rd_before": 154.51484302071677,
+      "rd": 145.6844989333129
     },
     {
       "match_id": "M435",
@@ -13814,10 +13814,10 @@
       "matchday": "4",
       "team_id": "T032",
       "team_name": "Mogontiacum",
-      "rating_before": 1727.1294,
-      "rating": 1720.226,
-      "rd_before": 141.5658455234504,
-      "rd": 133.97027616420436
+      "rating_before": 1727.2645,
+      "rating": 1720.4397,
+      "rd_before": 141.72548293700854,
+      "rd": 134.14481306962267
     },
     {
       "match_id": "M465",
@@ -13827,10 +13827,10 @@
       "matchday": "4",
       "team_id": "T065",
       "team_name": "DA Purrgatory",
-      "rating_before": 2262.6334,
-      "rating": 2305.3809,
-      "rd_before": 173.70032717286247,
-      "rd": 153.8673550131519
+      "rating_before": 2262.6812,
+      "rating": 2305.42,
+      "rd_before": 173.69552494555387,
+      "rd": 153.8648086641589
     },
     {
       "match_id": "M465",
@@ -13841,9 +13841,9 @@
       "team_id": "T025",
       "team_name": "HsGL Fennecs",
       "rating_before": 2117.3893,
-      "rating": 2085.1448,
+      "rating": 2085.1496,
       "rd_before": 147.87731038210796,
-      "rd": 134.3616981987771
+      "rd": 134.36221735979782
     },
     {
       "match_id": "M436",
@@ -13853,10 +13853,10 @@
       "matchday": "4",
       "team_id": "T054",
       "team_name": "Mainhardt",
-      "rating_before": 1976.9812,
-      "rating": 1869.0985,
-      "rd_before": 150.42506270883993,
-      "rd": 139.10651032936684
+      "rating_before": 1977.3931,
+      "rating": 1869.3703,
+      "rd_before": 150.49360748414588,
+      "rd": 139.1722292995522
     },
     {
       "match_id": "M436",
@@ -13867,9 +13867,9 @@
       "team_id": "T024",
       "team_name": "UKG Fehler",
       "rating_before": 1663.2641,
-      "rating": 1779.2733,
+      "rating": 1779.3018,
       "rd_before": 162.8910380851075,
-      "rd": 151.7840134581671
+      "rd": 151.78761846612707
     },
     {
       "match_id": "M493",
@@ -13905,10 +13905,10 @@
       "matchday": "4",
       "team_id": "T003",
       "team_name": "HSK Satyrus",
-      "rating_before": 1335.7936,
-      "rating": 1342.9366,
-      "rd_before": 128.14220436995495,
-      "rd": 121.34609636102196
+      "rating_before": 1335.7933,
+      "rating": 1342.9365,
+      "rd_before": 128.14213773677136,
+      "rd": 121.34598567199369
     },
     {
       "match_id": "M521",
@@ -13918,10 +13918,10 @@
       "matchday": "4",
       "team_id": "T030",
       "team_name": "Haiground",
-      "rating_before": 875.9543,
-      "rating": 863.8533,
-      "rd_before": 168.8620145817952,
-      "rd": 157.4768671999495
+      "rating_before": 875.9599,
+      "rating": 863.8589,
+      "rd_before": 168.86022079613863,
+      "rd": 157.47521907374392
     },
     {
       "match_id": "M522",
@@ -13931,10 +13931,10 @@
       "matchday": "4",
       "team_id": "T023",
       "team_name": "RUB Goats Venom",
-      "rating_before": 1207.1026,
-      "rating": 1247.7763,
-      "rd_before": 140.3974769473025,
-      "rd": 128.12562218358318
+      "rating_before": 1207.0986,
+      "rating": 1247.772,
+      "rd_before": 140.3963436158919,
+      "rd": 128.12467765654364
     },
     {
       "match_id": "M522",
@@ -13944,10 +13944,10 @@
       "matchday": "4",
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
-      "rating_before": 1140.168,
+      "rating_before": 1140.1685,
       "rating": 1085.0331,
-      "rd_before": 169.85081199590272,
-      "rd": 151.41363045086047
+      "rd_before": 169.850595557225,
+      "rd": 151.4134187981768
     },
     {
       "match_id": "M594",
@@ -13983,10 +13983,10 @@
       "matchday": "4",
       "team_id": "T073",
       "team_name": "AIX Super C9",
-      "rating_before": 460.8648,
-      "rating": 411.7431,
-      "rd_before": 153.5805950579041,
-      "rd": 137.47403635241042
+      "rating_before": 460.8769,
+      "rating": 411.7579,
+      "rd_before": 153.57212609187263,
+      "rd": 137.46741045183435
     },
     {
       "match_id": "M593",
@@ -13997,9 +13997,9 @@
       "team_id": "T008",
       "team_name": "Skill IssUEH",
       "rating_before": 480.3955,
-      "rating": 528.6647,
+      "rating": 528.6667,
       "rd_before": 150.20392411078174,
-      "rd": 134.59971201776827
+      "rd": 134.5994921241731
     },
     {
       "match_id": "M588",
@@ -14010,9 +14010,9 @@
       "team_id": "T078",
       "team_name": "KIT SC Ragebait Raudis",
       "rating_before": 540.3642,
-      "rating": 498.5296,
+      "rating": 498.521,
       "rd_before": 214.89648455225174,
-      "rd": 181.83964220632998
+      "rd": 181.83153517744813
     },
     {
       "match_id": "M588",
@@ -14022,10 +14022,10 @@
       "matchday": "4",
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
-      "rating_before": 568.6668,
-      "rating": 597.6841,
-      "rd_before": 176.81634184793114,
-      "rd": 156.98196699975207
+      "rating_before": 568.6238,
+      "rating": 597.6082,
+      "rd_before": 176.67492142249694,
+      "rd": 156.87552011339494
     },
     {
       "match_id": "M583",
@@ -14062,9 +14062,9 @@
       "team_id": "T014",
       "team_name": "Hai Noon",
       "rating_before": 424.0577,
-      "rating": 556.1426,
+      "rating": 556.6805,
       "rd_before": 189.15068579291193,
-      "rd": 165.66239849009824
+      "rd": 165.66111328401212
     },
     {
       "match_id": "M592",
@@ -14074,10 +14074,10 @@
       "matchday": "4",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 591.2489,
-      "rating": 493.2656,
-      "rd_before": 162.78169416330437,
-      "rd": 146.76684352375347
+      "rating_before": 592.5187,
+      "rating": 495.8953,
+      "rd_before": 161.44426404849636,
+      "rd": 145.7308501896267
     },
     {
       "match_id": "M585",
@@ -14088,9 +14088,9 @@
       "team_id": "T081",
       "team_name": "DA Katerstrophe",
       "rating_before": 1090.7236,
-      "rating": 1131.6835,
+      "rating": 1131.6873,
       "rd_before": 191.4096235154625,
-      "rd": 170.94228397825182
+      "rd": 170.94132106589308
     },
     {
       "match_id": "M585",
@@ -14100,10 +14100,10 @@
       "matchday": "4",
       "team_id": "T084",
       "team_name": "UKGarKeinPlan",
-      "rating_before": 825.0976,
-      "rating": 792.978,
-      "rd_before": 186.7949725986966,
-      "rd": 168.06375634291018
+      "rating_before": 825.1268,
+      "rating": 793.0085,
+      "rd_before": 186.7796875527238,
+      "rd": 168.0508907341872
     },
     {
       "match_id": "M397",
@@ -14113,10 +14113,10 @@
       "matchday": "4",
       "team_id": "T055",
       "team_name": "Hamburger Delfine",
-      "rating_before": 3429.9958,
-      "rating": 3432.9023,
-      "rd_before": 204.1143441705457,
-      "rd": 194.81826432009066
+      "rating_before": 3429.2428,
+      "rating": 3432.1695,
+      "rd_before": 204.11006206821452,
+      "rd": 194.80539902846795
     },
     {
       "match_id": "M397",
@@ -14126,10 +14126,10 @@
       "matchday": "4",
       "team_id": "T040",
       "team_name": "DG Elysium",
-      "rating_before": 2341.0737,
-      "rating": 2340.601,
-      "rd_before": 136.2002710219434,
-      "rd": 130.99222342623975
+      "rating_before": 2341.0603,
+      "rating": 2340.5859,
+      "rd_before": 136.19654664659055,
+      "rd": 130.98815670643606
     },
     {
       "match_id": "M591",
@@ -14191,10 +14191,10 @@
       "matchday": "5",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2645.5896,
-      "rating": 2681.6315,
-      "rd_before": 155.29122585208233,
-      "rd": 142.3994672808203
+      "rating_before": 2614.8708,
+      "rating": 2661.4332,
+      "rd_before": 164.2855677947435,
+      "rd": 148.3569385172747
     },
     {
       "match_id": "M400",
@@ -14205,9 +14205,9 @@
       "team_id": "T049",
       "team_name": "HSK Centauri",
       "rating_before": 2415.4454,
-      "rating": 2396.0884,
+      "rating": 2393.8054,
       "rd_before": 131.43443439939654,
-      "rd": 121.62553380123691
+      "rd": 121.32657245221193
     },
     {
       "match_id": "M599",
@@ -14217,10 +14217,10 @@
       "matchday": "5",
       "team_id": "T002",
       "team_name": "HsGL Pumas",
-      "rating_before": 897.3321,
-      "rating": 971.8669,
-      "rd_before": 153.8468806661097,
-      "rd": 137.59155503222135
+      "rating_before": 897.3467,
+      "rating": 971.8757,
+      "rd_before": 153.84309952167317,
+      "rd": 137.58855145548515
     },
     {
       "match_id": "M599",
@@ -14231,9 +14231,9 @@
       "team_id": "T086",
       "team_name": "HSMW Esports Quacksalber",
       "rating_before": 960.6084,
-      "rating": 883.6454,
+      "rating": 883.6476,
       "rd_before": 157.36028824573913,
-      "rd": 140.9526390079888
+      "rd": 140.9524647685398
     },
     {
       "match_id": "M608",
@@ -14244,9 +14244,9 @@
       "team_id": "T017",
       "team_name": "LUNA Nova",
       "rating_before": 299.8839,
-      "rating": 414.443,
+      "rating": 415.0106,
       "rd_before": 173.40348791295423,
-      "rd": 156.2353219771881
+      "rd": 156.2350922586465
     },
     {
       "match_id": "M608",
@@ -14256,10 +14256,10 @@
       "matchday": "5",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 493.2656,
-      "rating": 406.4069,
-      "rd_before": 147.00726909419626,
-      "rd": 134.1851590161481
+      "rating_before": 495.8953,
+      "rating": 409.8395,
+      "rd_before": 145.97278655585123,
+      "rd": 133.38755345366653
     },
     {
       "match_id": "M609",
@@ -14269,10 +14269,10 @@
       "matchday": "5",
       "team_id": "T073",
       "team_name": "AIX Super C9",
-      "rating_before": 411.7431,
-      "rating": 423.1787,
-      "rd_before": 137.79532857849946,
-      "rd": 126.67322470152486
+      "rating_before": 411.7579,
+      "rating": 423.1918,
+      "rd_before": 137.78871775089686,
+      "rd": 126.6679733068662
     },
     {
       "match_id": "M609",
@@ -14283,9 +14283,9 @@
       "team_id": "T013",
       "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
       "rating_before": 186.2812,
-      "rating": 172.5982,
+      "rating": 172.599,
       "rd_before": 154.68705600447018,
-      "rd": 140.51114679335916
+      "rd": 140.5113578761556
     },
     {
       "match_id": "M468",
@@ -14295,10 +14295,10 @@
       "matchday": "5",
       "team_id": "T051",
       "team_name": "BeK Flotten Sprotten",
-      "rating_before": 1833.7705,
-      "rating": 1822.5382,
-      "rd_before": 149.32640528860708,
-      "rd": 136.7790574520066
+      "rating_before": 1833.7779,
+      "rating": 1822.5453,
+      "rd_before": 149.32847942926816,
+      "rd": 136.78072387582364
     },
     {
       "match_id": "M468",
@@ -14308,10 +14308,10 @@
       "matchday": "5",
       "team_id": "T025",
       "team_name": "HsGL Fennecs",
-      "rating_before": 2085.1448,
-      "rating": 2094.5129,
-      "rd_before": 134.69288438745653,
-      "rd": 124.64586395659816
+      "rating_before": 2085.1496,
+      "rating": 2094.5179,
+      "rd_before": 134.69340226668595,
+      "rd": 124.6462817727366
     },
     {
       "match_id": "M605",
@@ -14348,9 +14348,9 @@
       "team_id": "T085",
       "team_name": "OVGU Esports",
       "rating_before": 738.3723,
-      "rating": 806.1965,
+      "rating": 806.1968,
       "rd_before": 187.0599494089088,
-      "rd": 165.29148411756356
+      "rd": 165.29149363361228
     },
     {
       "match_id": "M607",
@@ -14360,10 +14360,10 @@
       "matchday": "5",
       "team_id": "T008",
       "team_name": "Skill IssUEH",
-      "rating_before": 528.6647,
-      "rating": 506.6173,
-      "rd_before": 134.9405235405294,
-      "rd": 124.5520073725907
+      "rating_before": 528.6667,
+      "rating": 506.6191,
+      "rd_before": 134.9403041878053,
+      "rd": 124.55180054648406
     },
     {
       "match_id": "M498",
@@ -14399,10 +14399,10 @@
       "matchday": "5",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 1931.8627,
-      "rating": 1970.2767,
-      "rd_before": 141.62179929322966,
-      "rd": 128.08442280852145
+      "rating_before": 1931.1209,
+      "rating": 1971.0689,
+      "rd_before": 145.10534668567811,
+      "rd": 130.80559654861239
     },
     {
       "match_id": "M442",
@@ -14412,10 +14412,10 @@
       "matchday": "5",
       "team_id": "T066",
       "team_name": "clUEHless",
-      "rating_before": 1861.0098,
-      "rating": 1817.4918,
-      "rd_before": 137.88002378031274,
-      "rd": 128.94683308001558
+      "rating_before": 1861.1672,
+      "rating": 1817.7212,
+      "rd_before": 137.90591245906936,
+      "rd": 128.97903963753328
     },
     {
       "match_id": "M469",
@@ -14425,10 +14425,10 @@
       "matchday": "5",
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
-      "rating_before": 1634.0291,
-      "rating": 1623.9702,
-      "rd_before": 157.9961079454319,
-      "rd": 148.29564150989995
+      "rating_before": 1634.9302,
+      "rating": 1624.8265,
+      "rd_before": 158.08247360063663,
+      "rd": 148.36132646468192
     },
     {
       "match_id": "M469",
@@ -14438,10 +14438,10 @@
       "matchday": "5",
       "team_id": "T047",
       "team_name": "LES Connewitz Crusaders",
-      "rating_before": 2110.6961,
-      "rating": 2128.6677,
-      "rd_before": 146.79579025122513,
-      "rd": 137.76400593628242
+      "rating_before": 2110.851,
+      "rating": 2128.8566,
+      "rd_before": 146.785327967925,
+      "rd": 137.7501982477528
     },
     {
       "match_id": "M470",
@@ -14451,10 +14451,10 @@
       "matchday": "5",
       "team_id": "T065",
       "team_name": "DA Purrgatory",
-      "rating_before": 2305.3809,
-      "rating": 2308.0398,
-      "rd_before": 154.16869660478224,
-      "rd": 147.3188015726668
+      "rating_before": 2305.42,
+      "rating": 2308.1153,
+      "rd_before": 154.1661552330222,
+      "rd": 147.3028043343728
     },
     {
       "match_id": "M470",
@@ -14464,10 +14464,10 @@
       "matchday": "5",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1580.6871,
-      "rating": 1578.1948,
-      "rd_before": 137.7340306814663,
-      "rd": 131.77554198863137
+      "rating_before": 1583.3441,
+      "rating": 1580.8116,
+      "rd_before": 137.8201195980903,
+      "rd": 131.84441749634445
     },
     {
       "match_id": "M525",
@@ -14477,10 +14477,10 @@
       "matchday": "5",
       "team_id": "T018",
       "team_name": "DG Strix",
-      "rating_before": 1597.6845,
-      "rating": 1604.4028,
-      "rd_before": 141.27283850920702,
-      "rd": 133.94011369054465
+      "rating_before": 1597.6814,
+      "rating": 1604.3999,
+      "rd_before": 141.27327551105589,
+      "rd": 133.94049087241237
     },
     {
       "match_id": "M525",
@@ -14491,9 +14491,9 @@
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
       "rating_before": 1085.0331,
-      "rating": 1076.2816,
-      "rd_before": 151.71886826217997,
-      "rd": 142.99549230236758
+      "rating": 1076.2815,
+      "rd_before": 151.7186570492385,
+      "rd": 142.99526864551044
     },
     {
       "match_id": "M523",
@@ -14503,10 +14503,10 @@
       "matchday": "5",
       "team_id": "T053",
       "team_name": "bUDSweiser",
-      "rating_before": 1307.7427,
-      "rating": 1350.8308,
-      "rd_before": 145.0552046386006,
-      "rd": 130.14773055147865
+      "rating_before": 1307.7424,
+      "rating": 1350.8283,
+      "rd_before": 145.05511735229928,
+      "rd": 130.14709525151605
     },
     {
       "match_id": "M523",
@@ -14516,10 +14516,10 @@
       "matchday": "5",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1248.8022,
-      "rating": 1220.5122,
-      "rd_before": 117.34036337788426,
-      "rd": 108.31792295235839
+      "rating_before": 1248.7763,
+      "rating": 1220.5102,
+      "rd_before": 117.29833872311255,
+      "rd": 108.2830068298211
     },
     {
       "match_id": "M595",
@@ -14530,9 +14530,9 @@
       "team_id": "T074",
       "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
       "rating_before": 1214.0505,
-      "rating": 1273.3037,
+      "rating": 1273.29,
       "rd_before": 167.2610813222661,
-      "rd": 148.1866826978679
+      "rd": 148.1860661113729
     },
     {
       "match_id": "M595",
@@ -14542,10 +14542,10 @@
       "matchday": "5",
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
-      "rating_before": 1208.4304,
-      "rating": 1145.3164,
-      "rd_before": 173.1267627390578,
-      "rd": 152.35258312259074
+      "rating_before": 1208.3307,
+      "rating": 1145.247,
+      "rd_before": 173.1035863423472,
+      "rd": 152.33565819052737
     },
     {
       "match_id": "M597",
@@ -14556,9 +14556,9 @@
       "team_id": "T012",
       "team_name": "ESUG PlatParty",
       "rating_before": 965.5238,
-      "rating": 929.4229,
+      "rating": 929.4233,
       "rd_before": 158.58234477333895,
-      "rd": 143.39872245410533
+      "rd": 143.39875316529043
     },
     {
       "match_id": "M597",
@@ -14568,10 +14568,10 @@
       "matchday": "5",
       "team_id": "T081",
       "team_name": "DA Katerstrophe",
-      "rating_before": 1131.6835,
-      "rating": 1175.3415,
-      "rd_before": 171.17778853733557,
-      "rd": 153.71105633068828
+      "rating_before": 1131.6873,
+      "rating": 1175.3443,
+      "rd_before": 171.17682696029829,
+      "rd": 153.71036197522363
     },
     {
       "match_id": "M598",
@@ -14582,9 +14582,9 @@
       "team_id": "T010",
       "team_name": "KIT SC Bober",
       "rating_before": 973.0464,
-      "rating": 934.1446,
+      "rating": 934.1421,
       "rd_before": 150.66028502312292,
-      "rd": 135.73350702667844
+      "rd": 135.73329941366322
     },
     {
       "match_id": "M598",
@@ -14594,10 +14594,10 @@
       "matchday": "5",
       "team_id": "T038",
       "team_name": "THM Knights",
-      "rating_before": 1082.5367,
-      "rating": 1120.7166,
-      "rd_before": 152.10019561382424,
-      "rd": 136.48958048851034
+      "rating_before": 1082.516,
+      "rating": 1120.6985,
+      "rd_before": 152.10022932902086,
+      "rd": 136.4892839854356
     },
     {
       "match_id": "M601",
@@ -14607,10 +14607,10 @@
       "matchday": "5",
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
-      "rating_before": 597.6841,
-      "rating": 582.4313,
-      "rd_before": 157.2758208116177,
-      "rd": 145.7271422395896
+      "rating_before": 597.6082,
+      "rating": 582.3852,
+      "rd_before": 157.16955911873865,
+      "rd": 145.64039554909613
     },
     {
       "match_id": "M601",
@@ -14621,9 +14621,9 @@
       "team_id": "T027",
       "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
       "rating_before": 983.936,
-      "rating": 994.5572,
+      "rating": 994.553,
       "rd_before": 127.00592884348347,
-      "rd": 119.43067658741026
+      "rd": 119.43115721618054
     },
     {
       "match_id": "M524",
@@ -14633,10 +14633,10 @@
       "matchday": "5",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1632.1774,
-      "rating": 1634.575,
-      "rd_before": 157.86692775017164,
-      "rd": 150.95473215455362
+      "rating_before": 1632.1738,
+      "rating": 1634.5714,
+      "rd_before": 157.8653356112115,
+      "rd": 150.95319668361157
     },
     {
       "match_id": "M524",
@@ -14646,10 +14646,10 @@
       "matchday": "5",
       "team_id": "T030",
       "team_name": "Haiground",
-      "rating_before": 863.8533,
-      "rating": 861.3227,
-      "rd_before": 157.76896465061748,
-      "rd": 150.80251080717014
+      "rating_before": 863.8589,
+      "rating": 861.3282,
+      "rd_before": 157.7673193381044,
+      "rd": 150.80093079481674
     },
     {
       "match_id": "M497",
@@ -14685,10 +14685,10 @@
       "matchday": "5",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2455.6035,
-      "rating": 2463.8124,
-      "rd_before": 162.826182946239,
-      "rd": 153.46015433130881
+      "rating_before": 2455.7011,
+      "rating": 2463.9139,
+      "rd_before": 162.75399207650298,
+      "rd": 153.3908151378471
     },
     {
       "match_id": "M467",
@@ -14698,10 +14698,10 @@
       "matchday": "5",
       "team_id": "T043",
       "team_name": "KIT SC White Lotus",
-      "rating_before": 1932.7397,
-      "rating": 1925.2406,
-      "rd_before": 148.85464247961377,
-      "rd": 140.66674922289545
+      "rating_before": 1933.1513,
+      "rating": 1925.651,
+      "rd_before": 148.77618565301762,
+      "rd": 140.59259148498214
     },
     {
       "match_id": "M602",
@@ -14711,10 +14711,10 @@
       "matchday": "5",
       "team_id": "T019",
       "team_name": "KIT SC Spezi auf 1",
-      "rating_before": 619.7847,
-      "rating": 659.8966,
-      "rd_before": 146.44764011758676,
-      "rd": 132.20279490162713
+      "rating_before": 619.8485,
+      "rating": 660.0141,
+      "rd_before": 146.44635160071263,
+      "rd": 132.19840945647798
     },
     {
       "match_id": "M602",
@@ -14724,10 +14724,10 @@
       "matchday": "5",
       "team_id": "T014",
       "team_name": "Hai Noon",
-      "rating_before": 556.1426,
-      "rating": 504.2615,
-      "rd_before": 165.91609824080734,
-      "rd": 146.19290435587592
+      "rating_before": 556.6805,
+      "rating": 504.7237,
+      "rd_before": 165.91481675360072,
+      "rd": 146.18745357110558
     },
     {
       "match_id": "M526",
@@ -14737,10 +14737,10 @@
       "matchday": "5",
       "team_id": "T003",
       "team_name": "HSK Satyrus",
-      "rating_before": 1342.9366,
-      "rating": 1370.0312,
-      "rd_before": 121.72783803967727,
-      "rd": 111.77711362541599
+      "rating_before": 1342.9365,
+      "rating": 1370.0307,
+      "rd_before": 121.72772768599145,
+      "rd": 111.7770423905187
     },
     {
       "match_id": "M526",
@@ -14750,10 +14750,10 @@
       "matchday": "5",
       "team_id": "T023",
       "team_name": "RUB Goats Venom",
-      "rating_before": 1247.7763,
-      "rating": 1217.7246,
-      "rd_before": 128.48523380016422,
-      "rd": 118.04872241570352
+      "rating_before": 1247.772,
+      "rating": 1217.721,
+      "rd_before": 128.48429180731668,
+      "rd": 118.04794256907401
     },
     {
       "match_id": "M440",
@@ -14763,10 +14763,10 @@
       "matchday": "5",
       "team_id": "T032",
       "team_name": "Mogontiacum",
-      "rating_before": 1720.226,
-      "rating": 1798.4746,
-      "rd_before": 134.3208129306612,
-      "rd": 123.39929864820375
+      "rating_before": 1720.4397,
+      "rating": 1798.9073,
+      "rd_before": 134.49489620030747,
+      "rd": 123.5510402669726
     },
     {
       "match_id": "M440",
@@ -14776,10 +14776,10 @@
       "matchday": "5",
       "team_id": "T068",
       "team_name": "RUB Goats N\u00f6 LG",
-      "rating_before": 1913.5056,
-      "rating": 1834.2988,
-      "rd_before": 141.1781970384986,
-      "rd": 129.66132952497566
+      "rating_before": 1914.0777,
+      "rating": 1834.7177,
+      "rd_before": 141.30565736051884,
+      "rd": 129.78087688741016
     },
     {
       "match_id": "M401",
@@ -14789,10 +14789,10 @@
       "matchday": "5",
       "team_id": "T055",
       "team_name": "Hamburger Delfine",
-      "rating_before": 3432.9023,
-      "rating": 3441.5778,
-      "rd_before": 195.02628714047339,
-      "rd": 183.9657668837279
+      "rating_before": 3432.1695,
+      "rating": 3440.8921,
+      "rd_before": 195.01344509153896,
+      "rd": 183.9393624362618
     },
     {
       "match_id": "M401",
@@ -14803,9 +14803,9 @@
       "team_id": "T057",
       "team_name": "T\u00dc Wyvern",
       "rating_before": 2598.5206,
-      "rating": 2595.3636,
+      "rating": 2595.3531,
       "rd_before": 157.83131465993162,
-      "rd": 150.7736109840421
+      "rd": 150.7701248916264
     },
     {
       "match_id": "M399",
@@ -14815,10 +14815,10 @@
       "matchday": "5",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 2807.4721,
-      "rating": 2795.6444,
-      "rd_before": 163.8937923064124,
-      "rd": 153.53655604595406
+      "rating_before": 2801.599,
+      "rating": 2789.8278,
+      "rd_before": 164.22926150327854,
+      "rd": 153.86066745811175
     },
     {
       "match_id": "M399",
@@ -14828,10 +14828,10 @@
       "matchday": "5",
       "team_id": "T056",
       "team_name": "DG Infinite",
-      "rating_before": 3354.4455,
-      "rating": 3364.2018,
-      "rd_before": 186.08120976415705,
-      "rd": 174.66737072393877
+      "rating_before": 3352.223,
+      "rating": 3361.9337,
+      "rd_before": 187.19910248561635,
+      "rd": 175.7312678803536
     },
     {
       "match_id": "M496",
@@ -14893,10 +14893,10 @@
       "matchday": "5",
       "team_id": "T020",
       "team_name": "Purrfect Aim",
-      "rating_before": 779.8833,
-      "rating": 858.1664,
-      "rd_before": 133.19417929582042,
-      "rd": 123.00344974226415
+      "rating_before": 779.8763,
+      "rating": 858.1588,
+      "rd_before": 133.19278807972256,
+      "rd": 123.00237458649845
     },
     {
       "match_id": "M596",
@@ -14907,9 +14907,9 @@
       "team_id": "T072",
       "team_name": "Mia san Meta",
       "rating_before": 1015.7491,
-      "rating": 921.9111,
+      "rating": 921.91,
       "rd_before": 146.19160706374774,
-      "rd": 133.8091626035186
+      "rd": 133.8092498029164
     },
     {
       "match_id": "M600",
@@ -14920,9 +14920,9 @@
       "team_id": "T005",
       "team_name": "Ilmenauer T.E.E.",
       "rating_before": 705.2269,
-      "rating": 775.7374,
+      "rating": 775.7371,
       "rd_before": 159.66035103598512,
-      "rd": 141.7892341954722
+      "rd": 141.78923329520035
     },
     {
       "match_id": "M600",
@@ -14932,10 +14932,10 @@
       "matchday": "5",
       "team_id": "T016",
       "team_name": "BeK F\u00f6rdeschwimmer",
-      "rating_before": 713.2532,
-      "rating": 648.3739,
-      "rd_before": 152.35414883780922,
-      "rd": 136.2514499507792
+      "rating_before": 713.2516,
+      "rating": 648.3725,
+      "rd_before": 152.3542263048376,
+      "rd": 136.2515033968209
     },
     {
       "match_id": "M439",
@@ -14945,10 +14945,10 @@
       "matchday": "5",
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
-      "rating_before": 2238.4039,
-      "rating": 2247.6313,
-      "rd_before": 146.03930394002464,
-      "rd": 137.48900528085883
+      "rating_before": 2241.3055,
+      "rating": 2250.4131,
+      "rd_before": 146.00703850059855,
+      "rd": 137.4947803453563
     },
     {
       "match_id": "M439",
@@ -14958,10 +14958,10 @@
       "matchday": "5",
       "team_id": "T024",
       "team_name": "UKG Fehler",
-      "rating_before": 1779.2733,
-      "rating": 1758.842,
-      "rd_before": 152.09434239453958,
-      "rd": 142.53489030445263
+      "rating_before": 1779.3018,
+      "rating": 1759.0204,
+      "rd_before": 152.09793729906878,
+      "rd": 142.54775546375453
     },
     {
       "match_id": "M441",
@@ -14971,10 +14971,10 @@
       "matchday": "5",
       "team_id": "T054",
       "team_name": "Mainhardt",
-      "rating_before": 1869.0985,
-      "rating": 1842.9137,
-      "rd_before": 139.44237796154295,
-      "rd": 127.47480062854461
+      "rating_before": 1869.3703,
+      "rating": 1843.361,
+      "rd_before": 139.5079387123281,
+      "rd": 127.56242351151026
     },
     {
       "match_id": "M441",
@@ -14984,10 +14984,10 @@
       "matchday": "5",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 2046.0674,
-      "rating": 2074.1936,
-      "rd_before": 143.8382815357027,
-      "rd": 130.9724902844723
+      "rating_before": 2048.4631,
+      "rating": 2076.4893,
+      "rd_before": 144.14123231381163,
+      "rd": 131.25073816627363
     },
     {
       "match_id": "M398",
@@ -14997,10 +14997,10 @@
       "matchday": "5",
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
-      "rating_before": 2920.5461,
-      "rating": 2954.4838,
-      "rd_before": 175.24904542271508,
-      "rd": 157.18251433366126
+      "rating_before": 2912.7329,
+      "rating": 2947.0978,
+      "rd_before": 176.67358308536419,
+      "rd": 158.27180273367102
     },
     {
       "match_id": "M398",
@@ -15010,10 +15010,10 @@
       "matchday": "5",
       "team_id": "T062",
       "team_name": "HGI Amber",
-      "rating_before": 2709.158,
-      "rating": 2680.1855,
-      "rd_before": 158.3024678656429,
-      "rd": 143.93180969321543
+      "rating_before": 2701.1893,
+      "rating": 2672.268,
+      "rd_before": 158.1458964125171,
+      "rd": 143.82965825264026
     },
     {
       "match_id": "M604",
@@ -15024,9 +15024,9 @@
       "team_id": "T075",
       "team_name": "DA Wasted Pawtential",
       "rating_before": 865.8151,
-      "rating": 780.1646,
+      "rating": 780.1691,
       "rd_before": 166.15698443908482,
-      "rd": 147.59058557168507
+      "rd": 147.58992253177743
     },
     {
       "match_id": "M604",
@@ -15036,10 +15036,10 @@
       "matchday": "5",
       "team_id": "T084",
       "team_name": "UKGarKeinPlan",
-      "rating_before": 792.978,
-      "rating": 880.7668,
-      "rd_before": 168.34510490132237,
-      "rd": 149.17433224766174
+      "rating_before": 793.0085,
+      "rating": 880.78,
+      "rd_before": 168.33226079602767,
+      "rd": 149.16438823854028
     },
     {
       "match_id": "M603",
@@ -15050,9 +15050,9 @@
       "team_id": "T007",
       "team_name": "DG Lotus",
       "rating_before": 782.2963,
-      "rating": 804.432,
+      "rating": 804.4404,
       "rd_before": 154.73646677629878,
-      "rd": 138.35561974586244
+      "rd": 138.35307213322454
     },
     {
       "match_id": "M603",
@@ -15062,10 +15062,10 @@
       "matchday": "5",
       "team_id": "T082",
       "team_name": "DG Orion",
-      "rating_before": 714.3032,
-      "rating": 691.0069,
-      "rd_before": 157.74987746076212,
-      "rd": 140.8422166922353
+      "rating_before": 714.4184,
+      "rating": 691.1318,
+      "rd_before": 157.68299410231504,
+      "rd": 140.79018786478903
     },
     {
       "match_id": "M402",
@@ -15075,10 +15075,10 @@
       "matchday": "5",
       "team_id": "T064",
       "team_name": "UEBertrieben gutaussehend",
-      "rating_before": 2989.5317,
-      "rating": 2994.6073,
-      "rd_before": 165.83870043539494,
-      "rd": 157.35762310564132
+      "rating_before": 2988.1927,
+      "rating": 2993.3024,
+      "rd_before": 165.82899330964446,
+      "rd": 157.33532789255764
     },
     {
       "match_id": "M402",
@@ -15088,10 +15088,10 @@
       "matchday": "5",
       "team_id": "T040",
       "team_name": "DG Elysium",
-      "rating_before": 2340.601,
-      "rating": 2337.4599,
-      "rd_before": 131.50497570706685,
-      "rd": 125.68503362828542
+      "rating_before": 2340.5859,
+      "rating": 2337.4251,
+      "rd_before": 131.50092524357677,
+      "rd": 125.67535646337028
     },
     {
       "match_id": "M606",
@@ -15101,10 +15101,10 @@
       "matchday": "5",
       "team_id": "T078",
       "team_name": "KIT SC Ragebait Raudis",
-      "rating_before": 498.5296,
-      "rating": 591.388,
-      "rd_before": 182.23900138519815,
-      "rd": 159.12516012629666
+      "rating_before": 498.521,
+      "rating": 591.4695,
+      "rd_before": 182.23091212287696,
+      "rd": 159.11748560601382
     },
     {
       "match_id": "M606",
@@ -15114,10 +15114,10 @@
       "matchday": "5",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 539.0241,
-      "rating": 459.2749,
-      "rd_before": 167.8699917541509,
-      "rd": 149.03182461963905
+      "rating_before": 539.402,
+      "rating": 459.6848,
+      "rd_before": 167.7409521543425,
+      "rd": 148.93649097622668
     },
     {
       "match_id": "M445",
@@ -15127,10 +15127,10 @@
       "matchday": "6",
       "team_id": "T032",
       "team_name": "Mogontiacum",
-      "rating_before": 1798.4746,
-      "rating": 1845.782,
-      "rd_before": 123.72476037610113,
-      "rd": 113.0321809279177
+      "rating_before": 1798.9073,
+      "rating": 1846.2937,
+      "rd_before": 123.87610570140846,
+      "rd": 113.1556289263895
     },
     {
       "match_id": "M445",
@@ -15140,10 +15140,10 @@
       "matchday": "6",
       "team_id": "T066",
       "team_name": "clUEHless",
-      "rating_before": 1817.4918,
-      "rating": 1761.8556,
-      "rd_before": 129.26409343672177,
-      "rd": 120.51599102297178
+      "rating_before": 1817.7212,
+      "rating": 1762.1023,
+      "rd_before": 129.29620443438054,
+      "rd": 120.54624737816054
     },
     {
       "match_id": "M444",
@@ -15153,10 +15153,10 @@
       "matchday": "6",
       "team_id": "T024",
       "team_name": "UKG Fehler",
-      "rating_before": 1758.842,
-      "rating": 1735.8414,
-      "rd_before": 142.8141124420791,
-      "rd": 133.29568530971645
+      "rating_before": 1759.0204,
+      "rating": 1736.1563,
+      "rd_before": 142.82694143538546,
+      "rd": 133.3271632572373
     },
     {
       "match_id": "M444",
@@ -15166,10 +15166,10 @@
       "matchday": "6",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 2074.1936,
-      "rating": 2088.1262,
-      "rd_before": 131.27317376074123,
-      "rd": 122.49318290997489
+      "rating_before": 2076.4893,
+      "rating": 2090.356,
+      "rd_before": 131.5507870037156,
+      "rd": 122.76228355096997
     },
     {
       "match_id": "M624",
@@ -15179,10 +15179,10 @@
       "matchday": "6",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 406.4069,
-      "rating": 416.4631,
-      "rd_before": 134.5758104097482,
-      "rd": 124.11592213936369
+      "rating_before": 409.8395,
+      "rating": 419.6527,
+      "rd_before": 133.78027767111175,
+      "rd": 123.5054748258026
     },
     {
       "match_id": "M624",
@@ -15192,10 +15192,10 @@
       "matchday": "6",
       "team_id": "T013",
       "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
-      "rating_before": 172.5982,
-      "rating": 161.4812,
-      "rd_before": 140.85247166901863,
-      "rd": 129.35698288923354
+      "rating_before": 172.599,
+      "rating": 161.6252,
+      "rd_before": 140.85268223222798,
+      "rd": 129.4047880601244
     },
     {
       "match_id": "M617",
@@ -15205,10 +15205,10 @@
       "matchday": "6",
       "team_id": "T084",
       "team_name": "UKGarKeinPlan",
-      "rating_before": 880.7668,
-      "rating": 830.9286,
-      "rd_before": 149.4361622456926,
-      "rd": 136.51391773582145
+      "rating_before": 880.78,
+      "rating": 830.9466,
+      "rd_before": 149.42623566082082,
+      "rd": 136.5060706716915
     },
     {
       "match_id": "M617",
@@ -15218,10 +15218,10 @@
       "matchday": "6",
       "team_id": "T016",
       "team_name": "BeK F\u00f6rdeschwimmer",
-      "rating_before": 648.3739,
-      "rating": 690.1487,
-      "rd_before": 136.59109153614696,
-      "rd": 125.83422151510722
+      "rating_before": 648.3725,
+      "rating": 690.1488,
+      "rd_before": 136.59114486918776,
+      "rd": 125.8343957855872
     },
     {
       "match_id": "M619",
@@ -15231,10 +15231,10 @@
       "matchday": "6",
       "team_id": "T075",
       "team_name": "DA Wasted Pawtential",
-      "rating_before": 780.1646,
-      "rating": 807.1593,
-      "rd_before": 147.85597166432035,
-      "rd": 134.69398641021243
+      "rating_before": 780.1691,
+      "rating": 807.1589,
+      "rd_before": 147.85530981450572,
+      "rd": 134.69322111313494
     },
     {
       "match_id": "M619",
@@ -15244,10 +15244,10 @@
       "matchday": "6",
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
-      "rating_before": 582.4313,
-      "rating": 554.8156,
-      "rd_before": 146.0464344827581,
-      "rd": 133.08084349474964
+      "rating_before": 582.3852,
+      "rating": 554.809,
+      "rd_before": 145.95986762169701,
+      "rd": 133.01255953940637
     },
     {
       "match_id": "M499",
@@ -15283,10 +15283,10 @@
       "matchday": "6",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 2795.6444,
-      "rating": 2838.1576,
-      "rd_before": 153.8369356723851,
-      "rd": 140.79425153654083
+      "rating_before": 2789.8278,
+      "rating": 2832.1241,
+      "rd_before": 154.160411951498,
+      "rd": 141.09139620702976
     },
     {
       "match_id": "M405",
@@ -15296,10 +15296,10 @@
       "matchday": "6",
       "team_id": "T062",
       "team_name": "HGI Amber",
-      "rating_before": 2680.1855,
-      "rating": 2646.273,
-      "rd_before": 144.22333429620753,
-      "rd": 130.8194150684866
+      "rating_before": 2672.268,
+      "rating": 2638.6131,
+      "rd_before": 144.1213494185752,
+      "rd": 130.76884369766591
     },
     {
       "match_id": "M614",
@@ -15309,10 +15309,10 @@
       "matchday": "6",
       "team_id": "T019",
       "team_name": "KIT SC Spezi auf 1",
-      "rating_before": 659.8966,
-      "rating": 641.888,
-      "rd_before": 132.5559191126935,
-      "rd": 122.64950008537228
+      "rating_before": 660.0141,
+      "rating": 641.9981,
+      "rd_before": 132.5515439712604,
+      "rd": 122.64417125193617
     },
     {
       "match_id": "M614",
@@ -15322,10 +15322,10 @@
       "matchday": "6",
       "team_id": "T072",
       "team_name": "Mia san Meta",
-      "rating_before": 921.9111,
-      "rating": 941.0012,
-      "rd_before": 134.15331934564452,
-      "rd": 124.19314661332366
+      "rating_before": 921.91,
+      "rating": 941.0087,
+      "rd_before": 134.15340632137077,
+      "rd": 124.1916928961327
     },
     {
       "match_id": "M610",
@@ -15335,10 +15335,10 @@
       "matchday": "6",
       "team_id": "T074",
       "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
-      "rating_before": 1273.3037,
-      "rating": 1284.2718,
-      "rd_before": 148.50020689385283,
-      "rd": 139.066865726221
+      "rating_before": 1273.29,
+      "rating": 1284.2582,
+      "rd_before": 148.4995916091445,
+      "rd": 139.06622276939683
     },
     {
       "match_id": "M610",
@@ -15348,10 +15348,10 @@
       "matchday": "6",
       "team_id": "T020",
       "team_name": "Purrfect Aim",
-      "rating_before": 858.1664,
-      "rating": 849.4092,
-      "rd_before": 123.37814762351995,
-      "rd": 116.46540698300156
+      "rating_before": 858.1588,
+      "rating": 849.4016,
+      "rd_before": 123.37707567015002,
+      "rd": 116.46440195713511
     },
     {
       "match_id": "M621",
@@ -15361,10 +15361,10 @@
       "matchday": "6",
       "team_id": "T014",
       "team_name": "Hai Noon",
-      "rating_before": 504.2615,
-      "rating": 593.6225,
-      "rd_before": 146.51430008940318,
-      "rd": 133.10646900991625
+      "rating_before": 504.7237,
+      "rating": 594.03,
+      "rd_before": 146.5088623566176,
+      "rd": 133.0950605664113
     },
     {
       "match_id": "M621",
@@ -15374,10 +15374,10 @@
       "matchday": "6",
       "team_id": "T082",
       "team_name": "DG Orion",
-      "rating_before": 691.0069,
-      "rating": 608.4311,
-      "rd_before": 140.98559690857715,
-      "rd": 128.97931756455733
+      "rating_before": 691.1318,
+      "rating": 608.6559,
+      "rd_before": 140.9336202627706,
+      "rd": 128.93165360495783
     },
     {
       "match_id": "M620",
@@ -15387,10 +15387,10 @@
       "matchday": "6",
       "team_id": "T085",
       "team_name": "OVGU Esports",
-      "rating_before": 806.1965,
-      "rating": 836.4546,
-      "rd_before": 165.57570910447646,
-      "rd": 150.84957951199286
+      "rating_before": 806.1968,
+      "rating": 836.5113,
+      "rd_before": 165.57571860289855,
+      "rd": 150.84147899463287
     },
     {
       "match_id": "M620",
@@ -15400,10 +15400,10 @@
       "matchday": "6",
       "team_id": "T017",
       "team_name": "LUNA Nova",
-      "rating_before": 414.443,
-      "rating": 397.4833,
-      "rd_before": 156.57322700994814,
-      "rd": 145.51661725228942
+      "rating_before": 415.0106,
+      "rating": 398.0178,
+      "rd_before": 156.57300590021427,
+      "rd": 145.5098838975051
     },
     {
       "match_id": "M616",
@@ -15413,10 +15413,10 @@
       "matchday": "6",
       "team_id": "T010",
       "team_name": "KIT SC Bober",
-      "rating_before": 934.1446,
-      "rating": 945.864,
-      "rd_before": 136.07702386443432,
-      "rd": 127.50175433076389
+      "rating_before": 934.1421,
+      "rating": 945.8616,
+      "rd_before": 136.07681681855448,
+      "rd": 127.50154074344348
     },
     {
       "match_id": "M616",
@@ -15427,9 +15427,9 @@
       "team_id": "T022",
       "team_name": "BUW Strays",
       "rating_before": 565.7373,
-      "rating": 548.2599,
+      "rating": 548.2598,
       "rd_before": 144.6913588090545,
-      "rd": 134.19448862002554
+      "rd": 134.1944580558643
     },
     {
       "match_id": "M443",
@@ -15439,10 +15439,10 @@
       "matchday": "6",
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
-      "rating_before": 2247.6313,
-      "rating": 2257.4882,
-      "rd_before": 137.82315700906696,
-      "rd": 129.5680708513944
+      "rating_before": 2250.4131,
+      "rating": 2260.1695,
+      "rd_before": 137.82891284093282,
+      "rd": 129.60198786893196
     },
     {
       "match_id": "M443",
@@ -15452,10 +15452,10 @@
       "matchday": "6",
       "team_id": "T068",
       "team_name": "RUB Goats N\u00f6 LG",
-      "rating_before": 1834.2988,
-      "rating": 1824.684,
-      "rd_before": 130.022413335764,
-      "rd": 122.56567098670878
+      "rating_before": 1834.7177,
+      "rating": 1825.1775,
+      "rd_before": 130.14162519221608,
+      "rd": 122.6944227353706
     },
     {
       "match_id": "M529",
@@ -15465,10 +15465,10 @@
       "matchday": "6",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1634.575,
-      "rating": 1645.7936,
-      "rd_before": 151.26412046794525,
-      "rd": 141.49901175310399
+      "rating_before": 1634.5714,
+      "rating": 1645.7898,
+      "rd_before": 151.26258804106251,
+      "rd": 141.49766395800856
     },
     {
       "match_id": "M529",
@@ -15478,10 +15478,10 @@
       "matchday": "6",
       "team_id": "T023",
       "team_name": "RUB Goats Venom",
-      "rating_before": 1217.7246,
-      "rating": 1209.8531,
-      "rd_before": 118.44347815820139,
-      "rd": 112.18587458096587
+      "rating_before": 1217.721,
+      "rating": 1209.8497,
+      "rd_before": 118.44270081153081,
+      "rd": 112.18516431906751
     },
     {
       "match_id": "M528",
@@ -15491,10 +15491,10 @@
       "matchday": "6",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1220.5122,
-      "rating": 1239.8435,
-      "rd_before": 108.7496781401815,
-      "rd": 101.37551135839489
+      "rating_before": 1220.5102,
+      "rating": 1239.8329,
+      "rd_before": 108.71490775032478,
+      "rd": 101.345031155299
     },
     {
       "match_id": "M528",
@@ -15504,10 +15504,10 @@
       "matchday": "6",
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
-      "rating_before": 1076.2816,
-      "rating": 1043.8344,
-      "rd_before": 143.32409803384957,
-      "rd": 130.51894051739012
+      "rating_before": 1076.2815,
+      "rating": 1043.8337,
+      "rd_before": 143.3238749070569,
+      "rd": 130.51835780383516
     },
     {
       "match_id": "M474",
@@ -15517,10 +15517,10 @@
       "matchday": "6",
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
-      "rating_before": 1623.9702,
-      "rating": 1620.6793,
-      "rd_before": 148.6103461802805,
-      "rd": 141.81972740638017
+      "rating_before": 1624.8265,
+      "rating": 1621.52,
+      "rd_before": 148.67588954153445,
+      "rd": 141.87653581814251
     },
     {
       "match_id": "M474",
@@ -15530,10 +15530,10 @@
       "matchday": "6",
       "team_id": "T065",
       "team_name": "DA Purrgatory",
-      "rating_before": 2308.0398,
-      "rating": 2311.1393,
-      "rd_before": 147.63542320762883,
-      "rd": 140.96399821385788
+      "rating_before": 2308.1153,
+      "rating": 2311.2268,
+      "rd_before": 147.61946028101923,
+      "rd": 140.94469368616066
     },
     {
       "match_id": "M403",
@@ -15543,10 +15543,10 @@
       "matchday": "6",
       "team_id": "T049",
       "team_name": "HSK Centauri",
-      "rating_before": 2396.0884,
-      "rating": 2345.4195,
-      "rd_before": 122.10735300390802,
-      "rd": 111.93247709528211
+      "rating_before": 2393.8054,
+      "rating": 2343.6229,
+      "rd_before": 121.8095742057537,
+      "rd": 111.67729407544428
     },
     {
       "match_id": "M403",
@@ -15556,10 +15556,10 @@
       "matchday": "6",
       "team_id": "T040",
       "team_name": "DG Elysium",
-      "rating_before": 2337.4599,
-      "rating": 2392.7872,
-      "rd_before": 125.84408500357259,
-      "rd": 115.19185695846963
+      "rating_before": 2337.4251,
+      "rating": 2392.4845,
+      "rd_before": 125.83442040597092,
+      "rd": 115.16870981681662
     },
     {
       "match_id": "M500",
@@ -15595,10 +15595,10 @@
       "matchday": "6",
       "team_id": "T002",
       "team_name": "HsGL Pumas",
-      "rating_before": 971.8669,
-      "rating": 945.5458,
-      "rd_before": 137.98080145352532,
-      "rd": 126.16998443193565
+      "rating_before": 971.8757,
+      "rating": 945.5484,
+      "rd_before": 137.977806100983,
+      "rd": 126.16629628340272
     },
     {
       "match_id": "M612",
@@ -15608,10 +15608,10 @@
       "matchday": "6",
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
-      "rating_before": 1145.3164,
-      "rating": 1176.4885,
-      "rd_before": 152.6593106878237,
-      "rd": 138.00558539809236
+      "rating_before": 1145.247,
+      "rating": 1176.4216,
+      "rd_before": 152.6424197655971,
+      "rd": 137.99069507826667
     },
     {
       "match_id": "M527",
@@ -15621,10 +15621,10 @@
       "matchday": "6",
       "team_id": "T053",
       "team_name": "bUDSweiser",
-      "rating_before": 1350.8308,
-      "rating": 1357.406,
-      "rd_before": 130.50879185415462,
-      "rd": 123.64358771756051
+      "rating_before": 1350.8283,
+      "rating": 1357.4037,
+      "rd_before": 130.5081581981746,
+      "rd": 123.64294656377841
     },
     {
       "match_id": "M527",
@@ -15634,10 +15634,10 @@
       "matchday": "6",
       "team_id": "T030",
       "team_name": "Haiground",
-      "rating_before": 861.3227,
-      "rating": 852.8735,
-      "rd_before": 151.11293710746392,
-      "rd": 142.32393051612587
+      "rating_before": 861.3282,
+      "rating": 852.8789,
+      "rd_before": 151.11136010640598,
+      "rd": 142.3224264044284
     },
     {
       "match_id": "M530",
@@ -15647,10 +15647,10 @@
       "matchday": "6",
       "team_id": "T018",
       "team_name": "DG Strix",
-      "rating_before": 1604.4028,
-      "rating": 1513.8159,
-      "rd_before": 134.2997442700692,
-      "rd": 124.47898232742968
+      "rating_before": 1604.3999,
+      "rating": 1513.8126,
+      "rd_before": 134.30012067441604,
+      "rd": 124.47927727950157
     },
     {
       "match_id": "M530",
@@ -15660,10 +15660,10 @@
       "matchday": "6",
       "team_id": "T003",
       "team_name": "HSK Satyrus",
-      "rating_before": 1370.0312,
-      "rating": 1429.2626,
-      "rd_before": 112.19784272072782,
-      "rd": 104.86774874279519
+      "rating_before": 1370.0307,
+      "rating": 1429.2619,
+      "rd_before": 112.19777174837026,
+      "rd": 104.8676668861756
     },
     {
       "match_id": "M615",
@@ -15673,10 +15673,10 @@
       "matchday": "6",
       "team_id": "T007",
       "team_name": "DG Lotus",
-      "rating_before": 804.432,
-      "rating": 773.2339,
-      "rd_before": 138.50473776528872,
-      "rd": 125.89023847677102
+      "rating_before": 804.4404,
+      "rating": 773.2425,
+      "rd_before": 138.5021927973952,
+      "rd": 125.88811467626023
     },
     {
       "match_id": "M615",
@@ -15686,10 +15686,10 @@
       "matchday": "6",
       "team_id": "T012",
       "team_name": "ESUG PlatParty",
-      "rating_before": 929.4229,
-      "rating": 963.0375,
-      "rd_before": 143.725379774179,
-      "rd": 130.5684651785522
+      "rating_before": 929.4233,
+      "rating": 963.0388,
+      "rd_before": 143.7254104121427,
+      "rd": 130.56837083298112
     },
     {
       "match_id": "M622",
@@ -15700,9 +15700,9 @@
       "team_id": "T079",
       "team_name": "UKG GutGuterAmGutesten",
       "rating_before": 443.4559,
-      "rating": 489.5407,
+      "rating": 489.5425,
       "rd_before": 145.2755821945717,
-      "rd": 130.61614116270837
+      "rd": 130.6160043574414
     },
     {
       "match_id": "M622",
@@ -15712,10 +15712,10 @@
       "matchday": "6",
       "team_id": "T073",
       "team_name": "AIX Super C9",
-      "rating_before": 423.1787,
-      "rating": 387.5896,
-      "rd_before": 127.059019928969,
-      "rd": 116.30376954983264
+      "rating_before": 423.1918,
+      "rating": 387.6039,
+      "rd_before": 127.05378422480622,
+      "rd": 116.2994033315206
     },
     {
       "match_id": "M611",
@@ -15725,10 +15725,10 @@
       "matchday": "6",
       "team_id": "T081",
       "team_name": "DA Katerstrophe",
-      "rating_before": 1175.3415,
-      "rating": 1097.9381,
-      "rd_before": 154.01810085551753,
-      "rd": 139.3690048874511
+      "rating_before": 1175.3443,
+      "rating": 1097.9382,
+      "rd_before": 154.01740793221052,
+      "rd": 139.368455367493
     },
     {
       "match_id": "M611",
@@ -15738,10 +15738,10 @@
       "matchday": "6",
       "team_id": "T038",
       "team_name": "THM Knights",
-      "rating_before": 1120.7166,
-      "rating": 1180.2801,
-      "rd_before": 136.83642292439893,
-      "rd": 124.08822388457956
+      "rating_before": 1120.6985,
+      "rating": 1180.2648,
+      "rd_before": 136.83612728775526,
+      "rd": 124.08806432271581
     },
     {
       "match_id": "M471",
@@ -15751,10 +15751,10 @@
       "matchday": "6",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2463.8124,
-      "rating": 2478.2365,
-      "rd_before": 153.76578655714434,
-      "rd": 142.8502683334747
+      "rating_before": 2463.9139,
+      "rating": 2478.3198,
+      "rd_before": 153.69658524769292,
+      "rd": 142.79249498422533
     },
     {
       "match_id": "M471",
@@ -15764,10 +15764,10 @@
       "matchday": "6",
       "team_id": "T025",
       "team_name": "HsGL Fennecs",
-      "rating_before": 2094.5129,
-      "rating": 2084.382,
-      "rd_before": 125.03740486214267,
-      "rd": 117.68092100980849
+      "rating_before": 2094.5179,
+      "rating": 2084.3917,
+      "rd_before": 125.0378213622606,
+      "rd": 117.68213309247673
     },
     {
       "match_id": "M473",
@@ -15777,10 +15777,10 @@
       "matchday": "6",
       "team_id": "T051",
       "team_name": "BeK Flotten Sprotten",
-      "rating_before": 1822.5382,
-      "rating": 1778.8776,
-      "rd_before": 137.13595377113393,
-      "rd": 126.47151742869467
+      "rating_before": 1822.5453,
+      "rating": 1779.0463,
+      "rd_before": 137.13761585813563,
+      "rd": 126.43223043157836
     },
     {
       "match_id": "M473",
@@ -15790,10 +15790,10 @@
       "matchday": "6",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1578.1948,
-      "rating": 1618.5452,
-      "rd_before": 132.134583484771,
-      "rd": 122.28062029492096
+      "rating_before": 1580.8116,
+      "rating": 1621.0399,
+      "rd_before": 132.20321522257447,
+      "rd": 122.30696544053542
     },
     {
       "match_id": "M618",
@@ -15803,10 +15803,10 @@
       "matchday": "6",
       "team_id": "T086",
       "team_name": "HSMW Esports Quacksalber",
-      "rating_before": 883.6454,
-      "rating": 902.1133,
-      "rd_before": 141.3319782223921,
-      "rd": 130.8653659489016
+      "rating_before": 883.6476,
+      "rating": 902.121,
+      "rd_before": 141.3318044789187,
+      "rd": 130.86402535696436
     },
     {
       "match_id": "M618",
@@ -15816,10 +15816,10 @@
       "matchday": "6",
       "team_id": "T078",
       "team_name": "KIT SC Ragebait Raudis",
-      "rating_before": 591.388,
-      "rating": 569.8788,
-      "rd_before": 159.25236759690435,
-      "rd": 145.91600863206995
+      "rating_before": 591.4695,
+      "rating": 569.9554,
+      "rd_before": 159.24469920716362,
+      "rd": 145.90783668072476
     },
     {
       "match_id": "M501",
@@ -15855,10 +15855,10 @@
       "matchday": "6",
       "team_id": "T043",
       "team_name": "KIT SC White Lotus",
-      "rating_before": 1925.2406,
-      "rating": 1900.3581,
-      "rd_before": 141.00140752772504,
-      "rd": 129.10218786019217
+      "rating_before": 1925.651,
+      "rating": 1900.7739,
+      "rd_before": 140.9274241745082,
+      "rd": 129.03787148297573
     },
     {
       "match_id": "M472",
@@ -15868,10 +15868,10 @@
       "matchday": "6",
       "team_id": "T047",
       "team_name": "LES Connewitz Crusaders",
-      "rating_before": 2128.6677,
-      "rating": 2158.1403,
-      "rd_before": 138.10660197200778,
-      "rd": 128.8664976273386
+      "rating_before": 2128.8566,
+      "rating": 2158.3423,
+      "rd_before": 138.09283241106039,
+      "rd": 128.85260772674224
     },
     {
       "match_id": "M407",
@@ -15881,10 +15881,10 @@
       "matchday": "6",
       "team_id": "T056",
       "team_name": "DG Infinite",
-      "rating_before": 3364.2018,
-      "rating": 3367.0544,
-      "rd_before": 174.9348213593797,
-      "rd": 167.00716999367586
+      "rating_before": 3361.9337,
+      "rating": 3364.8533,
+      "rd_before": 175.99710148632357,
+      "rd": 167.98889440924233
     },
     {
       "match_id": "M407",
@@ -15894,10 +15894,10 @@
       "matchday": "6",
       "team_id": "T057",
       "team_name": "T\u00dc Wyvern",
-      "rating_before": 2595.3636,
-      "rating": 2591.6941,
-      "rd_before": 151.08659857447364,
-      "rd": 144.1741615461082
+      "rating_before": 2595.3531,
+      "rating": 2591.6356,
+      "rd_before": 151.0831203066822,
+      "rd": 144.15746927531225
     },
     {
       "match_id": "M406",
@@ -15907,10 +15907,10 @@
       "matchday": "6",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2681.6315,
-      "rating": 2678.5436,
-      "rd_before": 142.8152643603194,
-      "rd": 136.47716013071155
+      "rating_before": 2661.4332,
+      "rating": 2658.3614,
+      "rd_before": 148.75895150128548,
+      "rd": 142.155338186173
     },
     {
       "match_id": "M406",
@@ -15920,10 +15920,10 @@
       "matchday": "6",
       "team_id": "T055",
       "team_name": "Hamburger Delfine",
-      "rating_before": 3441.5778,
-      "rating": 3451.2083,
-      "rd_before": 184.22148889081635,
-      "rd": 173.59333097759463
+      "rating_before": 3440.8921,
+      "rating": 3449.8355,
+      "rd_before": 184.19514150695827,
+      "rd": 173.81015865466495
     },
     {
       "match_id": "M623",
@@ -15933,10 +15933,10 @@
       "matchday": "6",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 459.2749,
-      "rating": 529.5073,
-      "rd_before": 149.16832255262025,
-      "rd": 133.4270019617406
+      "rating_before": 459.6848,
+      "rating": 529.7706,
+      "rd_before": 149.07307620095372,
+      "rd": 133.35126257826053
     },
     {
       "match_id": "M623",
@@ -15946,10 +15946,10 @@
       "matchday": "6",
       "team_id": "T008",
       "team_name": "Skill IssUEH",
-      "rating_before": 506.6173,
-      "rating": 456.2341,
-      "rd_before": 124.93240129843576,
-      "rd": 114.47256571613927
+      "rating_before": 506.6191,
+      "rating": 456.2787,
+      "rd_before": 124.93219508871111,
+      "rd": 114.46967368912046
     },
     {
       "match_id": "M613",
@@ -15959,10 +15959,10 @@
       "matchday": "6",
       "team_id": "T005",
       "team_name": "Ilmenauer T.E.E.",
-      "rating_before": 775.7374,
-      "rating": 752.5139,
-      "rd_before": 142.12012257831697,
-      "rd": 130.05962801773754
+      "rating_before": 775.7371,
+      "rating": 752.5132,
+      "rd_before": 142.12012167849048,
+      "rd": 130.0595624087914
     },
     {
       "match_id": "M613",
@@ -15972,10 +15972,10 @@
       "matchday": "6",
       "team_id": "T027",
       "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
-      "rating_before": 994.5572,
-      "rating": 1012.534,
-      "rd_before": 119.82497231516997,
-      "rd": 111.47332277634803
+      "rating_before": 994.553,
+      "rating": 1012.5302,
+      "rd_before": 119.8254513396062,
+      "rd": 111.47370501523253
     },
     {
       "match_id": "M502",
@@ -16011,10 +16011,10 @@
       "matchday": "6",
       "team_id": "T054",
       "team_name": "Mainhardt",
-      "rating_before": 1842.9137,
-      "rating": 1816.1925,
-      "rd_before": 127.83985489271686,
-      "rd": 117.17078718419187
+      "rating_before": 1843.361,
+      "rating": 1816.6689,
+      "rd_before": 127.92722773449603,
+      "rd": 117.2759825694086
     },
     {
       "match_id": "M446",
@@ -16024,10 +16024,10 @@
       "matchday": "6",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 1970.2767,
-      "rating": 1997.4248,
-      "rd_before": 128.45537840504056,
-      "rd": 117.75997622338593
+      "rating_before": 1971.0689,
+      "rating": 1999.0723,
+      "rd_before": 131.16948224799498,
+      "rd": 120.00385286874163
     },
     {
       "match_id": "M404",
@@ -16037,10 +16037,10 @@
       "matchday": "6",
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
-      "rating_before": 2954.4838,
-      "rating": 3026.0887,
-      "rd_before": 157.53946111445268,
-      "rd": 140.38176242975769
+      "rating_before": 2947.0978,
+      "rating": 3020.5651,
+      "rd_before": 158.62657042145892,
+      "rd": 141.19725823658678
     },
     {
       "match_id": "M404",
@@ -16050,10 +16050,10 @@
       "matchday": "6",
       "team_id": "T064",
       "team_name": "UEBertrieben gutaussehend",
-      "rating_before": 2994.6073,
-      "rating": 2922.3557,
-      "rd_before": 157.56932234124136,
-      "rd": 140.75620121442822
+      "rating_before": 2993.3024,
+      "rating": 2920.1129,
+      "rd_before": 157.54703481631387,
+      "rd": 140.79123386217685
     },
     {
       "match_id": "M450",
@@ -16063,10 +16063,10 @@
       "matchday": "7",
       "team_id": "T032",
       "team_name": "Mogontiacum",
-      "rating_before": 1845.782,
-      "rating": 1803.8494,
-      "rd_before": 113.3887986988093,
-      "rd": 104.43510676460924
+      "rating_before": 1846.2937,
+      "rating": 1804.2797,
+      "rd_before": 113.51185963406381,
+      "rd": 104.53866142896712
     },
     {
       "match_id": "M450",
@@ -16076,10 +16076,10 @@
       "matchday": "7",
       "team_id": "T054",
       "team_name": "Mainhardt",
-      "rating_before": 1816.1925,
-      "rating": 1860.7509,
-      "rd_before": 117.44964578613724,
-      "rd": 107.86292112638351
+      "rating_before": 1816.6689,
+      "rating": 1861.2981,
+      "rd_before": 117.55459163106373,
+      "rd": 107.95104833018111
     },
     {
       "match_id": "M628",
@@ -16089,10 +16089,10 @@
       "matchday": "7",
       "team_id": "T072",
       "team_name": "Mia san Meta",
-      "rating_before": 941.0012,
-      "rating": 968.206,
-      "rd_before": 124.51351666072023,
-      "rd": 114.33573025544831
+      "rating_before": 941.0087,
+      "rating": 968.2122,
+      "rd_before": 124.51206670624023,
+      "rd": 114.33445931697379
     },
     {
       "match_id": "M628",
@@ -16102,10 +16102,10 @@
       "matchday": "7",
       "team_id": "T027",
       "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
-      "rating_before": 1012.534,
-      "rating": 990.4243,
-      "rd_before": 111.82416576084782,
-      "rd": 103.57073201986448
+      "rating_before": 1012.5302,
+      "rating": 990.4209,
+      "rd_before": 111.82454678700901,
+      "rd": 103.57101019344843
     },
     {
       "match_id": "M476",
@@ -16115,10 +16115,10 @@
       "matchday": "7",
       "team_id": "T025",
       "team_name": "HsGL Fennecs",
-      "rating_before": 2084.382,
-      "rating": 2002.76,
-      "rd_before": 118.01897814438429,
-      "rd": 112.15910607414614
+      "rating_before": 2084.3917,
+      "rating": 2002.8798,
+      "rd_before": 118.02018675070738,
+      "rd": 112.14264244243361
     },
     {
       "match_id": "M476",
@@ -16128,10 +16128,10 @@
       "matchday": "7",
       "team_id": "T028",
       "team_name": "HSMW Esports Medics",
-      "rating_before": 1618.5452,
-      "rating": 1706.9701,
-      "rd_before": 122.60835192992216,
-      "rd": 116.27537131221382
+      "rating_before": 1621.0399,
+      "rating": 1709.3537,
+      "rd_before": 122.63458320846242,
+      "rd": 116.27810618656137
     },
     {
       "match_id": "M634",
@@ -16141,10 +16141,10 @@
       "matchday": "7",
       "team_id": "T022",
       "team_name": "BUW Strays",
-      "rating_before": 548.2599,
-      "rating": 590.3754,
-      "rd_before": 134.53674291073946,
-      "rd": 124.77187685662253
+      "rating_before": 548.2598,
+      "rating": 590.3766,
+      "rd_before": 134.53671242296454,
+      "rd": 124.77198373026525
     },
     {
       "match_id": "M634",
@@ -16154,10 +16154,10 @@
       "matchday": "7",
       "team_id": "T084",
       "team_name": "UKGarKeinPlan",
-      "rating_before": 830.9286,
-      "rating": 785.3596,
-      "rd_before": 136.8512429557934,
-      "rd": 126.84818288753748
+      "rating_before": 830.9466,
+      "rating": 785.3814,
+      "rd_before": 136.8434152350335,
+      "rd": 126.84178045625322
     },
     {
       "match_id": "M633",
@@ -16167,10 +16167,10 @@
       "matchday": "7",
       "team_id": "T007",
       "team_name": "DG Lotus",
-      "rating_before": 773.2339,
-      "rating": 739.1097,
-      "rd_before": 126.25788159551492,
-      "rd": 116.40765788149257
+      "rating_before": 773.2425,
+      "rating": 739.1416,
+      "rd_before": 126.25576380984892,
+      "rd": 116.40119406398824
     },
     {
       "match_id": "M633",
@@ -16180,10 +16180,10 @@
       "matchday": "7",
       "team_id": "T014",
       "team_name": "Hai Noon",
-      "rating_before": 593.6225,
-      "rating": 631.4193,
-      "rd_before": 133.45858808626164,
-      "rd": 122.18788437888625
+      "rating_before": 594.03,
+      "rating": 631.794,
+      "rd_before": 133.447209212738,
+      "rd": 122.17295659453843
     },
     {
       "match_id": "M409",
@@ -16193,10 +16193,10 @@
       "matchday": "7",
       "team_id": "T063",
       "team_name": "KIT SC Eclipse",
-      "rating_before": 3026.0887,
-      "rating": 3035.3173,
-      "rd_before": 140.61936236481253,
-      "rd": 132.42658202850248
+      "rating_before": 3020.5651,
+      "rating": 3030.1208,
+      "rd_before": 141.43358796144017,
+      "rd": 133.09092511893007
     },
     {
       "match_id": "M409",
@@ -16206,10 +16206,10 @@
       "matchday": "7",
       "team_id": "T057",
       "team_name": "T\u00dc Wyvern",
-      "rating_before": 2591.6941,
-      "rating": 2578.0524,
-      "rd_before": 144.49574190971165,
-      "rd": 135.25696547827468
+      "rating_before": 2591.6356,
+      "rating": 2577.7021,
+      "rd_before": 144.47908986655352,
+      "rd": 135.18466694833944
     },
     {
       "match_id": "M412",
@@ -16219,10 +16219,10 @@
       "matchday": "7",
       "team_id": "T056",
       "team_name": "DG Infinite",
-      "rating_before": 3367.0544,
-      "rating": 3370.1751,
-      "rd_before": 167.28224645916416,
-      "rd": 159.59039185024253
+      "rating_before": 3364.8533,
+      "rating": 3367.9225,
+      "rd_before": 168.26236564380903,
+      "rd": 160.5428415730888
     },
     {
       "match_id": "M412",
@@ -16232,10 +16232,10 @@
       "matchday": "7",
       "team_id": "T062",
       "team_name": "HGI Amber",
-      "rating_before": 2646.273,
-      "rating": 2644.0818,
-      "rd_before": 131.17576309230773,
-      "rd": 125.64723911496232
+      "rating_before": 2638.6131,
+      "rating": 2636.4727,
+      "rd_before": 131.1252901876188,
+      "rd": 125.61530957812181
     },
     {
       "match_id": "M411",
@@ -16245,10 +16245,10 @@
       "matchday": "7",
       "team_id": "T055",
       "team_name": "Hamburger Delfine",
-      "rating_before": 3451.2083,
-      "rating": 3452.6368,
-      "rd_before": 173.86123836992343,
-      "rd": 166.64459705425386
+      "rating_before": 3449.8355,
+      "rating": 3451.2787,
+      "rd_before": 174.07767006117862,
+      "rd": 166.84467205794346
     },
     {
       "match_id": "M411",
@@ -16258,10 +16258,10 @@
       "matchday": "7",
       "team_id": "T049",
       "team_name": "HSK Centauri",
-      "rating_before": 2345.4195,
-      "rating": 2345.1771,
-      "rd_before": 112.34705563639548,
-      "rd": 108.24739762523544
+      "rating_before": 2343.6229,
+      "rating": 2343.3817,
+      "rd_before": 112.09281642235037,
+      "rd": 108.00487191051673
     },
     {
       "match_id": "M506",
@@ -16297,10 +16297,10 @@
       "matchday": "7",
       "team_id": "T009",
       "team_name": "Bremer Wasch Dienst",
-      "rating_before": 416.4631,
-      "rating": 451.5559,
-      "rd_before": 124.49649155643579,
-      "rd": 113.62338351642931
+      "rating_before": 419.6527,
+      "rating": 454.1136,
+      "rd_before": 123.88772156257293,
+      "rd": 113.14394487180044
     },
     {
       "match_id": "M638",
@@ -16310,10 +16310,10 @@
       "matchday": "7",
       "team_id": "T073",
       "team_name": "AIX Super C9",
-      "rating_before": 387.5896,
-      "rating": 357.1488,
-      "rd_before": 116.70192923834263,
-      "rd": 107.51281735743008
+      "rating_before": 387.6039,
+      "rating": 357.4196,
+      "rd_before": 116.69757772681272,
+      "rd": 107.51220037608478
     },
     {
       "match_id": "M532",
@@ -16323,10 +16323,10 @@
       "matchday": "7",
       "team_id": "T030",
       "team_name": "Haiground",
-      "rating_before": 852.8735,
-      "rating": 839.3289,
-      "rd_before": 142.65000685070672,
-      "rd": 132.84860803612796
+      "rating_before": 852.8789,
+      "rating": 839.334,
+      "rd_before": 142.6485059807837,
+      "rd": 132.84718009733228
     },
     {
       "match_id": "M532",
@@ -16336,10 +16336,10 @@
       "matchday": "7",
       "team_id": "T023",
       "team_name": "RUB Goats Venom",
-      "rating_before": 1209.8531,
-      "rating": 1219.9494,
-      "rd_before": 112.60254712702967,
-      "rd": 106.13055254735467
+      "rating_before": 1209.8497,
+      "rating": 1219.9461,
+      "rd_before": 112.60183937310288,
+      "rd": 106.12986145444643
     },
     {
       "match_id": "M408",
@@ -16349,10 +16349,10 @@
       "matchday": "7",
       "team_id": "T061",
       "team_name": "404 Average Cake Enjoyer",
-      "rating_before": 2678.5436,
-      "rating": 2655.5467,
-      "rd_before": 136.81558928766654,
-      "rd": 126.51098176364547
+      "rating_before": 2658.3614,
+      "rating": 2635.6229,
+      "rd_before": 142.48265617274828,
+      "rd": 131.83219637859767
     },
     {
       "match_id": "M408",
@@ -16362,10 +16362,10 @@
       "matchday": "7",
       "team_id": "T064",
       "team_name": "UEBertrieben gutaussehend",
-      "rating_before": 2922.3557,
-      "rating": 2944.3831,
-      "rd_before": 140.9932179674045,
-      "rd": 129.5391588990473
+      "rating_before": 2920.1129,
+      "rating": 2940.7187,
+      "rd_before": 141.02816547880101,
+      "rd": 129.89882595822587
     },
     {
       "match_id": "M632",
@@ -16375,10 +16375,10 @@
       "matchday": "7",
       "team_id": "T019",
       "team_name": "KIT SC Spezi auf 1",
-      "rating_before": 641.888,
-      "rating": 621.8629,
-      "rd_before": 123.03183561248025,
-      "rd": 113.93283506786774
+      "rating_before": 641.9981,
+      "rating": 621.9707,
+      "rd_before": 123.02652205678295,
+      "rd": 113.92778335407938
     },
     {
       "match_id": "M632",
@@ -16388,10 +16388,10 @@
       "matchday": "7",
       "team_id": "T085",
       "team_name": "OVGU Esports",
-      "rating_before": 836.4546,
-      "rating": 881.2797,
-      "rd_before": 151.16239819570788,
-      "rd": 137.87371194599342
+      "rating_before": 836.5113,
+      "rating": 881.3359,
+      "rd_before": 151.15431612608882,
+      "rd": 137.86749987653093
     },
     {
       "match_id": "M635",
@@ -16401,10 +16401,10 @@
       "matchday": "7",
       "team_id": "T078",
       "team_name": "KIT SC Ragebait Raudis",
-      "rating_before": 569.8788,
-      "rating": 609.2707,
-      "rd_before": 146.23240666931355,
-      "rd": 131.52060335985837
+      "rating_before": 569.9554,
+      "rating": 609.3344,
+      "rd_before": 146.22425240032598,
+      "rd": 131.51492659136343
     },
     {
       "match_id": "M635",
@@ -16414,10 +16414,10 @@
       "matchday": "7",
       "team_id": "T079",
       "team_name": "UKG GutGuterAmGutesten",
-      "rating_before": 489.5407,
-      "rating": 456.6362,
-      "rd_before": 130.97116961138005,
-      "rd": 119.64952161412582
+      "rating_before": 489.5425,
+      "rating": 456.6451,
+      "rd_before": 130.97103315169034,
+      "rd": 119.64969976294203
     },
     {
       "match_id": "M505",
@@ -16453,10 +16453,10 @@
       "matchday": "7",
       "team_id": "T074",
       "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
-      "rating_before": 1284.2718,
-      "rating": 1213.2236,
-      "rd_before": 139.4031609794517,
-      "rd": 126.26045874256015
+      "rating_before": 1284.2582,
+      "rating": 1213.2103,
+      "rd_before": 139.40251957369944,
+      "rd": 126.25996312759098
     },
     {
       "match_id": "M625",
@@ -16466,10 +16466,10 @@
       "matchday": "7",
       "team_id": "T038",
       "team_name": "THM Knights",
-      "rating_before": 1180.2801,
-      "rating": 1237.0877,
-      "rd_before": 124.46421822682836,
-      "rd": 114.17060684169908
+      "rating_before": 1180.2648,
+      "rating": 1237.0726,
+      "rd_before": 124.46405924344467,
+      "rd": 114.1704757904794
     },
     {
       "match_id": "M631",
@@ -16479,10 +16479,10 @@
       "matchday": "7",
       "team_id": "T016",
       "team_name": "BeK F\u00f6rdeschwimmer",
-      "rating_before": 690.1487,
-      "rating": 662.9359,
-      "rd_before": 126.20983629566165,
-      "rd": 115.69026609542928
+      "rating_before": 690.1488,
+      "rating": 662.9358,
+      "rd_before": 126.2100100765485,
+      "rd": 115.69039528572623
     },
     {
       "match_id": "M631",
@@ -16492,10 +16492,10 @@
       "matchday": "7",
       "team_id": "T075",
       "team_name": "DA Wasted Pawtential",
-      "rating_before": 807.1593,
-      "rating": 837.6982,
-      "rd_before": 135.04175476729426,
-      "rd": 122.9199852544297
+      "rating_before": 807.1589,
+      "rating": 837.6975,
+      "rd_before": 135.04099144107101,
+      "rd": 122.91936476528592
     },
     {
       "match_id": "M636",
@@ -16505,10 +16505,10 @@
       "matchday": "7",
       "team_id": "T015",
       "team_name": "LES Leutzscher Lappen",
-      "rating_before": 554.8156,
-      "rating": 593.8425,
-      "rd_before": 133.43363039692207,
-      "rd": 121.28373717620907
+      "rating_before": 554.809,
+      "rating": 593.8343,
+      "rd_before": 133.36552046920508,
+      "rd": 121.22685724221121
     },
     {
       "match_id": "M636",
@@ -16518,10 +16518,10 @@
       "matchday": "7",
       "team_id": "T080",
       "team_name": "DA Meowfia",
-      "rating_before": 529.5073,
-      "rating": 489.9639,
-      "rd_before": 133.77294209848085,
-      "rd": 121.39713752020302
+      "rating_before": 529.7706,
+      "rating": 490.2347,
+      "rd_before": 133.69739868973284,
+      "rd": 121.33491861038712
     },
     {
       "match_id": "M630",
@@ -16531,10 +16531,10 @@
       "matchday": "7",
       "team_id": "T005",
       "team_name": "Ilmenauer T.E.E.",
-      "rating_before": 752.5139,
-      "rating": 821.3752,
-      "rd_before": 130.4159048392669,
-      "rd": 119.53576751350447
+      "rating_before": 752.5132,
+      "rating": 821.3756,
+      "rd_before": 130.41583940544817,
+      "rd": 119.53579355455715
     },
     {
       "match_id": "M630",
@@ -16544,10 +16544,10 @@
       "matchday": "7",
       "team_id": "T086",
       "team_name": "HSMW Esports Quacksalber",
-      "rating_before": 902.1133,
-      "rating": 833.3489,
-      "rd_before": 131.21907209286496,
-      "rd": 120.34134306932184
+      "rating_before": 902.121,
+      "rating": 833.3568,
+      "rd_before": 131.21773512617878,
+      "rd": 120.34031014649415
     },
     {
       "match_id": "M629",
@@ -16557,10 +16557,10 @@
       "matchday": "7",
       "team_id": "T010",
       "team_name": "KIT SC Bober",
-      "rating_before": 945.864,
-      "rating": 907.7633,
-      "rd_before": 127.86996529408684,
-      "rd": 116.64466536706509
+      "rating_before": 945.8616,
+      "rating": 907.7614,
+      "rd_before": 127.86975236457786,
+      "rd": 116.64448993025098
     },
     {
       "match_id": "M629",
@@ -16570,10 +16570,10 @@
       "matchday": "7",
       "team_id": "T012",
       "team_name": "ESUG PlatParty",
-      "rating_before": 963.0375,
-      "rating": 1002.0488,
-      "rd_before": 130.9246450850389,
-      "rd": 119.37435708475361
+      "rating_before": 963.0388,
+      "rating": 1002.0497,
+      "rd_before": 130.92455098530687,
+      "rd": 119.37428373330593
     },
     {
       "match_id": "M626",
@@ -16583,10 +16583,10 @@
       "matchday": "7",
       "team_id": "T083",
       "team_name": "OSGG Pink DinOS",
-      "rating_before": 1176.4885,
-      "rating": 1111.2487,
-      "rd_before": 138.34325576581236,
-      "rd": 125.41736724539844
+      "rating_before": 1176.4216,
+      "rating": 1111.2038,
+      "rd_before": 138.32840179441814,
+      "rd": 125.40497383526152
     },
     {
       "match_id": "M626",
@@ -16596,10 +16596,10 @@
       "matchday": "7",
       "team_id": "T081",
       "team_name": "DA Katerstrophe",
-      "rating_before": 1097.9381,
-      "rating": 1162.3112,
-      "rd_before": 139.70465201108354,
-      "rd": 127.49546547717767
+      "rating_before": 1097.9382,
+      "rating": 1162.3031,
+      "rd_before": 139.7041039612797,
+      "rd": 127.49453925333646
     },
     {
       "match_id": "M503",
@@ -16661,10 +16661,10 @@
       "matchday": "7",
       "team_id": "T039",
       "team_name": "RUB Goats",
-      "rating_before": 2478.2365,
-      "rating": 2493.9268,
-      "rd_before": 143.1754462965106,
-      "rd": 132.84865925965914
+      "rating_before": 2478.3198,
+      "rating": 2494.0062,
+      "rd_before": 143.11780421414826,
+      "rd": 132.79710009647894
     },
     {
       "match_id": "M475",
@@ -16674,10 +16674,10 @@
       "matchday": "7",
       "team_id": "T047",
       "team_name": "LES Connewitz Crusaders",
-      "rating_before": 2158.1403,
-      "rating": 2136.6711,
-      "rd_before": 129.2277562210356,
-      "rd": 120.11368107105596
+      "rating_before": 2158.3423,
+      "rating": 2136.8777,
+      "rd_before": 129.21391003786536,
+      "rd": 120.10116216903695
     },
     {
       "match_id": "M477",
@@ -16687,10 +16687,10 @@
       "matchday": "7",
       "team_id": "T043",
       "team_name": "KIT SC White Lotus",
-      "rating_before": 1900.3581,
-      "rating": 1891.2685,
-      "rd_before": 129.46176463300992,
-      "rd": 122.01644255117883
+      "rating_before": 1900.7739,
+      "rating": 1891.6804,
+      "rd_before": 129.39762568906713,
+      "rd": 121.95563672652418
     },
     {
       "match_id": "M477",
@@ -16700,10 +16700,10 @@
       "matchday": "7",
       "team_id": "T065",
       "team_name": "DA Purrgatory",
-      "rating_before": 2311.1393,
-      "rating": 2321.3945,
-      "rd_before": 141.29581097769295,
-      "rd": 132.63194851597973
+      "rating_before": 2311.2268,
+      "rating": 2321.494,
+      "rd_before": 141.2765517900726,
+      "rd": 132.61024665915434
     },
     {
       "match_id": "M449",
@@ -16713,10 +16713,10 @@
       "matchday": "7",
       "team_id": "T024",
       "team_name": "UKG Fehler",
-      "rating_before": 1735.8414,
-      "rating": 1819.4341,
-      "rd_before": 133.69828644093644,
-      "rd": 124.59060128655645
+      "rating_before": 1736.1563,
+      "rating": 1819.6981,
+      "rd_before": 133.72965027517654,
+      "rd": 124.64161742301698
     },
     {
       "match_id": "M449",
@@ -16726,10 +16726,10 @@
       "matchday": "7",
       "team_id": "T069",
       "team_name": "KIT SC Holy Inting Gamblers",
-      "rating_before": 1997.4248,
-      "rating": 1929.5821,
-      "rd_before": 118.15304352012669,
-      "rd": 110.45020308520107
+      "rating_before": 1999.0723,
+      "rating": 1928.459,
+      "rd_before": 120.3901785182862,
+      "rd": 112.43043242857492
     },
     {
       "match_id": "M534",
@@ -16739,10 +16739,10 @@
       "matchday": "7",
       "team_id": "T076",
       "team_name": "UKG Runaway",
-      "rating_before": 1645.7936,
-      "rating": 1568.063,
-      "rd_before": 141.83157207432487,
-      "rd": 128.48560696103718
+      "rating_before": 1645.7898,
+      "rating": 1568.0606,
+      "rd_before": 141.83022734552847,
+      "rd": 128.4845337158
     },
     {
       "match_id": "M534",
@@ -16752,10 +16752,10 @@
       "matchday": "7",
       "team_id": "T018",
       "team_name": "DG Strix",
-      "rating_before": 1513.8159,
-      "rating": 1571.1239,
-      "rd_before": 124.86484026782625,
-      "rd": 114.37388651406933
+      "rating_before": 1513.8126,
+      "rating": 1571.1209,
+      "rd_before": 124.86513454132348,
+      "rd": 114.37409605412093
     },
     {
       "match_id": "M447",
@@ -16765,10 +16765,10 @@
       "matchday": "7",
       "team_id": "T041",
       "team_name": "LUnatics Ludwigshafen",
-      "rating_before": 2257.4882,
-      "rating": 2281.3383,
-      "rd_before": 129.93036575509964,
-      "rd": 119.40243311958217
+      "rating_before": 2260.1695,
+      "rating": 2283.9941,
+      "rd_before": 129.96418149072912,
+      "rd": 119.43837509235635
     },
     {
       "match_id": "M447",
@@ -16778,10 +16778,10 @@
       "matchday": "7",
       "team_id": "T050",
       "team_name": "DG Athena",
-      "rating_before": 2088.1262,
-      "rating": 2066.6375,
-      "rd_before": 122.92871580716468,
-      "rd": 113.54105738409714
+      "rating_before": 2090.356,
+      "rating": 2068.8168,
+      "rd_before": 123.19686612701055,
+      "rd": 113.77212927374616
     },
     {
       "match_id": "M533",
@@ -16791,10 +16791,10 @@
       "matchday": "7",
       "team_id": "T001",
       "team_name": "Berlin Makaken",
-      "rating_before": 1239.8435,
-      "rating": 1225.4998,
-      "rd_before": 101.83917522764715,
-      "rd": 95.45674814515424
+      "rating_before": 1239.8329,
+      "rating": 1225.4993,
+      "rd_before": 101.80884000666785,
+      "rd": 95.43050369932162
     },
     {
       "match_id": "M533",
@@ -16804,10 +16804,10 @@
       "matchday": "7",
       "team_id": "T003",
       "team_name": "HSK Satyrus",
-      "rating_before": 1429.2626,
-      "rating": 1444.226,
-      "rd_before": 105.31503808864154,
-      "rd": 98.46381843564552
+      "rating_before": 1429.2619,
+      "rating": 1444.2247,
+      "rd_before": 105.31495657508276,
+      "rd": 98.46370128507397
     },
     {
       "match_id": "M627",
@@ -16817,10 +16817,10 @@
       "matchday": "7",
       "team_id": "T020",
       "team_name": "Purrfect Aim",
-      "rating_before": 849.4092,
-      "rating": 823.4255,
-      "rd_before": 116.86928935611394,
-      "rd": 107.97517911176165
+      "rating_before": 849.4016,
+      "rating": 823.4191,
+      "rd_before": 116.86828776109321,
+      "rd": 107.97434477931381
     },
     {
       "match_id": "M627",
@@ -16830,10 +16830,10 @@
       "matchday": "7",
       "team_id": "T002",
       "team_name": "HsGL Pumas",
-      "rating_before": 945.5458,
-      "rating": 974.7523,
-      "rd_before": 126.54288173638535,
-      "rd": 115.6405511673069
+      "rating_before": 945.5484,
+      "rating": 974.7525,
+      "rd_before": 126.53920420961289,
+      "rd": 115.63762551253674
     },
     {
       "match_id": "M637",
@@ -16843,10 +16843,10 @@
       "matchday": "7",
       "team_id": "T082",
       "team_name": "DG Orion",
-      "rating_before": 608.4311,
-      "rating": 628.8037,
-      "rd_before": 129.34477653166496,
-      "rd": 119.55368839779284
+      "rating_before": 608.6559,
+      "rating": 629.0376,
+      "rd_before": 129.297245549323,
+      "rd": 119.50971636728596
     },
     {
       "match_id": "M637",
@@ -16856,10 +16856,10 @@
       "matchday": "7",
       "team_id": "T017",
       "team_name": "LUNA Nova",
-      "rating_before": 397.4833,
-      "rating": 370.0988,
-      "rd_before": 145.8411430197858,
-      "rd": 133.89946748612013
+      "rating_before": 398.0178,
+      "rating": 370.6135,
+      "rd_before": 145.83443562404713,
+      "rd": 133.89203732064567
     },
     {
       "match_id": "M639",
@@ -16869,10 +16869,10 @@
       "matchday": "7",
       "team_id": "T008",
       "team_name": "Skill IssUEH",
-      "rating_before": 456.2341,
-      "rating": 462.0241,
-      "rd_before": 114.87891237997731,
-      "rd": 107.86325084879036
+      "rating_before": 456.2787,
+      "rating": 462.0709,
+      "rd_before": 114.87603034606359,
+      "rd": 107.8598943526202
     },
     {
       "match_id": "M639",
@@ -16882,10 +16882,10 @@
       "matchday": "7",
       "team_id": "T013",
       "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
-      "rating_before": 161.4812,
-      "rating": 154.0525,
-      "rd_before": 129.72446300614112,
-      "rd": 120.74079880795853
+      "rating_before": 161.6252,
+      "rating": 154.1883,
+      "rd_before": 129.77213222876762,
+      "rd": 120.7806629368378
     },
     {
       "match_id": "M448",
@@ -16895,10 +16895,10 @@
       "matchday": "7",
       "team_id": "T068",
       "team_name": "RUB Goats N\u00f6 LG",
-      "rating_before": 1824.684,
-      "rating": 1859.1047,
-      "rd_before": 122.95309911827077,
-      "rd": 113.44079627721253
+      "rating_before": 1825.1775,
+      "rating": 1859.6438,
+      "rd_before": 123.08143949091233,
+      "rd": 113.55432786879267
     },
     {
       "match_id": "M448",
@@ -16908,10 +16908,10 @@
       "matchday": "7",
       "team_id": "T066",
       "team_name": "clUEHless",
-      "rating_before": 1761.8556,
-      "rating": 1724.5545,
-      "rd_before": 120.97314915845566,
-      "rd": 113.32966338282337
+      "rating_before": 1762.1023,
+      "rating": 1724.813,
+      "rd_before": 121.0032666324078,
+      "rd": 113.35935153279934
     },
     {
       "match_id": "M478",
@@ -16921,10 +16921,10 @@
       "matchday": "7",
       "team_id": "T051",
       "team_name": "BeK Flotten Sprotten",
-      "rating_before": 1778.8776,
-      "rating": 1746.2423,
-      "rd_before": 126.84000675382045,
-      "rd": 116.79572970335464
+      "rating_before": 1779.0463,
+      "rating": 1746.4705,
+      "rd_before": 126.80083392665966,
+      "rd": 116.75659368122747
     },
     {
       "match_id": "M478",
@@ -16934,10 +16934,10 @@
       "matchday": "7",
       "team_id": "T026",
       "team_name": "Bielefeld Sapphire",
-      "rating_before": 1620.6793,
-      "rating": 1661.3322,
-      "rd_before": 142.15078651175224,
-      "rd": 129.26840588996419
+      "rating_before": 1621.52,
+      "rating": 1662.1553,
+      "rd_before": 142.20746036660947,
+      "rd": 129.30514009900656
     },
     {
       "match_id": "M410",
@@ -16947,10 +16947,10 @@
       "matchday": "7",
       "team_id": "T059",
       "team_name": "WUE X-Rays",
-      "rating_before": 2838.1576,
-      "rating": 2850.7349,
-      "rd_before": 141.22012680265755,
-      "rd": 132.37007103900302
+      "rating_before": 2832.1241,
+      "rating": 2844.9927,
+      "rd_before": 141.51638596714807,
+      "rd": 132.600492878484
     },
     {
       "match_id": "M410",
@@ -16960,10 +16960,10 @@
       "matchday": "7",
       "team_id": "T040",
       "team_name": "DG Elysium",
-      "rating_before": 2392.7872,
-      "rating": 2386.7335,
-      "rd_before": 115.71294576788075,
-      "rd": 109.93468255673778
+      "rating_before": 2392.4845,
+      "rating": 2386.2679,
+      "rd_before": 115.68989393651157,
+      "rd": 109.8747031641886
     },
     {
       "match_id": "M531",
@@ -16973,10 +16973,10 @@
       "matchday": "7",
       "team_id": "T053",
       "team_name": "bUDSweiser",
-      "rating_before": 1357.406,
-      "rating": 1370.0423,
-      "rd_before": 123.64358771428572,
-      "rd": 115.67614666623102
+      "rating_before": 1357.4037,
+      "rating": 1370.1536,
+      "rd_before": 124.23529017078317,
+      "rd": 116.19783635213993
     },
     {
       "match_id": "M531",
@@ -16986,130 +16986,47 @@
       "matchday": "7",
       "team_id": "T033",
       "team_name": "ESUG L\u00fcckenf\u00fcller",
-      "rating_before": 1043.8344,
-      "rating": 1029.2945,
-      "rd_before": 130.5189405157143,
-      "rd": 121.8786981037226
+      "rating_before": 1043.8337,
+      "rating": 1029.1682,
+      "rd_before": 131.0843560370916,
+      "rd": 122.37215470406
     }
   ],
   "season_transitions": [
     {
       "season": "Season WiSe26/27",
-      "team_id": "T050",
-      "team_name": "DG Athena",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2118.1626,
-      "rating_after": 2077.9382,
-      "rating_change": -40.2244,
-      "season_end_rating": 2118.1626,
-      "wildcard_start_rating": 2118.1626,
-      "rating_after_wildcard": 2077.9382,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2077.9382,
-      "season_start_rating": 2077.9382,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T072",
-      "team_name": "Mia san Meta",
+      "team_id": "T079",
+      "team_name": "UKG GutGuterAmGutesten",
       "event_type": "season_transition",
       "source": "new",
       "rating_before": 555.0,
-      "rating_after": 775.9837,
-      "rating_change": 220.9837,
+      "rating_after": 658.1737,
+      "rating_change": 103.1737,
       "season_end_rating": 555.0,
-      "wildcard_start_rating": 901.9344,
-      "rating_after_wildcard": 775.9837,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 775.9837,
-      "season_start_rating": 775.9837,
-      "wildcard_status": "pending",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 1133.0074762461093,
-          "end_rating": 775.9836538550493,
-          "status": "pending"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T009",
-      "team_name": "Bremer Wasch Dienst",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 621.3183,
-      "rating_after": 649.6206,
-      "rating_change": 28.3023,
-      "season_end_rating": 621.3183,
-      "wildcard_start_rating": 621.3183,
-      "rating_after_wildcard": 649.6206,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 649.6206,
-      "season_start_rating": 649.6206,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T062",
-      "team_name": "HGI Amber",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2727.9647,
-      "rating_after": 2686.27,
-      "rating_change": -41.6947,
-      "season_end_rating": 2727.9647,
-      "wildcard_start_rating": 2727.9647,
-      "rating_after_wildcard": 2686.27,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2686.27,
-      "season_start_rating": 2686.27,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T078",
-      "team_name": "KIT SC Ragebait Raudis",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 810.0,
-      "rating_after": 810.0,
-      "rating_change": 0.0,
-      "season_end_rating": 810.0,
       "wildcard_start_rating": 810.0,
       "rating_after_wildcard": 810.0,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 810.0,
-      "season_start_rating": 810.0,
+      "rating_before_adjustment": 658.1737,
+      "season_start_rating": 658.1737,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T084",
-      "team_name": "UKGarKeinPlan",
+      "team_id": "T085",
+      "team_name": "OVGU Esports",
       "event_type": "season_transition",
       "source": "new",
-      "rating_before": 810.0,
-      "rating_after": 810.0,
-      "rating_change": 0.0,
-      "season_end_rating": 810.0,
+      "rating_before": 555.0,
+      "rating_after": 1157.3288,
+      "rating_change": 602.3288,
+      "season_end_rating": 555.0,
       "wildcard_start_rating": 810.0,
       "rating_after_wildcard": 810.0,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 810.0,
-      "season_start_rating": 810.0,
+      "rating_before_adjustment": 1157.3288,
+      "season_start_rating": 1157.3288,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
@@ -17135,25 +17052,25 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T074",
-      "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
+      "team_id": "T001",
+      "team_name": "Berlin Makaken",
       "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 1175.0344,
-      "rating_after": 810.0,
-      "rating_change": -365.0344,
-      "season_end_rating": 1175.0344,
-      "wildcard_start_rating": 901.9344,
-      "rating_after_wildcard": 1006.3021,
-      "wildcard_reset_rating": 810.0,
-      "rating_before_adjustment": 810.0,
-      "season_start_rating": 810.0,
+      "source": "carryover",
+      "rating_before": 1180.9218,
+      "rating_after": 1191.2835,
+      "rating_change": 10.3617,
+      "season_end_rating": 1180.9218,
+      "wildcard_start_rating": 1180.9218,
+      "rating_after_wildcard": 1093.6954,
+      "wildcard_reset_rating": 1180.9218,
+      "rating_before_adjustment": 1180.9218,
+      "season_start_rating": 1191.2835,
       "wildcard_status": "eliminated",
       "wildcard_attempts": [
         {
-          "target": "Wildcard 3.",
-          "start_rating": 1175.0343680883686,
-          "end_rating": 1006.3021352658407,
+          "target": "Wildcard 2.",
+          "start_rating": 1117.7645298571429,
+          "end_rating": 1093.695419019721,
           "status": "eliminated"
         }
       ],
@@ -17161,63 +17078,115 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T014",
-      "team_name": "Hai Noon",
+      "team_id": "T009",
+      "team_name": "Bremer Wasch Dienst",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 646.9201,
-      "rating_after": 671.3821,
-      "rating_change": 24.462,
-      "season_end_rating": 646.9201,
-      "wildcard_start_rating": 646.9201,
-      "rating_after_wildcard": 671.3821,
+      "rating_before": 621.3183,
+      "rating_after": 649.6206,
+      "rating_change": 28.3023,
+      "season_end_rating": 621.3183,
+      "wildcard_start_rating": 621.3183,
+      "rating_after_wildcard": 649.6206,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 671.3821,
-      "season_start_rating": 671.3821,
+      "rating_before_adjustment": 649.6206,
+      "season_start_rating": 649.6206,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T024",
-      "team_name": "UKG Fehler",
+      "team_id": "T027",
+      "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1670.2649,
-      "rating_after": 1697.2251,
-      "rating_change": 26.9603,
-      "season_end_rating": 1670.2649,
-      "wildcard_start_rating": 1670.2649,
-      "rating_after_wildcard": 1697.2251,
+      "rating_before": 1186.2946,
+      "rating_after": 1129.8504,
+      "rating_change": -56.4442,
+      "season_end_rating": 1186.2946,
+      "wildcard_start_rating": 1186.2946,
+      "rating_after_wildcard": 854.2271,
+      "wildcard_reset_rating": 1186.2946,
+      "rating_before_adjustment": 1186.2946,
+      "season_start_rating": 1129.8504,
+      "wildcard_status": "eliminated",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 1035.776760726,
+          "end_rating": 854.2270882292684,
+          "status": "eliminated"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T041",
+      "team_name": "LUnatics Ludwigshafen",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 2396.2103,
+      "rating_after": 2314.2787,
+      "rating_change": -81.9315,
+      "season_end_rating": 2396.2103,
+      "wildcard_start_rating": 2396.2103,
+      "rating_after_wildcard": 2314.2787,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1697.2251,
-      "season_start_rating": 1697.2251,
+      "rating_before_adjustment": 2314.2787,
+      "season_start_rating": 2314.2787,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T028",
-      "team_name": "HSMW Esports Medics",
+      "team_id": "T047",
+      "team_name": "LES Connewitz Crusaders",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1230.6679,
-      "rating_after": 1743.8191,
-      "rating_change": 513.1513,
-      "season_end_rating": 1230.6679,
-      "wildcard_start_rating": 1230.6679,
-      "rating_after_wildcard": 1155.2015,
+      "rating_before": 2347.5456,
+      "rating_after": 2272.9138,
+      "rating_change": -74.6318,
+      "season_end_rating": 2347.5456,
+      "wildcard_start_rating": 2347.5456,
+      "rating_after_wildcard": 1559.32,
+      "wildcard_reset_rating": 2347.5456,
+      "rating_before_adjustment": 2347.5456,
+      "season_start_rating": 2272.9138,
+      "wildcard_status": "eliminated",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 1.",
+          "start_rating": 1798.2248115316668,
+          "end_rating": 1559.3200271539029,
+          "status": "eliminated"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T029",
+      "team_name": "LES GOOO",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1021.5228,
+      "rating_after": 1332.2345,
+      "rating_change": 310.7117,
+      "season_end_rating": 1021.5228,
+      "wildcard_start_rating": 1021.5228,
+      "rating_after_wildcard": 998.9523,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1725.0814,
-      "season_start_rating": 1743.8191,
+      "rating_before_adjustment": 1346.7465,
+      "season_start_rating": 1332.2345,
       "wildcard_status": "qualified",
       "wildcard_attempts": [
         {
-          "target": "Wildcard 2.",
-          "start_rating": 1280.1201649542857,
-          "end_rating": 1155.2015167615243,
+          "target": "Wildcard 3.",
+          "start_rating": 902.2058446042857,
+          "end_rating": 998.9522980034209,
           "status": "qualified"
         }
       ],
@@ -17225,21 +17194,28 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T026",
-      "team_name": "Bielefeld Sapphire",
+      "team_id": "T049",
+      "team_name": "HSK Centauri",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1501.1609,
-      "rating_after": 1553.4868,
-      "rating_change": 52.3259,
-      "season_end_rating": 1501.1609,
-      "wildcard_start_rating": 1501.1609,
-      "rating_after_wildcard": 1553.4868,
+      "rating_before": 2218.3851,
+      "rating_after": 2502.6278,
+      "rating_change": 284.2427,
+      "season_end_rating": 2218.3851,
+      "wildcard_start_rating": 2218.3851,
+      "rating_after_wildcard": 2280.3001,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1553.4868,
-      "season_start_rating": 1553.4868,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
+      "rating_before_adjustment": 2511.915,
+      "season_start_rating": 2502.6278,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 1.",
+          "start_rating": 2218.38506724,
+          "end_rating": 2280.3000848358656,
+          "status": "qualified"
+        }
+      ],
       "is_match": false
     },
     {
@@ -17276,6 +17252,108 @@
     },
     {
       "season": "Season WiSe26/27",
+      "team_id": "T083",
+      "team_name": "OSGG Pink DinOS",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 810.0,
+      "rating_change": 255.0,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 810.0,
+      "rating_after_wildcard": 810.0,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 810.0,
+      "season_start_rating": 810.0,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T013",
+      "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 388.347,
+      "rating_after": 451.5949,
+      "rating_change": 63.248,
+      "season_end_rating": 388.347,
+      "wildcard_start_rating": 388.347,
+      "rating_after_wildcard": 451.5949,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 451.5949,
+      "season_start_rating": 451.5949,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T043",
+      "team_name": "KIT SC White Lotus",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1964.4572,
+      "rating_after": 1947.2886,
+      "rating_change": -17.1686,
+      "season_end_rating": 1964.4572,
+      "wildcard_start_rating": 1964.4572,
+      "rating_after_wildcard": 1947.2886,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1947.2886,
+      "season_start_rating": 1947.2886,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T074",
+      "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 810.0,
+      "rating_change": 255.0,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 901.9344,
+      "rating_after_wildcard": 1006.3021,
+      "wildcard_reset_rating": 810.0,
+      "rating_before_adjustment": 810.0,
+      "season_start_rating": 810.0,
+      "wildcard_status": "eliminated",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 1175.0343680883686,
+          "end_rating": 1006.3021352658407,
+          "status": "eliminated"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T081",
+      "team_name": "DA Katerstrophe",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 1040.0212,
+      "rating_change": 485.0212,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 810.0,
+      "rating_after_wildcard": 810.0,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1040.0212,
+      "season_start_rating": 1040.0212,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
       "team_id": "T020",
       "team_name": "Purrfect Aim",
       "event_type": "season_transition",
@@ -17302,237 +17380,26 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T012",
-      "team_name": "ESUG PlatParty",
+      "team_id": "T068",
+      "team_name": "RUB Goats N\u00f6 LG",
       "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 524.7333,
-      "rating_after": 567.5233,
-      "rating_change": 42.79,
-      "season_end_rating": 524.7333,
-      "wildcard_start_rating": 524.7333,
-      "rating_after_wildcard": 567.5233,
+      "source": "new",
+      "rating_before": 2000.0,
+      "rating_after": 1910.4166,
+      "rating_change": -89.5834,
+      "season_end_rating": 2000.0,
+      "wildcard_start_rating": 1263.56,
+      "rating_after_wildcard": 1420.3998,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 567.5233,
-      "season_start_rating": 567.5233,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T064",
-      "team_name": "UEBertrieben gutaussehend",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2855.6071,
-      "rating_after": 2794.766,
-      "rating_change": -60.8411,
-      "season_end_rating": 2855.6071,
-      "wildcard_start_rating": 2855.6071,
-      "rating_after_wildcard": 2794.766,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2794.766,
-      "season_start_rating": 2794.766,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T019",
-      "team_name": "KIT SC Spezi auf 1",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 581.3807,
-      "rating_after": 615.6736,
-      "rating_change": 34.2929,
-      "season_end_rating": 581.3807,
-      "wildcard_start_rating": 581.3807,
-      "rating_after_wildcard": 615.6736,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 615.6736,
-      "season_start_rating": 615.6736,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T046",
-      "team_name": "DG Chronos",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1702.6939,
-      "rating_after": 1634.7898,
-      "rating_change": -67.9041,
-      "season_end_rating": 1702.6939,
-      "wildcard_start_rating": 1702.6939,
-      "rating_after_wildcard": 1634.7898,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1634.7898,
-      "season_start_rating": 1634.7898,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T041",
-      "team_name": "LUnatics Ludwigshafen",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2396.2103,
-      "rating_after": 2314.2787,
-      "rating_change": -81.9315,
-      "season_end_rating": 2396.2103,
-      "wildcard_start_rating": 2396.2103,
-      "rating_after_wildcard": 2314.2787,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2314.2787,
-      "season_start_rating": 2314.2787,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T008",
-      "team_name": "Skill IssUEH",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 643.1967,
-      "rating_after": 668.2172,
-      "rating_change": 25.0205,
-      "season_end_rating": 643.1967,
-      "wildcard_start_rating": 643.1967,
-      "rating_after_wildcard": 643.54,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 643.1967,
-      "season_start_rating": 668.2172,
-      "wildcard_status": "pending",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 698.7978261600001,
-          "end_rating": 643.5400221630979,
-          "status": "pending"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T049",
-      "team_name": "HSK Centauri",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2218.3851,
-      "rating_after": 2502.6278,
-      "rating_change": 284.2427,
-      "season_end_rating": 2218.3851,
-      "wildcard_start_rating": 2218.3851,
-      "rating_after_wildcard": 2280.3001,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2511.915,
-      "season_start_rating": 2502.6278,
+      "rating_before_adjustment": 1921.0783,
+      "season_start_rating": 1910.4166,
       "wildcard_status": "qualified",
       "wildcard_attempts": [
         {
-          "target": "Wildcard 1.",
-          "start_rating": 2218.38506724,
-          "end_rating": 2280.3000848358656,
+          "target": "Wildcard 2.",
+          "start_rating": 1349.3214609933334,
+          "end_rating": 1420.399801757618,
           "status": "qualified"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T075",
-      "team_name": "DA Wasted Pawtential",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 555.0,
-      "rating_after": 810.0,
-      "rating_change": 255.0,
-      "season_end_rating": 555.0,
-      "wildcard_start_rating": 901.9344,
-      "rating_after_wildcard": 950.3808,
-      "wildcard_reset_rating": 810.0,
-      "rating_before_adjustment": 810.0,
-      "season_start_rating": 810.0,
-      "wildcard_status": "eliminated",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 1222.2768297846808,
-          "end_rating": 950.380849528661,
-          "status": "eliminated"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T043",
-      "team_name": "KIT SC White Lotus",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1964.4572,
-      "rating_after": 1947.2886,
-      "rating_change": -17.1686,
-      "season_end_rating": 1964.4572,
-      "wildcard_start_rating": 1964.4572,
-      "rating_after_wildcard": 1947.2886,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1947.2886,
-      "season_start_rating": 1947.2886,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T056",
-      "team_name": "DG Infinite",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 3452.4183,
-      "rating_after": 3302.0555,
-      "rating_change": -150.3627,
-      "season_end_rating": 3452.4183,
-      "wildcard_start_rating": 3452.4183,
-      "rating_after_wildcard": 3302.0555,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 3302.0555,
-      "season_start_rating": 3302.0555,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T027",
-      "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1186.2946,
-      "rating_after": 1129.8504,
-      "rating_change": -56.4442,
-      "season_end_rating": 1186.2946,
-      "wildcard_start_rating": 1186.2946,
-      "rating_after_wildcard": 854.2271,
-      "wildcard_reset_rating": 1186.2946,
-      "rating_before_adjustment": 1186.2946,
-      "season_start_rating": 1129.8504,
-      "wildcard_status": "eliminated",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 1035.776760726,
-          "end_rating": 854.2270882292684,
-          "status": "eliminated"
         }
       ],
       "is_match": false
@@ -17558,34 +17425,65 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T073",
-      "team_name": "AIX Super C9",
+      "team_id": "T014",
+      "team_name": "Hai Noon",
       "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 925.648,
-      "rating_after": 653.4111,
-      "rating_change": -272.2369,
-      "season_end_rating": 925.648,
-      "wildcard_start_rating": 901.9344,
-      "rating_after_wildcard": 653.4111,
+      "source": "carryover",
+      "rating_before": 646.9201,
+      "rating_after": 671.3821,
+      "rating_change": 24.462,
+      "season_end_rating": 646.9201,
+      "wildcard_start_rating": 646.9201,
+      "rating_after_wildcard": 671.3821,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 653.4111,
-      "season_start_rating": 653.4111,
-      "wildcard_status": "pending",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 925.6479714621273,
-          "end_rating": 653.4110869834325,
-          "status": "pending"
-        }
-      ],
+      "rating_before_adjustment": 671.3821,
+      "season_start_rating": 671.3821,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T080",
-      "team_name": "DA Meowfia",
+      "team_id": "T019",
+      "team_name": "KIT SC Spezi auf 1",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 581.3807,
+      "rating_after": 615.6736,
+      "rating_change": 34.2929,
+      "season_end_rating": 581.3807,
+      "wildcard_start_rating": 581.3807,
+      "rating_after_wildcard": 615.6736,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 615.6736,
+      "season_start_rating": 615.6736,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T062",
+      "team_name": "HGI Amber",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 2727.9647,
+      "rating_after": 2686.27,
+      "rating_change": -41.6947,
+      "season_end_rating": 2727.9647,
+      "wildcard_start_rating": 2727.9647,
+      "rating_after_wildcard": 2686.27,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 2686.27,
+      "season_start_rating": 2686.27,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T084",
+      "team_name": "UKGarKeinPlan",
       "event_type": "season_transition",
       "source": "new",
       "rating_before": 555.0,
@@ -17603,192 +17501,57 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T022",
-      "team_name": "BUW Strays",
+      "team_id": "T054",
+      "team_name": "Mainhardt",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 203.5578,
-      "rating_after": 294.5241,
-      "rating_change": 90.9663,
-      "season_end_rating": 203.5578,
-      "wildcard_start_rating": 203.5578,
-      "rating_after_wildcard": 294.5241,
+      "rating_before": 1746.5547,
+      "rating_after": 1762.0715,
+      "rating_change": 15.5168,
+      "season_end_rating": 1746.5547,
+      "wildcard_start_rating": 1746.5547,
+      "rating_after_wildcard": 1762.0715,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 294.5241,
-      "season_start_rating": 294.5241,
+      "rating_before_adjustment": 1762.0715,
+      "season_start_rating": 1762.0715,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T025",
-      "team_name": "HsGL Fennecs",
+      "team_id": "T063",
+      "team_name": "KIT SC Eclipse",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1551.8851,
-      "rating_after": 1884.6588,
-      "rating_change": 332.7737,
-      "season_end_rating": 1551.8851,
-      "wildcard_start_rating": 1551.8851,
-      "rating_after_wildcard": 1615.3465,
+      "rating_before": 2576.9076,
+      "rating_after": 2557.8715,
+      "rating_change": -19.0361,
+      "season_end_rating": 2576.9076,
+      "wildcard_start_rating": 2576.9076,
+      "rating_after_wildcard": 2557.8715,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1890.775,
-      "season_start_rating": 1884.6588,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 2.",
-          "start_rating": 1574.5714877457142,
-          "end_rating": 1615.3465196981385,
-          "status": "qualified"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T016",
-      "team_name": "BeK F\u00f6rdeschwimmer",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 698.3917,
-      "rating_after": 715.133,
-      "rating_change": 16.7412,
-      "season_end_rating": 698.3917,
-      "wildcard_start_rating": 698.3917,
-      "rating_after_wildcard": 715.133,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 715.133,
-      "season_start_rating": 715.133,
+      "rating_before_adjustment": 2557.8715,
+      "season_start_rating": 2557.8715,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T081",
-      "team_name": "DA Katerstrophe",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 1040.0212,
-      "rating_after": 1040.0212,
-      "rating_change": 0.0,
-      "season_end_rating": 1040.0212,
-      "wildcard_start_rating": 810.0,
-      "rating_after_wildcard": 810.0,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1040.0212,
-      "season_start_rating": 1040.0212,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T006",
-      "team_name": "PBE Mondhasen",
+      "team_id": "T002",
+      "team_name": "HsGL Pumas",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 968.1952,
-      "rating_after": 1010.4659,
-      "rating_change": 42.2707,
-      "season_end_rating": 968.1952,
-      "wildcard_start_rating": 968.1952,
-      "rating_after_wildcard": 1010.4659,
+      "rating_before": 832.0973,
+      "rating_after": 828.7827,
+      "rating_change": -3.3146,
+      "season_end_rating": 832.0973,
+      "wildcard_start_rating": 832.0973,
+      "rating_after_wildcard": 828.7827,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1010.4659,
-      "season_start_rating": 1010.4659,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T051",
-      "team_name": "BeK Flotten Sprotten",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1920.0803,
-      "rating_after": 1909.5682,
-      "rating_change": -10.512,
-      "season_end_rating": 1920.0803,
-      "wildcard_start_rating": 1920.0803,
-      "rating_after_wildcard": 1909.5682,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1909.5682,
-      "season_start_rating": 1909.5682,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T001",
-      "team_name": "Berlin Makaken",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1180.9218,
-      "rating_after": 1191.2835,
-      "rating_change": 10.3617,
-      "season_end_rating": 1180.9218,
-      "wildcard_start_rating": 1180.9218,
-      "rating_after_wildcard": 1092.5176,
-      "wildcard_reset_rating": 1180.9218,
-      "rating_before_adjustment": 1180.9218,
-      "season_start_rating": 1191.2835,
-      "wildcard_status": "eliminated",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 2.",
-          "start_rating": 1117.7645298571429,
-          "end_rating": 1092.517618213257,
-          "status": "eliminated"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T066",
-      "team_name": "clUEHless",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 1320.5209,
-      "rating_after": 1973.1808,
-      "rating_change": 652.6598,
-      "season_end_rating": 1320.5209,
-      "wildcard_start_rating": 1263.56,
-      "rating_after_wildcard": 1465.4395,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1994.9185,
-      "season_start_rating": 1973.1808,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 2.",
-          "start_rating": 1320.5209307666667,
-          "end_rating": 1465.439465910793,
-          "status": "qualified"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T013",
-      "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 388.347,
-      "rating_after": 451.5949,
-      "rating_change": 63.248,
-      "season_end_rating": 388.347,
-      "wildcard_start_rating": 388.347,
-      "rating_after_wildcard": 451.5949,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 451.5949,
-      "season_start_rating": 451.5949,
+      "rating_before_adjustment": 828.7827,
+      "season_start_rating": 828.7827,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
@@ -17846,25 +17609,198 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T047",
-      "team_name": "LES Connewitz Crusaders",
+      "team_id": "T078",
+      "team_name": "KIT SC Ragebait Raudis",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 810.0,
+      "rating_change": 255.0,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 810.0,
+      "rating_after_wildcard": 810.0,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 810.0,
+      "season_start_rating": 810.0,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T025",
+      "team_name": "HsGL Fennecs",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 2347.5456,
-      "rating_after": 2272.9138,
-      "rating_change": -74.6318,
-      "season_end_rating": 2347.5456,
-      "wildcard_start_rating": 2347.5456,
-      "rating_after_wildcard": 1559.32,
-      "wildcard_reset_rating": 2347.5456,
-      "rating_before_adjustment": 2347.5456,
-      "season_start_rating": 2272.9138,
+      "rating_before": 1551.8851,
+      "rating_after": 1884.6588,
+      "rating_change": 332.7737,
+      "season_end_rating": 1551.8851,
+      "wildcard_start_rating": 1551.8851,
+      "rating_after_wildcard": 1615.3465,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1890.775,
+      "season_start_rating": 1884.6588,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 2.",
+          "start_rating": 1574.5714877457142,
+          "end_rating": 1615.3465196981385,
+          "status": "qualified"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T015",
+      "team_name": "LES Leutzscher Lappen",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 547.3147,
+      "rating_after": 586.7175,
+      "rating_change": 39.4028,
+      "season_end_rating": 547.3147,
+      "wildcard_start_rating": 547.3147,
+      "rating_after_wildcard": 586.7175,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 586.7175,
+      "season_start_rating": 586.7175,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T006",
+      "team_name": "PBE Mondhasen",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 968.1952,
+      "rating_after": 1010.4659,
+      "rating_change": 42.2707,
+      "season_end_rating": 968.1952,
+      "wildcard_start_rating": 968.1952,
+      "rating_after_wildcard": 1010.4659,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1010.4659,
+      "season_start_rating": 1010.4659,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T069",
+      "team_name": "KIT SC Holy Inting Gamblers",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 2000.0,
+      "rating_after": 1933.3121,
+      "rating_change": -66.6879,
+      "season_end_rating": 2000.0,
+      "wildcard_start_rating": 1263.56,
+      "rating_after_wildcard": 1253.9774,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1948.0143,
+      "season_start_rating": 1933.3121,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 2.",
+          "start_rating": 1155.9631417085716,
+          "end_rating": 1253.9774116440901,
+          "status": "qualified"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T046",
+      "team_name": "DG Chronos",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1702.6939,
+      "rating_after": 1634.7898,
+      "rating_change": -67.9041,
+      "season_end_rating": 1702.6939,
+      "wildcard_start_rating": 1702.6939,
+      "rating_after_wildcard": 1634.7898,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1634.7898,
+      "season_start_rating": 1634.7898,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T073",
+      "team_name": "AIX Super C9",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 653.4111,
+      "rating_change": 98.4111,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 901.9344,
+      "rating_after_wildcard": 653.4111,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 653.4111,
+      "season_start_rating": 653.4111,
+      "wildcard_status": "pending",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 925.6479714621273,
+          "end_rating": 653.4110869834325,
+          "status": "pending"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T007",
+      "team_name": "DG Lotus",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 769.2661,
+      "rating_after": 775.3762,
+      "rating_change": 6.1101,
+      "season_end_rating": 769.2661,
+      "wildcard_start_rating": 769.2661,
+      "rating_after_wildcard": 775.3762,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 775.3762,
+      "season_start_rating": 775.3762,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T075",
+      "team_name": "DA Wasted Pawtential",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 810.0,
+      "rating_change": 255.0,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 901.9344,
+      "rating_after_wildcard": 950.3808,
+      "wildcard_reset_rating": 810.0,
+      "rating_before_adjustment": 810.0,
+      "season_start_rating": 810.0,
       "wildcard_status": "eliminated",
       "wildcard_attempts": [
         {
-          "target": "Wildcard 1.",
-          "start_rating": 1798.2248115316668,
-          "end_rating": 1559.3200271539029,
+          "target": "Wildcard 3.",
+          "start_rating": 1222.2768297846808,
+          "end_rating": 950.380849528661,
           "status": "eliminated"
         }
       ],
@@ -17898,76 +17834,57 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T015",
-      "team_name": "LES Leutzscher Lappen",
+      "team_id": "T016",
+      "team_name": "BeK F\u00f6rdeschwimmer",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 547.3147,
-      "rating_after": 586.7175,
-      "rating_change": 39.4028,
-      "season_end_rating": 547.3147,
-      "wildcard_start_rating": 547.3147,
-      "rating_after_wildcard": 586.7175,
+      "rating_before": 698.3917,
+      "rating_after": 715.133,
+      "rating_change": 16.7412,
+      "season_end_rating": 698.3917,
+      "wildcard_start_rating": 698.3917,
+      "rating_after_wildcard": 715.133,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 586.7175,
-      "season_start_rating": 586.7175,
+      "rating_before_adjustment": 715.133,
+      "season_start_rating": 715.133,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T034",
-      "team_name": "RUB Goats Aqua",
+      "team_id": "T055",
+      "team_name": "Hamburger Delfine",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1434.7322,
-      "rating_after": 1407.0224,
-      "rating_change": -27.7098,
-      "season_end_rating": 1434.7322,
-      "wildcard_start_rating": 1434.7322,
-      "rating_after_wildcard": 1407.0224,
+      "rating_before": 3479.2045,
+      "rating_after": 3324.8238,
+      "rating_change": -154.3807,
+      "season_end_rating": 3479.2045,
+      "wildcard_start_rating": 3479.2045,
+      "rating_after_wildcard": 3324.8238,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1407.0224,
-      "season_start_rating": 1407.0224,
+      "rating_before_adjustment": 3324.8238,
+      "season_start_rating": 3324.8238,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T079",
-      "team_name": "UKG GutGuterAmGutesten",
+      "team_id": "T082",
+      "team_name": "DG Orion",
       "event_type": "season_transition",
       "source": "new",
       "rating_before": 555.0,
-      "rating_after": 658.1737,
-      "rating_change": 103.1737,
+      "rating_after": 751.1129,
+      "rating_change": 196.1129,
       "season_end_rating": 555.0,
       "wildcard_start_rating": 810.0,
       "rating_after_wildcard": 810.0,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 658.1737,
-      "season_start_rating": 658.1737,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T017",
-      "team_name": "LUNA Nova",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 129.4691,
-      "rating_after": 231.5487,
-      "rating_change": 102.0796,
-      "season_end_rating": 129.4691,
-      "wildcard_start_rating": 129.4691,
-      "rating_after_wildcard": 231.5487,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 231.5487,
-      "season_start_rating": 231.5487,
+      "rating_before_adjustment": 751.1129,
+      "season_start_rating": 751.1129,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
@@ -18000,59 +17917,47 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T030",
-      "team_name": "Haiground",
+      "team_id": "T012",
+      "team_name": "ESUG PlatParty",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 976.0182,
-      "rating_after": 1017.1155,
-      "rating_change": 41.0973,
-      "season_end_rating": 976.0182,
-      "wildcard_start_rating": 976.0182,
-      "rating_after_wildcard": 1017.1155,
+      "rating_before": 524.7333,
+      "rating_after": 567.5233,
+      "rating_change": 42.79,
+      "season_end_rating": 524.7333,
+      "wildcard_start_rating": 524.7333,
+      "rating_after_wildcard": 567.5233,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1017.1155,
-      "season_start_rating": 1017.1155,
+      "rating_before_adjustment": 567.5233,
+      "season_start_rating": 567.5233,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T055",
-      "team_name": "Hamburger Delfine",
+      "team_id": "T032",
+      "team_name": "Mogontiacum",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 3479.2045,
-      "rating_after": 3324.8238,
-      "rating_change": -154.3807,
-      "season_end_rating": 3479.2045,
-      "wildcard_start_rating": 3479.2045,
-      "rating_after_wildcard": 3324.8238,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 3324.8238,
-      "season_start_rating": 3324.8238,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T061",
-      "team_name": "404 Average Cake Enjoyer",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 3005.4575,
-      "rating_after": 2922.1389,
-      "rating_change": -83.3186,
-      "season_end_rating": 3005.4575,
-      "wildcard_start_rating": 3005.4575,
-      "rating_after_wildcard": 2922.1389,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2922.1389,
-      "season_start_rating": 2922.1389,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
+      "rating_before": 1654.4016,
+      "rating_after": 1683.7414,
+      "rating_change": 29.3398,
+      "season_end_rating": 1654.4016,
+      "wildcard_start_rating": 1654.4016,
+      "rating_after_wildcard": 1518.5639,
+      "wildcard_reset_rating": 1654.4016,
+      "rating_before_adjustment": 1654.4016,
+      "season_start_rating": 1683.7414,
+      "wildcard_status": "eliminated",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 1.",
+          "start_rating": 1682.3442608,
+          "end_rating": 1518.5639452137016,
+          "status": "eliminated"
+        }
+      ],
       "is_match": false
     },
     {
@@ -18072,6 +17977,96 @@
       "season_start_rating": 825.0463,
       "wildcard_status": "",
       "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T059",
+      "team_name": "WUE X-Rays",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 3159.0524,
+      "rating_after": 3052.6946,
+      "rating_change": -106.3579,
+      "season_end_rating": 3159.0524,
+      "wildcard_start_rating": 3159.0524,
+      "rating_after_wildcard": 3052.6946,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 3052.6946,
+      "season_start_rating": 3052.6946,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T077",
+      "team_name": "LUNA Void Veterans",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 1464.0,
+      "rating_after": 988.8821,
+      "rating_change": -475.1179,
+      "season_end_rating": 1464.0,
+      "wildcard_start_rating": 1250.0,
+      "rating_after_wildcard": 1250.0,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 988.8821,
+      "season_start_rating": 988.8821,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T003",
+      "team_name": "HSK Satyrus",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1039.4568,
+      "rating_after": 1173.5305,
+      "rating_change": 134.0737,
+      "season_end_rating": 1039.4568,
+      "wildcard_start_rating": 1039.4568,
+      "rating_after_wildcard": 1028.4464,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1160.0359,
+      "season_start_rating": 1173.5305,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 1118.4105140625,
+          "end_rating": 1028.4464316536485,
+          "status": "qualified"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T072",
+      "team_name": "Mia san Meta",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 555.0,
+      "rating_after": 775.9837,
+      "rating_change": 220.9837,
+      "season_end_rating": 555.0,
+      "wildcard_start_rating": 901.9344,
+      "rating_after_wildcard": 775.9837,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 775.9837,
+      "season_start_rating": 775.9837,
+      "wildcard_status": "pending",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 1133.0074762461093,
+          "end_rating": 775.9836538550493,
+          "status": "pending"
+        }
+      ],
       "is_match": false
     },
     {
@@ -18121,258 +18116,40 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T077",
-      "team_name": "LUNA Void Veterans",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 988.8821,
-      "rating_after": 988.8821,
-      "rating_change": 0.0,
-      "season_end_rating": 988.8821,
-      "wildcard_start_rating": 1250.0,
-      "rating_after_wildcard": 1250.0,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 988.8821,
-      "season_start_rating": 988.8821,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T002",
-      "team_name": "HsGL Pumas",
+      "team_id": "T024",
+      "team_name": "UKG Fehler",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 832.0973,
-      "rating_after": 828.7827,
-      "rating_change": -3.3146,
-      "season_end_rating": 832.0973,
-      "wildcard_start_rating": 832.0973,
-      "rating_after_wildcard": 828.7827,
+      "rating_before": 1670.2649,
+      "rating_after": 1697.2251,
+      "rating_change": 26.9603,
+      "season_end_rating": 1670.2649,
+      "wildcard_start_rating": 1670.2649,
+      "rating_after_wildcard": 1697.2251,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 828.7827,
-      "season_start_rating": 828.7827,
+      "rating_before_adjustment": 1697.2251,
+      "season_start_rating": 1697.2251,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T086",
-      "team_name": "HSMW Esports Quacksalber",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 1125.5009,
-      "rating_after": 1125.5009,
-      "rating_change": 0.0,
-      "season_end_rating": 1125.5009,
-      "wildcard_start_rating": 810.0,
-      "rating_after_wildcard": 810.0,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1125.5009,
-      "season_start_rating": 1125.5009,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T029",
-      "team_name": "LES GOOO",
+      "team_id": "T017",
+      "team_name": "LUNA Nova",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1021.5228,
-      "rating_after": 1332.2345,
-      "rating_change": 310.7117,
-      "season_end_rating": 1021.5228,
-      "wildcard_start_rating": 1021.5228,
-      "rating_after_wildcard": 998.9523,
+      "rating_before": 129.4691,
+      "rating_after": 231.5487,
+      "rating_change": 102.0796,
+      "season_end_rating": 129.4691,
+      "wildcard_start_rating": 129.4691,
+      "rating_after_wildcard": 231.5487,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1346.7465,
-      "season_start_rating": 1332.2345,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 902.2058446042857,
-          "end_rating": 998.9522980034209,
-          "status": "qualified"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T082",
-      "team_name": "DG Orion",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 555.0,
-      "rating_after": 751.1129,
-      "rating_change": 196.1129,
-      "season_end_rating": 555.0,
-      "wildcard_start_rating": 810.0,
-      "rating_after_wildcard": 810.0,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 751.1129,
-      "season_start_rating": 751.1129,
+      "rating_before_adjustment": 231.5487,
+      "season_start_rating": 231.5487,
       "wildcard_status": "",
       "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T038",
-      "team_name": "THM Knights",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 945.2203,
-      "rating_after": 924.9372,
-      "rating_change": -20.283,
-      "season_end_rating": 945.2203,
-      "wildcard_start_rating": 945.2203,
-      "rating_after_wildcard": 924.9372,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 924.9372,
-      "season_start_rating": 924.9372,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T085",
-      "team_name": "OVGU Esports",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 555.0,
-      "rating_after": 1157.3288,
-      "rating_change": 602.3288,
-      "season_end_rating": 555.0,
-      "wildcard_start_rating": 810.0,
-      "rating_after_wildcard": 810.0,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1157.3288,
-      "season_start_rating": 1157.3288,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T059",
-      "team_name": "WUE X-Rays",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 3159.0524,
-      "rating_after": 3052.6946,
-      "rating_change": -106.3579,
-      "season_end_rating": 3159.0524,
-      "wildcard_start_rating": 3159.0524,
-      "rating_after_wildcard": 3052.6946,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 3052.6946,
-      "season_start_rating": 3052.6946,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T007",
-      "team_name": "DG Lotus",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 769.2661,
-      "rating_after": 775.3762,
-      "rating_change": 6.1101,
-      "season_end_rating": 769.2661,
-      "wildcard_start_rating": 769.2661,
-      "rating_after_wildcard": 775.3762,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 775.3762,
-      "season_start_rating": 775.3762,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T068",
-      "team_name": "RUB Goats N\u00f6 LG",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 2000.0,
-      "rating_after": 1910.4166,
-      "rating_change": -89.5834,
-      "season_end_rating": 2000.0,
-      "wildcard_start_rating": 1263.56,
-      "rating_after_wildcard": 1420.3998,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1921.0783,
-      "season_start_rating": 1910.4166,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 2.",
-          "start_rating": 1349.3214609933334,
-          "end_rating": 1420.399801757618,
-          "status": "qualified"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T032",
-      "team_name": "Mogontiacum",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 1654.4016,
-      "rating_after": 1683.7414,
-      "rating_change": 29.3398,
-      "season_end_rating": 1654.4016,
-      "wildcard_start_rating": 1654.4016,
-      "rating_after_wildcard": 1518.5639,
-      "wildcard_reset_rating": 1654.4016,
-      "rating_before_adjustment": 1654.4016,
-      "season_start_rating": 1683.7414,
-      "wildcard_status": "eliminated",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 1.",
-          "start_rating": 1682.3442608,
-          "end_rating": 1518.5639452137016,
-          "status": "eliminated"
-        }
-      ],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T069",
-      "team_name": "KIT SC Holy Inting Gamblers",
-      "event_type": "season_transition",
-      "source": "new",
-      "rating_before": 2000.0,
-      "rating_after": 1930.2651,
-      "rating_change": -69.7349,
-      "season_end_rating": 2000.0,
-      "wildcard_start_rating": 1263.56,
-      "rating_after_wildcard": 1232.4598,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1944.4295,
-      "season_start_rating": 1930.2651,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 2.",
-          "start_rating": 1138.0303319933334,
-          "end_rating": 1232.4598276756128,
-          "status": "qualified"
-        }
-      ],
       "is_match": false
     },
     {
@@ -18396,6 +18173,115 @@
           "target": "Wildcard 3.",
           "start_rating": 1410.4468651377779,
           "end_rating": 1202.2306270729698,
+          "status": "qualified"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T034",
+      "team_name": "RUB Goats Aqua",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1434.7322,
+      "rating_after": 1407.0224,
+      "rating_change": -27.7098,
+      "season_end_rating": 1434.7322,
+      "wildcard_start_rating": 1434.7322,
+      "rating_after_wildcard": 1407.0224,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1407.0224,
+      "season_start_rating": 1407.0224,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T051",
+      "team_name": "BeK Flotten Sprotten",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1920.0803,
+      "rating_after": 1909.5682,
+      "rating_change": -10.512,
+      "season_end_rating": 1920.0803,
+      "wildcard_start_rating": 1920.0803,
+      "rating_after_wildcard": 1909.5682,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1909.5682,
+      "season_start_rating": 1909.5682,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T061",
+      "team_name": "404 Average Cake Enjoyer",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 3005.4575,
+      "rating_after": 2922.1389,
+      "rating_change": -83.3186,
+      "season_end_rating": 3005.4575,
+      "wildcard_start_rating": 3005.4575,
+      "rating_after_wildcard": 2922.1389,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 2922.1389,
+      "season_start_rating": 2922.1389,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T008",
+      "team_name": "Skill IssUEH",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 643.1967,
+      "rating_after": 668.2172,
+      "rating_change": 25.0205,
+      "season_end_rating": 643.1967,
+      "wildcard_start_rating": 643.1967,
+      "rating_after_wildcard": 643.54,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 643.1967,
+      "season_start_rating": 668.2172,
+      "wildcard_status": "pending",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 3.",
+          "start_rating": 698.7978261600001,
+          "end_rating": 643.5400221630979,
+          "status": "pending"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T028",
+      "team_name": "HSMW Esports Medics",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 1230.6679,
+      "rating_after": 1748.1,
+      "rating_change": 517.4321,
+      "season_end_rating": 1230.6679,
+      "wildcard_start_rating": 1230.6679,
+      "rating_after_wildcard": 1160.2378,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1730.1176,
+      "season_start_rating": 1748.1,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 2.",
+          "start_rating": 1280.1201649542857,
+          "end_rating": 1160.2377768122592,
           "status": "qualified"
         }
       ],
@@ -18435,46 +18321,27 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T054",
-      "team_name": "Mainhardt",
+      "team_id": "T026",
+      "team_name": "Bielefeld Sapphire",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1746.5547,
-      "rating_after": 1762.0715,
-      "rating_change": 15.5168,
-      "season_end_rating": 1746.5547,
-      "wildcard_start_rating": 1746.5547,
-      "rating_after_wildcard": 1762.0715,
+      "rating_before": 1501.1609,
+      "rating_after": 1553.4868,
+      "rating_change": 52.3259,
+      "season_end_rating": 1501.1609,
+      "wildcard_start_rating": 1501.1609,
+      "rating_after_wildcard": 1553.4868,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1762.0715,
-      "season_start_rating": 1762.0715,
+      "rating_before_adjustment": 1553.4868,
+      "season_start_rating": 1553.4868,
       "wildcard_status": "",
       "wildcard_attempts": [],
       "is_match": false
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T063",
-      "team_name": "KIT SC Eclipse",
-      "event_type": "season_transition",
-      "source": "carryover",
-      "rating_before": 2576.9076,
-      "rating_after": 2557.8715,
-      "rating_change": -19.0361,
-      "season_end_rating": 2576.9076,
-      "wildcard_start_rating": 2576.9076,
-      "rating_after_wildcard": 2557.8715,
-      "wildcard_reset_rating": null,
-      "rating_before_adjustment": 2557.8715,
-      "season_start_rating": 2557.8715,
-      "wildcard_status": "",
-      "wildcard_attempts": [],
-      "is_match": false
-    },
-    {
-      "season": "Season WiSe26/27",
-      "team_id": "T083",
-      "team_name": "OSGG Pink DinOS",
+      "team_id": "T080",
+      "team_name": "DA Meowfia",
       "event_type": "season_transition",
       "source": "new",
       "rating_before": 555.0,
@@ -18511,6 +18378,127 @@
     },
     {
       "season": "Season WiSe26/27",
+      "team_id": "T030",
+      "team_name": "Haiground",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 976.0182,
+      "rating_after": 1017.1155,
+      "rating_change": 41.0973,
+      "season_end_rating": 976.0182,
+      "wildcard_start_rating": 976.0182,
+      "rating_after_wildcard": 1017.1155,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1017.1155,
+      "season_start_rating": 1017.1155,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T050",
+      "team_name": "DG Athena",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 2118.1626,
+      "rating_after": 2077.9382,
+      "rating_change": -40.2244,
+      "season_end_rating": 2118.1626,
+      "wildcard_start_rating": 2118.1626,
+      "rating_after_wildcard": 2077.9382,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 2077.9382,
+      "season_start_rating": 2077.9382,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T086",
+      "team_name": "HSMW Esports Quacksalber",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 1125.5009,
+      "rating_after": 1125.5009,
+      "rating_change": 0.0,
+      "season_end_rating": 1125.5009,
+      "wildcard_start_rating": 810.0,
+      "rating_after_wildcard": 810.0,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1125.5009,
+      "season_start_rating": 1125.5009,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T038",
+      "team_name": "THM Knights",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 945.2203,
+      "rating_after": 924.9372,
+      "rating_change": -20.283,
+      "season_end_rating": 945.2203,
+      "wildcard_start_rating": 945.2203,
+      "rating_after_wildcard": 924.9372,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 924.9372,
+      "season_start_rating": 924.9372,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T066",
+      "team_name": "clUEHless",
+      "event_type": "season_transition",
+      "source": "new",
+      "rating_before": 2000.0,
+      "rating_after": 1973.1808,
+      "rating_change": -26.8192,
+      "season_end_rating": 2000.0,
+      "wildcard_start_rating": 1263.56,
+      "rating_after_wildcard": 1465.4395,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 1994.9185,
+      "season_start_rating": 1973.1808,
+      "wildcard_status": "qualified",
+      "wildcard_attempts": [
+        {
+          "target": "Wildcard 2.",
+          "start_rating": 1320.5209307666667,
+          "end_rating": 1465.439465910793,
+          "status": "qualified"
+        }
+      ],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T064",
+      "team_name": "UEBertrieben gutaussehend",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 2855.6071,
+      "rating_after": 2794.766,
+      "rating_change": -60.8411,
+      "season_end_rating": 2855.6071,
+      "wildcard_start_rating": 2855.6071,
+      "rating_after_wildcard": 2794.766,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 2794.766,
+      "season_start_rating": 2794.766,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
       "team_id": "T036",
       "team_name": "AIX Au Huur",
       "event_type": "season_transition",
@@ -18537,28 +18525,40 @@
     },
     {
       "season": "Season WiSe26/27",
-      "team_id": "T003",
-      "team_name": "HSK Satyrus",
+      "team_id": "T056",
+      "team_name": "DG Infinite",
       "event_type": "season_transition",
       "source": "carryover",
-      "rating_before": 1039.4568,
-      "rating_after": 1173.5305,
-      "rating_change": 134.0737,
-      "season_end_rating": 1039.4568,
-      "wildcard_start_rating": 1039.4568,
-      "rating_after_wildcard": 1028.4464,
+      "rating_before": 3452.4183,
+      "rating_after": 3302.0555,
+      "rating_change": -150.3627,
+      "season_end_rating": 3452.4183,
+      "wildcard_start_rating": 3452.4183,
+      "rating_after_wildcard": 3302.0555,
       "wildcard_reset_rating": null,
-      "rating_before_adjustment": 1160.0359,
-      "season_start_rating": 1173.5305,
-      "wildcard_status": "qualified",
-      "wildcard_attempts": [
-        {
-          "target": "Wildcard 3.",
-          "start_rating": 1118.4105140625,
-          "end_rating": 1028.4464316536485,
-          "status": "qualified"
-        }
-      ],
+      "rating_before_adjustment": 3302.0555,
+      "season_start_rating": 3302.0555,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
+      "is_match": false
+    },
+    {
+      "season": "Season WiSe26/27",
+      "team_id": "T022",
+      "team_name": "BUW Strays",
+      "event_type": "season_transition",
+      "source": "carryover",
+      "rating_before": 203.5578,
+      "rating_after": 294.5241,
+      "rating_change": 90.9663,
+      "season_end_rating": 203.5578,
+      "wildcard_start_rating": 203.5578,
+      "rating_after_wildcard": 294.5241,
+      "wildcard_reset_rating": null,
+      "rating_before_adjustment": 294.5241,
+      "season_start_rating": 294.5241,
+      "wildcard_status": "",
+      "wildcard_attempts": [],
       "is_match": false
     }
   ]

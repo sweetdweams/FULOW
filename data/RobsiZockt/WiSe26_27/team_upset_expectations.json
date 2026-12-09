@@ -1,0 +1,1826 @@
+{
+  "2590337051487920127": {
+    "team_name": "Berlin Makaken",
+    "abbreviation": "BMAK",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 4,
+    "expected_wins": 4.437,
+    "wins_over_expected": -0.437,
+    "upset_wins": 2,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 4
+    },
+    "biggest_upset_win": {
+      "match_id": "M013",
+      "matchday": "0",
+      "date": "17.10.2026 17:56",
+      "opponent_toornament_id": "2590354292185350143",
+      "opponent_name": "DA Meowntain Dew",
+      "win_probability": 0.28027,
+      "score": "2:1"
+    }
+  },
+  "2590375477015050239": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HsGLP",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 3.7725,
+    "wins_over_expected": 1.2275,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M627",
+      "matchday": "7",
+      "date": "02.12.2026 22:35",
+      "opponent_toornament_id": "2592329985074089983",
+      "opponent_name": "Purrfect Aim",
+      "win_probability": 0.46943,
+      "score": "3:2"
+    }
+  },
+  "2590325631906181119": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 8,
+    "expected_wins": 5.36,
+    "wins_over_expected": 2.64,
+    "upset_wins": 3,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 5,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M511",
+      "matchday": "2",
+      "date": "28.10.2026 00:48",
+      "opponent_toornament_id": "2590331218635223039",
+      "opponent_name": "bUDSweiser",
+      "win_probability": 0.373785,
+      "score": "3:1"
+    }
+  },
+  "2592369415724564479": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "TEE",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 4,
+    "expected_wins": 4.2352,
+    "wins_over_expected": -0.2352,
+    "upset_wins": 1,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M630",
+      "matchday": "7",
+      "date": "02.12.2026 21:48",
+      "opponent_toornament_id": "2590322236887285759",
+      "opponent_name": "HSMW Esports Quacksalber",
+      "win_probability": 0.490485,
+      "score": "3:0"
+    }
+  },
+  "2590309754596816895": {
+    "team_name": "PBE Mondhasen",
+    "abbreviation": "PBE",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 2,
+    "expected_wins": 2.766,
+    "wins_over_expected": -0.766,
+    "upset_wins": 2,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M492",
+      "matchday": "4",
+      "date": "11.11.2026 21:15",
+      "opponent_toornament_id": "2590957835701493759",
+      "opponent_name": "LES GOOO",
+      "win_probability": 0.36487,
+      "score": "3:0"
+    }
+  },
+  "2590339163938836479": {
+    "team_name": "DG Lotus",
+    "abbreviation": "DGL",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.8406,
+    "wins_over_expected": -0.8406,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 2
+    },
+    "biggest_upset_win": null
+  },
+  "2590389199964098559": {
+    "team_name": "Skill IssUEH",
+    "abbreviation": "IsUEH",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 3.8963,
+    "wins_over_expected": -1.8963,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 5
+    },
+    "biggest_upset_win": null
+  },
+  "2590376793699227647": {
+    "team_name": "Bremer Wasch Dienst",
+    "abbreviation": "BWD",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 4.4091,
+    "wins_over_expected": -1.4091,
+    "upset_wins": 0,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  },
+  "2592997859432607743": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 4,
+    "expected_wins": 3.3295,
+    "wins_over_expected": 0.6705,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M568",
+      "matchday": "3",
+      "date": "04.11.2026 23:32",
+      "opponent_toornament_id": "2590384160440698879",
+      "opponent_name": "DA Katerstrophe",
+      "win_probability": 0.173378,
+      "score": "3:0"
+    }
+  },
+  "2590338348717162495": {
+    "team_name": "ESUG PlatParty",
+    "abbreviation": "ESUGPP",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 2.9173,
+    "wins_over_expected": 2.0827,
+    "upset_wins": 4,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M583",
+      "matchday": "4",
+      "date": "12.11.2026 00:26",
+      "opponent_toornament_id": "2590322236887285759",
+      "opponent_name": "HSMW Esports Quacksalber",
+      "win_probability": 0.372737,
+      "score": "3:2"
+    }
+  },
+  "2590374834393161727": {
+    "team_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+    "abbreviation": "UKGS",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 0,
+    "expected_wins": 2.267,
+    "wins_over_expected": -2.267,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 6
+    },
+    "biggest_upset_win": null
+  },
+  "2590365030232870911": {
+    "team_name": "Hai Noon",
+    "abbreviation": "HN",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 4,
+    "expected_wins": 3.3281,
+    "wins_over_expected": 0.6719,
+    "upset_wins": 3,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M592",
+      "matchday": "4",
+      "date": "12.11.2026 17:02",
+      "opponent_toornament_id": "2590376793699227647",
+      "opponent_name": "Bremer Wasch Dienst",
+      "win_probability": 0.273491,
+      "score": "3:0"
+    }
+  },
+  "2590387122881966079": {
+    "team_name": "LES Leutzscher Lappen",
+    "abbreviation": "LESLL",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 2.8614,
+    "wins_over_expected": 0.1386,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 4
+    },
+    "biggest_upset_win": {
+      "match_id": "M636",
+      "matchday": "7",
+      "date": "02.12.2026 21:45",
+      "opponent_toornament_id": "2590378248028102655",
+      "opponent_name": "DA Meowfia",
+      "win_probability": 0.360979,
+      "score": "3:0"
+    }
+  },
+  "2590346092841084927": {
+    "team_name": "BeK F\u00f6rdeschwimmer",
+    "abbreviation": "BeKF\u00d6",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.117,
+    "wins_over_expected": -0.117,
+    "upset_wins": 2,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M569",
+      "matchday": "3",
+      "date": "04.11.2026 23:30",
+      "opponent_toornament_id": "2590958367687888895",
+      "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+      "win_probability": 0.234154,
+      "score": "3:0"
+    }
+  },
+  "2590330526573187071": {
+    "team_name": "LUNA Nova",
+    "abbreviation": "LUNV",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 1.9584,
+    "wins_over_expected": 0.0416,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 5
+    },
+    "biggest_upset_win": {
+      "match_id": "M608",
+      "matchday": "5",
+      "date": "17.11.2026 23:23",
+      "opponent_toornament_id": "2590376793699227647",
+      "opponent_name": "Bremer Wasch Dienst",
+      "win_probability": 0.294423,
+      "score": "3:1"
+    }
+  },
+  "2590371840929994751": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 8,
+    "expected_wins": 5.2559,
+    "wins_over_expected": 2.7441,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 6,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M534",
+      "matchday": "7",
+      "date": "02.12.2026 22:18",
+      "opponent_toornament_id": "2590401095831134207",
+      "opponent_name": "UKG Runaway",
+      "win_probability": 0.250386,
+      "score": "3:2"
+    }
+  },
+  "2590344744779218943": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSP",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.0065,
+    "wins_over_expected": -0.0065,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 4
+    },
+    "biggest_upset_win": {
+      "match_id": "M589",
+      "matchday": "4",
+      "date": "11.11.2026 21:20",
+      "opponent_toornament_id": "2590378248028102655",
+      "opponent_name": "DA Meowfia",
+      "win_probability": 0.364815,
+      "score": "3:0"
+    }
+  },
+  "2592329985074089983": {
+    "team_name": "Purrfect Aim",
+    "abbreviation": "PURR",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 3.8957,
+    "wins_over_expected": 1.1043,
+    "upset_wins": 4,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M548",
+      "matchday": "1",
+      "date": "21.10.2026 23:08",
+      "opponent_toornament_id": "2590956252586708991",
+      "opponent_name": "OVGU Esports",
+      "win_probability": 0.103615,
+      "score": "3:0"
+    }
+  },
+  "2590369584813787135": {
+    "team_name": "BUW Strays",
+    "abbreviation": "BUW",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 4,
+    "expected_wins": 2.1058,
+    "wins_over_expected": 1.8942,
+    "upset_wins": 3,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M545",
+      "matchday": "1",
+      "date": "21.10.2026 23:02",
+      "opponent_toornament_id": "2590365030232870911",
+      "opponent_name": "Hai Noon",
+      "win_probability": 0.164338,
+      "score": "3:0"
+    }
+  },
+  "2590395688447619071": {
+    "team_name": "RUB Goats Venom",
+    "abbreviation": "RUBGV",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 4,
+    "expected_wins": 5.3498,
+    "wins_over_expected": -1.3498,
+    "upset_wins": 0,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 3
+    },
+    "biggest_upset_win": null
+  },
+  "2590349006074681343": {
+    "team_name": "UKG Fehler",
+    "abbreviation": "UKGF",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 3,
+    "expected_wins": 2.475,
+    "wins_over_expected": 0.525,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M449",
+      "matchday": "7",
+      "date": "02.12.2026 22:18",
+      "opponent_toornament_id": "2590958711318716415",
+      "opponent_name": "KIT SC Holy Inting Gamblers",
+      "win_probability": 0.20964,
+      "score": "3:1"
+    }
+  },
+  "2590301407059513343": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGLF",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 5,
+    "expected_wins": 4.0658,
+    "wins_over_expected": 0.9342,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M458",
+      "matchday": "2",
+      "date": "28.10.2026 23:03",
+      "opponent_toornament_id": "2590342235314575359",
+      "opponent_name": "KIT SC White Lotus",
+      "win_probability": 0.280603,
+      "score": "3:2"
+    }
+  },
+  "2590389729528520703": {
+    "team_name": "Bielefeld Sapphire",
+    "abbreviation": "BIAS",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 2,
+    "expected_wins": 2.0675,
+    "wins_over_expected": -0.0675,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 5
+    },
+    "biggest_upset_win": {
+      "match_id": "M478",
+      "matchday": "7",
+      "date": "02.12.2026 22:49",
+      "opponent_toornament_id": "2590385460707395583",
+      "opponent_name": "BeK Flotten Sprotten",
+      "win_probability": 0.331273,
+      "score": "3:0"
+    }
+  },
+  "2590958367687888895": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 6.4757,
+    "wins_over_expected": -1.4757,
+    "upset_wins": 1,
+    "upset_losses": 5,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 5
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M613",
+      "matchday": "6",
+      "date": "25.11.2026 23:23",
+      "opponent_toornament_id": "2592369415724564479",
+      "opponent_name": "Ilmenauer T.E.E.",
+      "win_probability": 0.392699,
+      "score": "3:2"
+    }
+  },
+  "2590957478285658111": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMWM",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 3,
+    "expected_wins": 2.6719,
+    "wins_over_expected": 0.3281,
+    "upset_wins": 3,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 5
+    },
+    "biggest_upset_win": {
+      "match_id": "M476",
+      "matchday": "7",
+      "date": "01.12.2026 22:12",
+      "opponent_toornament_id": "2590301407059513343",
+      "opponent_name": "HsGL Fennecs",
+      "win_probability": 0.157638,
+      "score": "3:2"
+    }
+  },
+  "2590957835701493759": {
+    "team_name": "LES GOOO",
+    "abbreviation": "LESGO",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 4.1972,
+    "wins_over_expected": 0.8028,
+    "upset_wins": 3,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M017",
+      "matchday": "0",
+      "date": "18.10.2026 14:35",
+      "opponent_toornament_id": "2592359470718648319",
+      "opponent_name": "Mia san Meta",
+      "win_probability": 0.237464,
+      "score": "2:0"
+    }
+  },
+  "2590366175579688959": {
+    "team_name": "Haiground",
+    "abbreviation": "HG",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 0,
+    "expected_wins": 1.6999,
+    "wins_over_expected": -1.6999,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 7
+    },
+    "biggest_upset_win": null
+  },
+  "2586483836587278335": {
+    "team_name": "Mogontiacum",
+    "abbreviation": "MOGO",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 3,
+    "expected_wins": 3.4553,
+    "wins_over_expected": -0.4553,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 5
+    },
+    "biggest_upset_win": {
+      "match_id": "M432",
+      "matchday": "3",
+      "date": "04.11.2026 22:56",
+      "opponent_toornament_id": "2590958711318716415",
+      "opponent_name": "KIT SC Holy Inting Gamblers",
+      "win_probability": 0.087207,
+      "score": "3:2"
+    }
+  },
+  "2590359482246379519": {
+    "team_name": "ESUG L\u00fcckenf\u00fcller",
+    "abbreviation": "ESUGLF",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 1,
+    "expected_wins": 2.2757,
+    "wins_over_expected": -1.2757,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 6
+    },
+    "biggest_upset_win": null
+  },
+  "2590351879733934079": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 5.1925,
+    "wins_over_expected": -0.1925,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 5,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  },
+  "2590391281190303743": {
+    "team_name": "AIX Au Huur",
+    "abbreviation": "AIXAH",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 3.6542,
+    "wins_over_expected": 1.3458,
+    "upset_wins": 3,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M022",
+      "matchday": "0",
+      "date": "18.10.2026 14:37",
+      "opponent_toornament_id": "2590381236360687615",
+      "opponent_name": "DA Wasted Pawtential",
+      "win_probability": 0.261285,
+      "score": "2:0"
+    }
+  },
+  "2590363675853115391": {
+    "team_name": "THM Knights",
+    "abbreviation": "THM",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 6,
+    "expected_wins": 3.7289,
+    "wins_over_expected": 2.2711,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M551",
+      "matchday": "2",
+      "date": "29.10.2026 22:22",
+      "opponent_toornament_id": "2590958367687888895",
+      "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+      "win_probability": 0.230804,
+      "score": "3:1"
+    }
+  },
+  "2590340016575748095": {
+    "team_name": "RUB Goats",
+    "abbreviation": "RUBG",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 7,
+    "expected_wins": 5.4942,
+    "wins_over_expected": 1.5058,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 7,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "biggest_upset_win": null
+  },
+  "2586525734124064767": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 3.5774,
+    "wins_over_expected": 1.4226,
+    "upset_wins": 3,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 3,
+      "losses": 6
+    },
+    "biggest_upset_win": {
+      "match_id": "M386",
+      "matchday": "2",
+      "date": "29.10.2026 23:23",
+      "opponent_toornament_id": "2590295683919237119",
+      "opponent_name": "T\u00dc Wyvern",
+      "win_probability": 0.279943,
+      "score": "3:2"
+    }
+  },
+  "2590319602359265279": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 6,
+    "expected_wins": 4.9046,
+    "wins_over_expected": 1.0954,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 6,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "biggest_upset_win": null
+  },
+  "2590342235314575359": {
+    "team_name": "KIT SC White Lotus",
+    "abbreviation": "KITWL",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 3,
+    "expected_wins": 3.5366,
+    "wins_over_expected": -0.5366,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 3
+    },
+    "biggest_upset_win": null
+  },
+  "2590293821056663551": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 4.1979,
+    "wins_over_expected": 0.8021,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M499",
+      "matchday": "6",
+      "date": "25.11.2026 20:55",
+      "opponent_toornament_id": "2590351879733934079",
+      "opponent_name": "RUB Goats Aqua",
+      "win_probability": 0.353951,
+      "score": "3:0"
+    }
+  },
+  "2585145856863547391": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LESCC",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 4,
+    "expected_wins": 5.0271,
+    "wins_over_expected": -1.0271,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 3
+    },
+    "biggest_upset_win": null
+  },
+  "2585139525469296639": {
+    "team_name": "HSK Centauri",
+    "abbreviation": "HSKC",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 3.2654,
+    "wins_over_expected": -1.2654,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 7
+    },
+    "biggest_upset_win": null
+  },
+  "2590306783029176319": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 4.5098,
+    "wins_over_expected": 0.4902,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 5,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  },
+  "2590385460707395583": {
+    "team_name": "BeK Flotten Sprotten",
+    "abbreviation": "BeKFL",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 0,
+    "expected_wins": 2.9196,
+    "wins_over_expected": -2.9196,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 5
+    },
+    "biggest_upset_win": null
+  },
+  "2590331218635223039": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 4,
+    "expected_wins": 3.4805,
+    "wins_over_expected": 0.5195,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M507",
+      "matchday": "1",
+      "date": "21.10.2026 22:54",
+      "opponent_toornament_id": "2590395688447619071",
+      "opponent_name": "RUB Goats Venom",
+      "win_probability": 0.378386,
+      "score": "3:1"
+    }
+  },
+  "2590379344771510271": {
+    "team_name": "Mainhardt",
+    "abbreviation": "MH",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 3,
+    "expected_wins": 3.05,
+    "wins_over_expected": -0.05,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M450",
+      "matchday": "7",
+      "date": "30.11.2026 21:47",
+      "opponent_toornament_id": "2586483836587278335",
+      "opponent_name": "Mogontiacum",
+      "win_probability": 0.334298,
+      "score": "3:1"
+    }
+  },
+  "2585108322625959935": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 7,
+    "expected_wins": 6.0892,
+    "wins_over_expected": 0.9108,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 7,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "biggest_upset_win": null
+  },
+  "2590308275345852415": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 7,
+    "expected_wins": 5.9613,
+    "wins_over_expected": 1.0387,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 7,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 0
+    },
+    "biggest_upset_win": null
+  },
+  "2590295683919237119": {
+    "team_name": "T\u00dc Wyvern",
+    "abbreviation": "T\u00dcW",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 2.479,
+    "wins_over_expected": -0.479,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 4
+    },
+    "biggest_upset_win": {
+      "match_id": "M392",
+      "matchday": "3",
+      "date": "04.11.2026 21:59",
+      "opponent_toornament_id": "2585130224314968063",
+      "opponent_name": "HGI Amber",
+      "win_probability": 0.272499,
+      "score": "3:1"
+    }
+  },
+  "2590310476602314751": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.5308,
+    "wins_over_expected": -0.5308,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 3
+    },
+    "biggest_upset_win": null
+  },
+  "2585115943237111807": {
+    "team_name": "404 Average Cake Enjoyer",
+    "abbreviation": "404",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 1,
+    "expected_wins": 2.3901,
+    "wins_over_expected": -1.3901,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 5
+    },
+    "biggest_upset_win": null
+  },
+  "2585130224314968063": {
+    "team_name": "HGI Amber",
+    "abbreviation": "HGI",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.535,
+    "wins_over_expected": -0.535,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M396",
+      "matchday": "4",
+      "date": "11.11.2026 21:17",
+      "opponent_toornament_id": "2585115943237111807",
+      "opponent_name": "404 Average Cake Enjoyer",
+      "win_probability": 0.486342,
+      "score": "3:0"
+    }
+  },
+  "2585128015468699647": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 2.975,
+    "wins_over_expected": 2.025,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M384",
+      "matchday": "2",
+      "date": "28.10.2026 21:20",
+      "opponent_toornament_id": "2590310476602314751",
+      "opponent_name": "WUE X-Rays",
+      "win_probability": 0.187065,
+      "score": "3:1"
+    }
+  },
+  "2590296913800220671": {
+    "team_name": "UEBertrieben gutaussehend",
+    "abbreviation": "UEB",
+    "league": "1. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 4.3028,
+    "wins_over_expected": 0.6972,
+    "upset_wins": 0,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 5,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  },
+  "2585138453276159999": {
+    "team_name": "DA Purrgatory",
+    "abbreviation": "DAP",
+    "league": "2. Liga",
+    "group": "B",
+    "actual_wins": 9,
+    "expected_wins": 7.1779,
+    "wins_over_expected": 1.8221,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 8,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M009",
+      "matchday": "0",
+      "date": "17.10.2026 16:39",
+      "opponent_toornament_id": "2590334561887791103",
+      "opponent_name": "clUEHless",
+      "win_probability": 0.30596,
+      "score": "2:0"
+    }
+  },
+  "2590334561887791103": {
+    "team_name": "clUEHless",
+    "abbreviation": "clUEH",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 3,
+    "expected_wins": 4.1081,
+    "wins_over_expected": -1.1081,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 6
+    },
+    "biggest_upset_win": {
+      "match_id": "M008",
+      "matchday": "0",
+      "date": "17.10.2026 15:42",
+      "opponent_toornament_id": "2590354292185350143",
+      "opponent_name": "DA Meowntain Dew",
+      "win_probability": 0.288567,
+      "score": "2:0"
+    }
+  },
+  "2590382746176030719": {
+    "team_name": "1. ECF SendHelpAgain",
+    "abbreviation": "ECFS",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 9,
+    "expected_wins": 6.8072,
+    "wins_over_expected": 2.1928,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 7,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M019",
+      "matchday": "0",
+      "date": "18.10.2026 14:36",
+      "opponent_toornament_id": "2590347033693745151",
+      "opponent_name": "AIX Super C9",
+      "win_probability": 0.481236,
+      "score": "2:0"
+    }
+  },
+  "2590392939621117951": {
+    "team_name": "RUB Goats N\u00f6 LG",
+    "abbreviation": "RUBGN\u00d6",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 4,
+    "expected_wins": 4.0762,
+    "wins_over_expected": -0.0762,
+    "upset_wins": 2,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M437",
+      "matchday": "4",
+      "date": "11.11.2026 21:25",
+      "opponent_toornament_id": "2590958711318716415",
+      "opponent_name": "KIT SC Holy Inting Gamblers",
+      "win_probability": 0.229516,
+      "score": "3:1"
+    }
+  },
+  "2590958711318716415": {
+    "team_name": "KIT SC Holy Inting Gamblers",
+    "abbreviation": "KITSCH",
+    "league": "2. Liga",
+    "group": "A",
+    "actual_wins": 5,
+    "expected_wins": 5.1993,
+    "wins_over_expected": -0.1993,
+    "upset_wins": 2,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M427",
+      "matchday": "2",
+      "date": "28.10.2026 22:00",
+      "opponent_toornament_id": "2590319602359265279",
+      "opponent_name": "LUnatics Ludwigshafen",
+      "win_probability": 0.308825,
+      "score": "3:2"
+    }
+  },
+  "2590354292185350143": {
+    "team_name": "DA Meowntain Dew",
+    "abbreviation": "DAMD",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 1,
+    "expected_wins": 4.4475,
+    "wins_over_expected": -3.4475,
+    "upset_wins": 1,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 0,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 7
+    },
+    "biggest_upset_win": {
+      "match_id": "M033",
+      "matchday": "0",
+      "date": "18.10.2026 16:47",
+      "opponent_toornament_id": "2592329985074089983",
+      "opponent_name": "Purrfect Aim",
+      "win_probability": 0.369496,
+      "score": "2:0"
+    }
+  },
+  "2592359470718648319": {
+    "team_name": "Mia san Meta",
+    "abbreviation": "MsM",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 4.4127,
+    "wins_over_expected": 0.5873,
+    "upset_wins": 4,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M628",
+      "matchday": "7",
+      "date": "01.12.2026 20:21",
+      "opponent_toornament_id": "2590958367687888895",
+      "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+      "win_probability": 0.374178,
+      "score": "3:0"
+    }
+  },
+  "2590347033693745151": {
+    "team_name": "AIX Super C9",
+    "abbreviation": "AIXC9",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 1,
+    "expected_wins": 3.9012,
+    "wins_over_expected": -2.9012,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 6
+    },
+    "biggest_upset_win": null
+  },
+  "2590352747142187007": {
+    "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
+    "abbreviation": "T\u00dcV",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 7,
+    "expected_wins": 6.182,
+    "wins_over_expected": 0.818,
+    "upset_wins": 2,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 5,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M595",
+      "matchday": "5",
+      "date": "18.11.2026 21:36",
+      "opponent_toornament_id": "2590366953442781183",
+      "opponent_name": "OSGG Pink DinOS",
+      "win_probability": 0.463262,
+      "score": "3:0"
+    }
+  },
+  "2590381236360687615": {
+    "team_name": "DA Wasted Pawtential",
+    "abbreviation": "DAWP",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 5.8098,
+    "wins_over_expected": -0.8098,
+    "upset_wins": 1,
+    "upset_losses": 4,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 4
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M574",
+      "matchday": "3",
+      "date": "08.11.2026 13:04",
+      "opponent_toornament_id": "2590956252586708991",
+      "opponent_name": "OVGU Esports",
+      "win_probability": 0.462624,
+      "score": "3:1"
+    }
+  },
+  "2590401095831134207": {
+    "team_name": "UKG Runaway",
+    "abbreviation": "UKGR",
+    "league": "3. Liga",
+    "group": "B",
+    "actual_wins": 7,
+    "expected_wins": 6.2066,
+    "wins_over_expected": 0.7934,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 6,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M026",
+      "matchday": "0",
+      "date": "18.10.2026 15:58",
+      "opponent_toornament_id": "2590325631906181119",
+      "opponent_name": "HSK Satyrus",
+      "win_probability": 0.379346,
+      "score": "2:0"
+    }
+  },
+  "2590348178676869119": {
+    "team_name": "LUNA Void Veterans",
+    "abbreviation": "LUNA",
+    "league": "3. Liga",
+    "group": "A",
+    "actual_wins": 3,
+    "expected_wins": 2.1152,
+    "wins_over_expected": 0.8848,
+    "upset_wins": 2,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 4
+    },
+    "biggest_upset_win": {
+      "match_id": "M480",
+      "matchday": "1",
+      "date": "21.10.2026 22:47",
+      "opponent_toornament_id": "2590391281190303743",
+      "opponent_name": "AIX Au Huur",
+      "win_probability": 0.153297,
+      "score": "3:1"
+    }
+  },
+  "2590358203097108479": {
+    "team_name": "KIT SC Ragebait Raudis",
+    "abbreviation": "KITRR",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.4253,
+    "wins_over_expected": -0.4253,
+    "upset_wins": 1,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 3
+    },
+    "biggest_upset_win": {
+      "match_id": "M606",
+      "matchday": "5",
+      "date": "22.11.2026 22:06",
+      "opponent_toornament_id": "2590378248028102655",
+      "opponent_name": "DA Meowfia",
+      "win_probability": 0.466839,
+      "score": "3:0"
+    }
+  },
+  "2590397889941094399": {
+    "team_name": "UKG GutGuterAmGutesten",
+    "abbreviation": "UKGGGG",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 3.208,
+    "wins_over_expected": -1.208,
+    "upset_wins": 0,
+    "upset_losses": 0,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 0
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 5
+    },
+    "biggest_upset_win": null
+  },
+  "2590378248028102655": {
+    "team_name": "DA Meowfia",
+    "abbreviation": "DAM",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 2,
+    "expected_wins": 3.9838,
+    "wins_over_expected": -1.9838,
+    "upset_wins": 1,
+    "upset_losses": 4,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 4
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M623",
+      "matchday": "6",
+      "date": "25.11.2026 23:22",
+      "opponent_toornament_id": "2590389199964098559",
+      "opponent_name": "Skill IssUEH",
+      "win_probability": 0.46532,
+      "score": "3:1"
+    }
+  },
+  "2590384160440698879": {
+    "team_name": "DA Katerstrophe",
+    "abbreviation": "DAK",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 4.0661,
+    "wins_over_expected": 0.9339,
+    "upset_wins": 2,
+    "upset_losses": 1,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 1
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M626",
+      "matchday": "7",
+      "date": "02.12.2026 21:58",
+      "opponent_toornament_id": "2590366953442781183",
+      "opponent_name": "OSGG Pink DinOS",
+      "win_probability": 0.346369,
+      "score": "3:2"
+    }
+  },
+  "2590368419434741759": {
+    "team_name": "DG Orion",
+    "abbreviation": "DGO",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.7059,
+    "wins_over_expected": -0.7059,
+    "upset_wins": 1,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 2,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "biggest_upset_win": {
+      "match_id": "M575",
+      "matchday": "3",
+      "date": "04.11.2026 23:16",
+      "opponent_toornament_id": "2590376793699227647",
+      "opponent_name": "Bremer Wasch Dienst",
+      "win_probability": 0.450602,
+      "score": "3:0"
+    }
+  },
+  "2590366953442781183": {
+    "team_name": "OSGG Pink DinOS",
+    "abbreviation": "OSGG",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 5,
+    "expected_wins": 4.1946,
+    "wins_over_expected": 0.8054,
+    "upset_wins": 1,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 1,
+      "losses": 0
+    },
+    "biggest_upset_win": {
+      "match_id": "M581",
+      "matchday": "4",
+      "date": "11.11.2026 21:56",
+      "opponent_toornament_id": "2590363675853115391",
+      "opponent_name": "THM Knights",
+      "win_probability": 0.463579,
+      "score": "3:1"
+    }
+  },
+  "2590397154150111231": {
+    "team_name": "UKGarKeinPlan",
+    "abbreviation": "UKGKP",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 3.729,
+    "wins_over_expected": -0.729,
+    "upset_wins": 2,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 1,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 2,
+      "losses": 1
+    },
+    "biggest_upset_win": {
+      "match_id": "M573",
+      "matchday": "3",
+      "date": "05.11.2026 00:09",
+      "opponent_toornament_id": "2590378248028102655",
+      "opponent_name": "DA Meowfia",
+      "win_probability": 0.418776,
+      "score": "3:1"
+    }
+  },
+  "2590956252586708991": {
+    "team_name": "OVGU Esports",
+    "abbreviation": "OVGU",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 4,
+    "expected_wins": 4.6603,
+    "wins_over_expected": -0.6603,
+    "upset_wins": 0,
+    "upset_losses": 2,
+    "favorite_record": {
+      "wins": 4,
+      "losses": 2
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  },
+  "2590322236887285759": {
+    "team_name": "HSMW Esports Quacksalber",
+    "abbreviation": "HSMWQ",
+    "league": "4. Liga",
+    "group": "N",
+    "actual_wins": 3,
+    "expected_wins": 4.2883,
+    "wins_over_expected": -1.2883,
+    "upset_wins": 0,
+    "upset_losses": 3,
+    "favorite_record": {
+      "wins": 3,
+      "losses": 3
+    },
+    "underdog_record": {
+      "wins": 0,
+      "losses": 1
+    },
+    "biggest_upset_win": null
+  }
+}

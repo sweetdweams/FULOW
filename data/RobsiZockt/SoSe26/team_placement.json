@@ -1,0 +1,5690 @@
+{
+  "2458293810740322303": {
+    "team_name": "Berlin Makaken - UEB",
+    "abbreviation": "BMAK",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 39,
+    "total_teams": 64,
+    "current_league_rank": 1,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 20,
+        "league_rank": 2
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 44,
+        "league_rank": 2
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 44,
+        "league_rank": 2
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 41,
+        "league_rank": 1
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 40,
+        "league_rank": 1
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 38,
+        "league_rank": 1
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 38,
+        "league_rank": 1
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 37,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 39,
+        "league_rank": 1
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 38,
+        "league_rank": 1
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 38,
+        "league_rank": 1
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 38,
+        "league_rank": 1
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 37,
+        "league_rank": 1
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 39,
+        "league_rank": 1
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 39,
+        "league_rank": 1
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 39,
+        "league_rank": 1
+      }
+    ]
+  },
+  "2458315718763620351": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HSGL PM",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 46,
+    "total_teams": 64,
+    "current_league_rank": 4,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 21,
+        "league_rank": 3
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 44,
+        "league_rank": 2
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 46,
+        "league_rank": 4
+      }
+    ]
+  },
+  "2453358508558624767": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 41,
+    "total_teams": 64,
+    "current_league_rank": 2,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 19,
+        "league_rank": 1
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 43,
+        "league_rank": 1
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 42,
+        "league_rank": 1
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 44,
+        "league_rank": 2
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 42,
+        "league_rank": 2
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 41,
+        "league_rank": 2
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 41,
+        "league_rank": 2
+      }
+    ]
+  },
+  "2458315210318176255": {
+    "team_name": "AIX Super C(lap)",
+    "abbreviation": "AClap",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 48,
+    "total_teams": 64,
+    "current_league_rank": 6,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 45,
+        "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 48,
+        "league_rank": 6
+      }
+    ]
+  },
+  "2458381228396799999": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "T.E.E.",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 47,
+    "total_teams": 64,
+    "current_league_rank": 5,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 44,
+        "league_rank": 3
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 44,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 47,
+        "league_rank": 5
+      }
+    ]
+  },
+  "2458834202482046975": {
+    "team_name": "PBE Mondhasen",
+    "abbreviation": "PBE",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 44,
+    "total_teams": 64,
+    "current_league_rank": 3,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 43,
+        "league_rank": 3
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 44,
+        "league_rank": 3
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 44,
+        "league_rank": 3
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 44,
+        "league_rank": 3
+      }
+    ]
+  },
+  "2458308178326030335": {
+    "team_name": "DG Lotus",
+    "abbreviation": "DGL",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 49,
+    "total_teams": 64,
+    "current_league_rank": 7,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 45,
+        "league_rank": 3
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 49,
+        "league_rank": 7
+      }
+    ]
+  },
+  "2458312445734109183": {
+    "team_name": "Skill IssUEH",
+    "abbreviation": "UEH",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 54,
+    "total_teams": 64,
+    "current_league_rank": 12,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 48,
+        "league_rank": 6
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 54,
+        "league_rank": 12
+      }
+    ]
+  },
+  "2458310547763941375": {
+    "team_name": "Bremer Wasch Dienst",
+    "abbreviation": "BWD",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 55,
+    "total_teams": 64,
+    "current_league_rank": 13,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 55,
+        "league_rank": 13
+      }
+    ]
+  },
+  "2458316121597951999": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 52,
+    "total_teams": 64,
+    "current_league_rank": 10,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 52,
+        "league_rank": 10
+      }
+    ]
+  },
+  "2453356153042853887": {
+    "team_name": "T\u00dc F\u00fcnf Freunde",
+    "abbreviation": "T\u00dcFF",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 51,
+    "total_teams": 64,
+    "current_league_rank": 9,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 22,
+        "league_rank": 4
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 51,
+        "league_rank": 9
+      }
+    ]
+  },
+  "2459096406543218687": {
+    "team_name": "ESUG PlatParty",
+    "abbreviation": "ESUG PP",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 60,
+    "total_teams": 64,
+    "current_league_rank": 18,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 46,
+        "league_rank": 4
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 60,
+        "league_rank": 18
+      }
+    ]
+  },
+  "2458316842195173375": {
+    "team_name": "UKGrrr S\u00fc\u00dfm\u00e4use",
+    "abbreviation": "UKGS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 61,
+    "total_teams": 64,
+    "current_league_rank": 19,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 61,
+        "league_rank": 19
+      }
+    ]
+  },
+  "2458305389242806271": {
+    "team_name": "Hamburger Hai Noon",
+    "abbreviation": "HN",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 53,
+    "total_teams": 64,
+    "current_league_rank": 11,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 53,
+        "league_rank": 11
+      }
+    ]
+  },
+  "2458320445761081343": {
+    "team_name": "LES Leutzscher Lappen",
+    "abbreviation": "LES LL",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 58,
+    "total_teams": 64,
+    "current_league_rank": 16,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 58,
+        "league_rank": 16
+      }
+    ]
+  },
+  "2458313152067667967": {
+    "team_name": "BeK F\u00f6rdeschwimmer",
+    "abbreviation": "BeK F\u00f6S",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 50,
+    "total_teams": 64,
+    "current_league_rank": 8,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 53,
+        "league_rank": 11
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 51,
+        "league_rank": 9
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 52,
+        "league_rank": 10
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 50,
+        "league_rank": 8
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 50,
+        "league_rank": 8
+      }
+    ]
+  },
+  "2458311937543841791": {
+    "team_name": "LUNA Nova",
+    "abbreviation": "LUNV",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 64,
+    "total_teams": 64,
+    "current_league_rank": 22,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 64,
+        "league_rank": 22
+      }
+    ]
+  },
+  "2453355658618331135": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 56,
+    "total_teams": 64,
+    "current_league_rank": 14,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 56,
+        "league_rank": 14
+      }
+    ]
+  },
+  "2458309605046794239": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSPZ",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 57,
+    "total_teams": 64,
+    "current_league_rank": 15,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 57,
+        "league_rank": 15
+      }
+    ]
+  },
+  "2458317276939200511": {
+    "team_name": "Purrfect Aim",
+    "abbreviation": "purr",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 59,
+    "total_teams": 64,
+    "current_league_rank": 17,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 47,
+        "league_rank": 5
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 49,
+        "league_rank": 7
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 54,
+        "league_rank": 12
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 61,
+        "league_rank": 19
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 58,
+        "league_rank": 16
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 59,
+        "league_rank": 17
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 59,
+        "league_rank": 17
+      }
+    ]
+  },
+  "2458301179344383999": {
+    "team_name": "UKG Gopniki",
+    "abbreviation": "UKGG",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 62,
+    "total_teams": 64,
+    "current_league_rank": 20,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 23,
+        "league_rank": 5
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 55,
+        "league_rank": 13
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 57,
+        "league_rank": 15
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 62,
+        "league_rank": 20
+      }
+    ]
+  },
+  "2459148916221290495": {
+    "team_name": "BUW Strays",
+    "abbreviation": "BUWS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_overall_rank": 63,
+    "total_teams": 64,
+    "current_league_rank": 21,
+    "league_teams": 22,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 24,
+        "league_rank": 6
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 56,
+        "league_rank": 14
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 60,
+        "league_rank": 18
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 62,
+        "league_rank": 20
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 64,
+        "league_rank": 22
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 63,
+        "league_rank": 21
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 63,
+        "league_rank": 21
+      }
+    ]
+  },
+  "2459102748088823807": {
+    "team_name": "RUB Goats Venom",
+    "abbreviation": "RUBGV",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 29,
+    "total_teams": 64,
+    "current_league_rank": 4,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 18,
+        "league_rank": 9
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 29,
+        "league_rank": 4
+      }
+    ]
+  },
+  "2458296557184772095": {
+    "team_name": "UKG Fehler",
+    "abbreviation": "UKGF",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 27,
+    "total_teams": 64,
+    "current_league_rank": 2,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 13,
+        "league_rank": 4
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 28,
+        "league_rank": 2
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 28,
+        "league_rank": 3
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 27,
+        "league_rank": 2
+      }
+    ]
+  },
+  "2458269009974116351": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGL FEN",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 30,
+    "total_teams": 64,
+    "current_league_rank": 5,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 10,
+        "league_rank": 1
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 27,
+        "league_rank": 1
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 27,
+        "league_rank": 1
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 25,
+        "league_rank": 1
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 23,
+        "league_rank": 1
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 30,
+        "league_rank": 5
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 30,
+        "league_rank": 5
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 30,
+        "league_rank": 5
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 30,
+        "league_rank": 5
+      }
+    ]
+  },
+  "2458287164429412351": {
+    "team_name": "Bielefeld Sapphire",
+    "abbreviation": "BIAS",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 31,
+    "total_teams": 64,
+    "current_league_rank": 6,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 42,
+        "league_rank": 16
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 31,
+        "league_rank": 6
+      }
+    ]
+  },
+  "2458292097719058431": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 38,
+    "total_teams": 64,
+    "current_league_rank": 12,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 14,
+        "league_rank": 5
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 40,
+        "league_rank": 14
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 40,
+        "league_rank": 14
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 38,
+        "league_rank": 11
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 38,
+        "league_rank": 12
+      }
+    ]
+  },
+  "2453358092537442303": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMW Medics",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 36,
+    "total_teams": 64,
+    "current_league_rank": 10,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 36,
+        "league_rank": 10
+      }
+    ]
+  },
+  "2458291728097167359": {
+    "team_name": "LES GOOO",
+    "abbreviation": "LESGO",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 42,
+    "total_teams": 64,
+    "current_league_rank": 14,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 16,
+        "league_rank": 7
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 39,
+        "league_rank": 13
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 43,
+        "league_rank": 16
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 43,
+        "league_rank": 16
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 42,
+        "league_rank": 15
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 46,
+        "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 44,
+        "league_rank": 16
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 44,
+        "league_rank": 16
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 44,
+        "league_rank": 16
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 44,
+        "league_rank": 16
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 42,
+        "league_rank": 14
+      }
+    ]
+  },
+  "2458303410449139711": {
+    "team_name": "Hamburger Haiground",
+    "abbreviation": "HG",
+    "league": "3. Liga",
+    "group": "A",
+    "current_overall_rank": 43,
+    "total_teams": 64,
+    "current_league_rank": 15,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 39,
+        "league_rank": 13
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 43,
+        "league_rank": 16
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 45,
+        "league_rank": 16
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 44,
+        "league_rank": 16
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 45,
+        "league_rank": 16
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 45,
+        "league_rank": 16
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 45,
+        "league_rank": 16
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 43,
+        "league_rank": 15
+      }
+    ]
+  },
+  "2458383164153321471": {
+    "team_name": "Bremer Bestattungs Dienst",
+    "abbreviation": "BBD",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 24,
+    "total_teams": 64,
+    "current_league_rank": 1,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 41,
+        "league_rank": 15
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 28,
+        "league_rank": 2
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 27,
+        "league_rank": 2
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 24,
+        "league_rank": 1
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 24,
+        "league_rank": 1
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 24,
+        "league_rank": 1
+      }
+    ]
+  },
+  "2458290726156562431": {
+    "team_name": "Mogontiacum",
+    "abbreviation": "UEM",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 28,
+    "total_teams": 64,
+    "current_league_rank": 3,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 28,
+        "league_rank": 2
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 30,
+        "league_rank": 4
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 26,
+        "league_rank": 1
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 29,
+        "league_rank": 4
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 28,
+        "league_rank": 3
+      }
+    ]
+  },
+  "2459096138888755199": {
+    "team_name": "ESUG L\u00fcckenf\u00fcller",
+    "abbreviation": "ESUG LF",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 34,
+    "total_teams": 64,
+    "current_league_rank": 8,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 17,
+        "league_rank": 8
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 36,
+        "league_rank": 10
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 41,
+        "league_rank": 15
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 34,
+        "league_rank": 8
+      }
+    ]
+  },
+  "2458289262839339007": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 33,
+    "total_teams": 64,
+    "current_league_rank": 7,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 40,
+        "league_rank": 14
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 33,
+        "league_rank": 7
+      }
+    ]
+  },
+  "2453354098630838271": {
+    "team_name": "404 Average Cookie Enjoyer",
+    "abbreviation": "404 KEKS",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 35,
+    "total_teams": 64,
+    "current_league_rank": 9,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 29,
+        "league_rank": 3
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 28,
+        "league_rank": 2
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 35,
+        "league_rank": 9
+      }
+    ]
+  },
+  "2458295283315978239": {
+    "team_name": "Aix AuHuur",
+    "abbreviation": "AAH",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 40,
+    "total_teams": 64,
+    "current_league_rank": 13,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 15,
+        "league_rank": 6
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 32,
+        "league_rank": 6
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 31,
+        "league_rank": 5
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 35,
+        "league_rank": 9
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 38,
+        "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 40,
+        "league_rank": 13
+      }
+    ]
+  },
+  "2458297854066604031": {
+    "team_name": "UKG Gl\u00fccksb\u00e4rchis",
+    "abbreviation": "UKGGB",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 37,
+    "total_teams": 64,
+    "current_league_rank": 11,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 11,
+        "league_rank": 2
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 33,
+        "league_rank": 7
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 39,
+        "league_rank": 13
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 42,
+        "league_rank": 15
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 41,
+        "league_rank": 14
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 40,
+        "league_rank": 13
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 37,
+        "league_rank": 11
+      }
+    ]
+  },
+  "2458292651146076159": {
+    "team_name": "THM Knights",
+    "abbreviation": "THMK",
+    "league": "3. Liga",
+    "group": "B",
+    "current_overall_rank": 45,
+    "total_teams": 64,
+    "current_league_rank": 16,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 12,
+        "league_rank": 3
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 34,
+        "league_rank": 8
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 37,
+        "league_rank": 11
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 38,
+        "league_rank": 12
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 39,
+        "league_rank": 13
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 39,
+        "league_rank": 12
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 41,
+        "league_rank": 14
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 42,
+        "league_rank": 14
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 44,
+        "league_rank": 15
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 43,
+        "league_rank": 15
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 45,
+        "league_rank": 16
+      }
+    ]
+  },
+  "2453353314820749311": {
+    "team_name": "RUB Goats Kanoqel",
+    "abbreviation": "RUBGK",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 11,
+    "total_teams": 64,
+    "current_league_rank": 1,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 11,
+        "league_rank": 1
+      }
+    ]
+  },
+  "2458283527078658047": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 18,
+    "total_teams": 64,
+    "current_league_rank": 8,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 6,
+        "league_rank": 4
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 18,
+        "league_rank": 8
+      }
+    ]
+  },
+  "2453239214721171455": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 12,
+    "total_teams": 64,
+    "current_league_rank": 2,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 3,
+        "league_rank": 1
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 12,
+        "league_rank": 2
+      }
+    ]
+  },
+  "2458267751790897151": {
+    "team_name": "UwUwutch",
+    "abbreviation": "UwU",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 17,
+    "total_teams": 64,
+    "current_league_rank": 7,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 17,
+        "league_rank": 7
+      }
+    ]
+  },
+  "2453354910522222591": {
+    "team_name": "KIT SC White Lotus",
+    "abbreviation": "KIT\ud804\udc4d",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 19,
+    "total_teams": 64,
+    "current_league_rank": 9,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 19,
+        "league_rank": 9
+      }
+    ]
+  },
+  "2459098645339410431": {
+    "team_name": "LUNA Augsburg",
+    "abbreviation": "LUNA",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 26,
+    "total_teams": 64,
+    "current_league_rank": 15,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 24,
+        "league_rank": 13
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 25,
+        "league_rank": 14
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 26,
+        "league_rank": 15
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 26,
+        "league_rank": 15
+      }
+    ]
+  },
+  "2458266121121003519": {
+    "team_name": "T\u00dc Phoenix",
+    "abbreviation": "T\u00dcP",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 23,
+    "total_teams": 64,
+    "current_league_rank": 13,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 23,
+        "league_rank": 13
+      }
+    ]
+  },
+  "2453342614893223935": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "2. Liga",
+    "group": "A",
+    "current_overall_rank": 25,
+    "total_teams": 64,
+    "current_league_rank": 14,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 9,
+        "league_rank": 7
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 26,
+        "league_rank": 16
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 26,
+        "league_rank": 15
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 25,
+        "league_rank": 14
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 25,
+        "league_rank": 14
+      }
+    ]
+  },
+  "2453356957136621567": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LES CC",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 13,
+    "total_teams": 64,
+    "current_league_rank": 3,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 10,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 11,
+        "league_rank": 1
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 13,
+        "league_rank": 3
+      }
+    ]
+  },
+  "2458301451269550079": {
+    "team_name": "UBTeufelsrochen",
+    "abbreviation": "UBT",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 14,
+    "total_teams": 64,
+    "current_league_rank": 4,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 8,
+        "league_rank": 6
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 14,
+        "league_rank": 4
+      }
+    ]
+  },
+  "2453253901889753087": {
+    "team_name": "HSK Centauri",
+    "abbreviation": "HSKC",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 15,
+    "total_teams": 64,
+    "current_league_rank": 5,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 5,
+        "league_rank": 3
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 12,
+        "league_rank": 2
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 13,
+        "league_rank": 3
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 14,
+        "league_rank": 4
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 15,
+        "league_rank": 5
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 15,
+        "league_rank": 5
+      }
+    ]
+  },
+  "2459106440313382911": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 16,
+    "total_teams": 64,
+    "current_league_rank": 6,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 16,
+        "league_rank": 6
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 16,
+        "league_rank": 6
+      }
+    ]
+  },
+  "2458381349642074111": {
+    "team_name": "BeK Flotten Sprotten",
+    "abbreviation": "BeK FloS",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 21,
+    "total_teams": 64,
+    "current_league_rank": 11,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 4,
+        "league_rank": 2
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 17,
+        "league_rank": 7
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 18,
+        "league_rank": 8
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 19,
+        "league_rank": 9
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 21,
+        "league_rank": 11
+      }
+    ]
+  },
+  "2453246194745919487": {
+    "team_name": "Bremer Rush Dienst",
+    "abbreviation": "BRD",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 20,
+    "total_teams": 64,
+    "current_league_rank": 10,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 7,
+        "league_rank": 5
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 22,
+        "league_rank": 12
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 21,
+        "league_rank": 11
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 20,
+        "league_rank": 10
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 20,
+        "league_rank": 10
+      }
+    ]
+  },
+  "2453351382525351935": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 32,
+    "total_teams": 64,
+    "current_league_rank": 16,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 26,
+        "league_rank": 16
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 27,
+        "league_rank": 16
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 27,
+        "league_rank": 16
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 28,
+        "league_rank": 16
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 28,
+        "league_rank": 16
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 28,
+        "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 30,
+        "league_rank": 16
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 30,
+        "league_rank": 16
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 30,
+        "league_rank": 16
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 30,
+        "league_rank": 16
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 31,
+        "league_rank": 16
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 31,
+        "league_rank": 16
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 31,
+        "league_rank": 16
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 32,
+        "league_rank": 16
+      }
+    ]
+  },
+  "2458290077985910783": {
+    "team_name": "1. ECF Mainhardt",
+    "abbreviation": "ECF MH",
+    "league": "2. Liga",
+    "group": "B",
+    "current_overall_rank": 22,
+    "total_teams": 64,
+    "current_league_rank": 12,
+    "league_teams": 16,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 24,
+        "league_rank": 14
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 26,
+        "league_rank": 15
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 25,
+        "league_rank": 15
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 23,
+        "league_rank": 13
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 26,
+        "league_rank": 15
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 25,
+        "league_rank": 14
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 22,
+        "league_rank": 12
+      }
+    ]
+  },
+  "2453265666845382655": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 1,
+    "total_teams": 64,
+    "current_league_rank": 1,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 1,
+        "league_rank": 1
+      }
+    ]
+  },
+  "2453245312148115455": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 2,
+    "total_teams": 64,
+    "current_league_rank": 2,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 2,
+        "league_rank": 2
+      }
+    ]
+  },
+  "2453250922573823999": {
+    "team_name": "T\u00dc Wyvern",
+    "abbreviation": "T\u00dcW",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 8,
+    "total_teams": 64,
+    "current_league_rank": 8,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 8,
+        "league_rank": 8
+      }
+    ]
+  },
+  "2454052653916420095": {
+    "team_name": "Berlin B\u00fcrgergeld",
+    "abbreviation": "BBG",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 6,
+    "total_teams": 64,
+    "current_league_rank": 6,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 6,
+        "league_rank": 6
+      }
+    ]
+  },
+  "2455253298819690495": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE XR",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 3,
+    "total_teams": 64,
+    "current_league_rank": 3,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 3,
+        "league_rank": 3
+      }
+    ]
+  },
+  "2453257645178953727": {
+    "team_name": "DArmadillos",
+    "abbreviation": "DA",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 5,
+    "total_teams": 64,
+    "current_league_rank": 5,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 5,
+        "league_rank": 5
+      }
+    ]
+  },
+  "2453252104580190207": {
+    "team_name": "404 Average Cake Enjoyer",
+    "abbreviation": "404 Cake",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 4,
+    "total_teams": 64,
+    "current_league_rank": 4,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 6,
+        "league_rank": 6
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 4,
+        "league_rank": 4
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 4,
+        "league_rank": 4
+      }
+    ]
+  },
+  "2454504071097526271": {
+    "team_name": "HGI Amber",
+    "abbreviation": "[HGI]",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 9,
+    "total_teams": 64,
+    "current_league_rank": 9,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 9,
+        "league_rank": 9
+      }
+    ]
+  },
+  "2454502608426256383": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 10,
+    "total_teams": 64,
+    "current_league_rank": 10,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "0",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "1",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 11,
+        "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 10,
+        "league_rank": 10
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 10,
+        "league_rank": 10
+      }
+    ]
+  },
+  "2455253358944854015": {
+    "team_name": "Berlin Monkes - UEB",
+    "abbreviation": "BM",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 7,
+    "total_teams": 64,
+    "current_league_rank": 7,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 5,
+        "league_rank": 5
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 9,
+        "league_rank": 9
+      },
+      {
+        "matchday": "9",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "10",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "12",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "14",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "15",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "16",
+        "overall_rank": 7,
+        "league_rank": 7
+      },
+      {
+        "matchday": "17",
+        "overall_rank": 7,
+        "league_rank": 7
+      }
+    ]
+  }
+}

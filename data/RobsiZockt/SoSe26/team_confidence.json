@@ -1,0 +1,4830 @@
+{
+  "2458293810740322303": {
+    "team_name": "Berlin Makaken - UEB",
+    "abbreviation": "BMAK",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.798305,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.633624
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.597399
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.544526
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.581233
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.653396
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.682663
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.718466
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.732647
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.748348
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.756067
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.783343
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.770134
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.798305
+      }
+    ]
+  },
+  "2458315718763620351": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HSGL PM",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.809899,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.795253
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.752535
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.640806
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.548055
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.630687
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.709637
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802241
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.846353
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.839079
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.788073
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802874
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.782443
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.809899
+      }
+    ]
+  },
+  "2453358508558624767": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.560022,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.59768
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.562066
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.512512
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.612441
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.578342
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.505468
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.555681
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.593009
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.631538
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.654391
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.58055
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.591151
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.560022
+      }
+    ]
+  },
+  "2458315210318176255": {
+    "team_name": "AIX Super C(lap)",
+    "abbreviation": "AClap",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.812311,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.808598
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.714134
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.601131
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.777091
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.671958
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.721097
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.661039
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.70903
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.812311
+      }
+    ]
+  },
+  "2458381228396799999": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "T.E.E.",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.802549,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.808598
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.889946
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.790847
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.643194
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.59238
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.679433
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.618988
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.723947
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802549
+      }
+    ]
+  },
+  "2458834202482046975": {
+    "team_name": "PBE Mondhasen",
+    "abbreviation": "PBE",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.578946,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.96741
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.952081
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.879705
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802127
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.83771
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.74081
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.786521
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.699213
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.66063
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.587083
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.616353
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.578946
+      }
+    ]
+  },
+  "2458308178326030335": {
+    "team_name": "DG Lotus",
+    "abbreviation": "DGL",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.875847,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.675034
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.638722
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.784379
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.704605
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.823694
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.779932
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.834783
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802756
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.825636
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.806496
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.875847
+      }
+    ]
+  },
+  "2458312445734109183": {
+    "team_name": "Skill IssUEH",
+    "abbreviation": "UEH",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.960121,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.808598
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.714134
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.837737
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.9275
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.896315
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.933441
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.957501
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.956347
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.948375
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.95204
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.960121
+      }
+    ]
+  },
+  "2458310547763941375": {
+    "team_name": "Bremer Wasch Dienst",
+    "abbreviation": "BWD",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.967519,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.954432
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.974799
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.942973
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.879113
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.916977
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.895201
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.948588
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.978618
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.977903
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.968451
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.967519
+      }
+    ]
+  },
+  "2458316121597951999": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.946224,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.96741
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.952081
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.983331
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.970362
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.940591
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.89898
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.910632
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.938512
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.934189
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.936549
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.946224
+      }
+    ]
+  },
+  "2453356153042853887": {
+    "team_name": "T\u00dc F\u00fcnf Freunde",
+    "abbreviation": "T\u00dcFF",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.951204,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.799895
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.920376
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.884559
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.954668
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.94133
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.967302
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.979476
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.974756
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.961367
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.934626
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.939828
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.951204
+      }
+    ]
+  },
+  "2459096406543218687": {
+    "team_name": "ESUG PlatParty",
+    "abbreviation": "ESUG PP",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.988064,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.683213
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.861507
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.952328
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.916408
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.967654
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.981833
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.98931
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.988674
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.988064
+      }
+    ]
+  },
+  "2458316842195173375": {
+    "team_name": "UKGrrr S\u00fc\u00dfm\u00e4use",
+    "abbreviation": "UKGS",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.998084,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.96741
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99398
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.991616
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.983484
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.990891
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.989817
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.995159
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.996367
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.998084
+      }
+    ]
+  },
+  "2458305389242806271": {
+    "team_name": "Hamburger Hai Noon",
+    "abbreviation": "HN",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.958499,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.808598
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.92089
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.893012
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.927187
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.970228
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.960659
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.932654
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.965083
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.950763
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.953771
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.958499
+      }
+    ]
+  },
+  "2458320445761081343": {
+    "team_name": "LES Leutzscher Lappen",
+    "abbreviation": "LES LL",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.986903,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.931539
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.849811
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.802665
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.88902
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.872218
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.938546
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.92506
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.961625
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.978032
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.987233
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.986903
+      }
+    ]
+  },
+  "2458313152067667967": {
+    "team_name": "BeK F\u00f6rdeschwimmer",
+    "abbreviation": "BeK F\u00f6S",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.932567,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.808598
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.92089
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.845914
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.943165
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.908239
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.884887
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.855924
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.870347
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.89815
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.944309
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.932567
+      }
+    ]
+  },
+  "2458311937543841791": {
+    "team_name": "LUNA Nova",
+    "abbreviation": "LUNV",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.999986,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.96741
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99398
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999098
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.996867
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.998935
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999593
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999847
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999894
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999935
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99998
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999986
+      }
+    ]
+  },
+  "2453355658618331135": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.974053,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.935078
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.915286
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.964078
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.986657
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.983843
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.992666
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.991958
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.989744
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.993476
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.986603
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.974053
+      }
+    ]
+  },
+  "2458309605046794239": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSPZ",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.979914,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.96741
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.992057
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.974652
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.993906
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.985548
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.981357
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.975456
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.958111
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.961533
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.97085
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.979914
+      }
+    ]
+  },
+  "2458317276939200511": {
+    "team_name": "Purrfect Aim",
+    "abbreviation": "purr",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.988067,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.683213
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.809342
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.9258
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.973736
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.992735
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99151
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.995654
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.990497
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.988067
+      }
+    ]
+  },
+  "2458301179344383999": {
+    "team_name": "UKG Gopniki",
+    "abbreviation": "UKGG",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.999159,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.810674
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.925411
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.969835
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.990701
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.997277
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.996532
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.998303
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99798
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.998884
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999159
+      }
+    ]
+  },
+  "2459148916221290495": {
+    "team_name": "BUW Strays",
+    "abbreviation": "BUWS",
+    "league": "4. Liga",
+    "group": "N",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.999951,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.810674
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.925411
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.974877
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.994169
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.998907
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999635
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999826
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999908
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999943
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.99996
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999938
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.999951
+      }
+    ]
+  },
+  "2459102748088823807": {
+    "team_name": "RUB Goats Venom",
+    "abbreviation": "RUBGV",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.71974,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.508142
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.710887
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.821126
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.858737
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.881296
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.887939
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.857456
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.799355
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.725323
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.683026
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.701094
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.71974
+      }
+    ]
+  },
+  "2458296557184772095": {
+    "team_name": "UKG Fehler",
+    "abbreviation": "UKGF",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.612963,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.748847
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.791782
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.742275
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.739992
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.7161
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.583628
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.745694
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.738395
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.809556
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.718068
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.612963
+      }
+    ]
+  },
+  "2458269009974116351": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGL FEN",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.796925,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.572575
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.539056
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.518218
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.513724
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.519935
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.645994
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.6248
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.756396
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.733203
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.762714
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.796925
+      }
+    ]
+  },
+  "2458287164429412351": {
+    "team_name": "Bielefeld Sapphire",
+    "abbreviation": "BIAS",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.85257,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.515817
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.70694
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.801935
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.801956
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.835876
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.835303
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.881901
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.898165
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.862962
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.881799
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.85257
+      }
+    ]
+  },
+  "2458292097719058431": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.798345,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.748847
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.756925
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.662984
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.59288
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.700235
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.646987
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.703438
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.694847
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.765762
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.773962
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.798345
+      }
+    ]
+  },
+  "2453358092537442303": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMW Medics",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.841402,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.659535
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.778547
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.797514
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.777777
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.839059
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.859653
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.827982
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.808583
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.815859
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.841402
+      }
+    ]
+  },
+  "2458291728097167359": {
+    "team_name": "LES GOOO",
+    "abbreviation": "LESGO",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.524097,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.660547
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.629561
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.50406
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.509342
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.514747
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.540334
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.604372
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.692985
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.594486
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.50369
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.52595
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.524097
+      }
+    ]
+  },
+  "2458303410449139711": {
+    "team_name": "Hamburger Haiground",
+    "abbreviation": "HG",
+    "league": "3. Liga",
+    "group": "A",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.562686,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.650719
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.648784
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.581753
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.557197
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.604798
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.639402
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.533191
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.587566
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.677997
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.655965
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.562686
+      }
+    ]
+  },
+  "2458383164153321471": {
+    "team_name": "Bremer Bestattungs Dienst",
+    "abbreviation": "BBD",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.538514,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.490057
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.74417
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.709192
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.684434
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.67502
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.584945
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.547913
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.690807
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.572535
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.538514
+      }
+    ]
+  },
+  "2458290726156562431": {
+    "team_name": "Mogontiacum",
+    "abbreviation": "UEM",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.644609,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.636258
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.764254
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.747595
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.739999
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.704041
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.782341
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.755227
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.690012
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.741599
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.724692
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.644609
+      }
+    ]
+  },
+  "2459096138888755199": {
+    "team_name": "ESUG L\u00fcckenf\u00fcller",
+    "abbreviation": "ESUG LF",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.904767,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.520522
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.73217
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.613137
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.746346
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.851982
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.883311
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.893077
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.90037
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.903389
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.904778
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.904767
+      }
+    ]
+  },
+  "2458289262839339007": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.894225,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.555038
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.758984
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.824039
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.844218
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.862568
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.876091
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.889489
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.892407
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.894298
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.894225
+      }
+    ]
+  },
+  "2453354098630838271": {
+    "team_name": "404 Average Cookie Enjoyer",
+    "abbreviation": "404 KEKS",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.859963,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.636258
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.530516
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.762939
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.828671
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.85277
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.84517
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.877917
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.866009
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.86696
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.859963
+      }
+    ]
+  },
+  "2458295283315978239": {
+    "team_name": "Aix AuHuur",
+    "abbreviation": "AAH",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.568756,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.690546
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.81044
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.858732
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.860997
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.857751
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.835014
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.757671
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.725728
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.667208
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.679007
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.641631
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.568756
+      }
+    ]
+  },
+  "2458297854066604031": {
+    "team_name": "UKG Gl\u00fccksb\u00e4rchis",
+    "abbreviation": "UKGGB",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.806753,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.773488
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.774633
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.664529
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.543463
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.509833
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.522916
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.633576
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.707451
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.748675
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.767542
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.806753
+      }
+    ]
+  },
+  "2458292651146076159": {
+    "team_name": "THM Knights",
+    "abbreviation": "THMK",
+    "league": "3. Liga",
+    "group": "B",
+    "predicted_league": "4. Liga",
+    "current_confidence": 0.622129,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.773488
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.774633
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.731032
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.681697
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.665943
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.654752
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.624489
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.552975
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.555614
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.592112
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.571712
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "4. Liga",
+        "confidence": 0.622129
+      }
+    ]
+  },
+  "2453353314820749311": {
+    "team_name": "RUB Goats Kanoqel",
+    "abbreviation": "RUBGK",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.751341,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.764786
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.771864
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.749724
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.748891
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.7158
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.70734
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.840632
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.804331
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.786861
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.732089
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.751341
+      }
+    ]
+  },
+  "2458283527078658047": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.941469,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.787126
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.763252
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.852806
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.861132
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.856888
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.858229
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.917413
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.921274
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.937545
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.941469
+      }
+    ]
+  },
+  "2453239214721171455": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.789343,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.835133
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.832732
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.903983
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.895764
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.896148
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.893005
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.890949
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.841623
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.776977
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.784683
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.762908
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.789343
+      }
+    ]
+  },
+  "2458267751790897151": {
+    "team_name": "UwUwutch",
+    "abbreviation": "UwU",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.940104,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.783997
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.815493
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.857991
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.897349
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.906728
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.915747
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.918095
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.936992
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.940104
+      }
+    ]
+  },
+  "2453354910522222591": {
+    "team_name": "KIT SC White Lotus",
+    "abbreviation": "KIT\ud804\udc4d",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.851832,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.783997
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.70432
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.803221
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.760663
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.742404
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.735157
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.711618
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.826935
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.832737
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.851832
+      }
+    ]
+  },
+  "2459098645339410431": {
+    "team_name": "LUNA Augsburg",
+    "abbreviation": "LUNA",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.581828,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.608743
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.576252
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.54034
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.51592
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.737585
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.567001
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.546301
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.602469
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.537257
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.581828
+      }
+    ]
+  },
+  "2458266121121003519": {
+    "team_name": "T\u00dc Phoenix",
+    "abbreviation": "T\u00dcP",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.520035,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.608743
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.816463
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.825152
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.812394
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.677939
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.66177
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.747202
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.665528
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.700152
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.583942
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.520035
+      }
+    ]
+  },
+  "2453342614893223935": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "2. Liga",
+    "group": "A",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.555172,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.626896
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.602085
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.559013
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.522969
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.535407
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.550716
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.621302
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.539196
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.618946
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.520416
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.522761
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.555172
+      }
+    ]
+  },
+  "2453356957136621567": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LES CC",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.842004,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.783997
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.792424
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.732454
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.698294
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.696475
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.689714
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.642316
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.765486
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.789834
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.842004
+      }
+    ]
+  },
+  "2458301451269550079": {
+    "team_name": "UBTeufelsrochen",
+    "abbreviation": "UBT",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.940371,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.721008
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.854146
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.888212
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.911184
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.903292
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.892361
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.892514
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.913965
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.933324
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.929357
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.940371
+      }
+    ]
+  },
+  "2453253901889753087": {
+    "team_name": "HSK Centauri",
+    "abbreviation": "HSKC",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.940211,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.873139
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.858915
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.856288
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.902733
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.931558
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.934808
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.935958
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.936275
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.927707
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.940211
+      }
+    ]
+  },
+  "2459106440313382911": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.944566,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.783997
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.811363
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.782183
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.829255
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.887954
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.873996
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.921824
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.942235
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.944566
+      }
+    ]
+  },
+  "2458381349642074111": {
+    "team_name": "BeK Flotten Sprotten",
+    "abbreviation": "BeK FloS",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.817694,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.821913
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.859442
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.894181
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.908092
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.917497
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.918794
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.92641
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.906286
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.864473
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.773869
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.801474
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.817694
+      }
+    ]
+  },
+  "2453246194745919487": {
+    "team_name": "Bremer Rush Dienst",
+    "abbreviation": "BRD",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.827261,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.801988
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.703826
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.655039
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.738244
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.795166
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.750382
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.745709
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.72991
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.796591
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.802568
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.827261
+      }
+    ]
+  },
+  "2453351382525351935": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "3. Liga",
+    "current_confidence": 0.871931,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.608743
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.540257
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.572617
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.629308
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.648008
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.671046
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.746026
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.787414
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.835345
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.823783
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.871931
+      }
+    ]
+  },
+  "2458290077985910783": {
+    "team_name": "1. ECF Mainhardt",
+    "abbreviation": "ECF MH",
+    "league": "2. Liga",
+    "group": "B",
+    "predicted_league": "2. Liga",
+    "current_confidence": 0.52737,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.608743
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.583718
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.535446
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.55526
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.563471
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.577071
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.507367
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.580752
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.514585
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "3. Liga",
+        "confidence": 0.554787
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.52737
+      }
+    ]
+  },
+  "2453265666845382655": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.999982,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.984659
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.997948
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.998366
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999468
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999623
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999813
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999864
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999757
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.99982
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999893
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999982
+      }
+    ]
+  },
+  "2453245312148115455": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.999968,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.984659
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.994597
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.997076
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.997648
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.998262
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999462
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999727
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999967
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999978
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999985
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.999968
+      }
+    ]
+  },
+  "2453250922573823999": {
+    "team_name": "T\u00dc Wyvern",
+    "abbreviation": "T\u00dcW",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.815697,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.641656
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.52378
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.718012
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.699162
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.672458
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.669046
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.784166
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.77796
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.846935
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.846124
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.851676
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.801316
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.815697
+      }
+    ]
+  },
+  "2454052653916420095": {
+    "team_name": "Berlin B\u00fcrgergeld",
+    "abbreviation": "BBG",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.935235,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.984659
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.821971
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.965862
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.964247
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.984918
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.983526
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.949081
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.955811
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.95166
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.935235
+      }
+    ]
+  },
+  "2455253298819690495": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE XR",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.996731,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.882957
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.869459
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.960016
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.98993
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.995851
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.996448
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.997375
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.998059
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.998871
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.996731
+      }
+    ]
+  },
+  "2453257645178953727": {
+    "team_name": "DArmadillos",
+    "abbreviation": "DA",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.976964,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.882957
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.961656
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.976653
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.955987
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.963487
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.962795
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.961632
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.983279
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.961365
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.977041
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.976964
+      }
+    ]
+  },
+  "2453252104580190207": {
+    "team_name": "404 Average Cake Enjoyer",
+    "abbreviation": "404 Cake",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.980605,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.984659
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.978542
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.932608
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.957603
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.948364
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.965549
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.970069
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.95428
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.954509
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.98129
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.980605
+      }
+    ]
+  },
+  "2454504071097526271": {
+    "team_name": "HGI Amber",
+    "abbreviation": "[HGI]",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.783435,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.882957
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.822426
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.813967
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.916444
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.896168
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.799274
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.798591
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.791605
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.662865
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.694926
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.783435
+      }
+    ]
+  },
+  "2454502608426256383": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.531688,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.645959
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.598992
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.630911
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.63641
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.642316
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.660597
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.667788
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.68278
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.698698
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.535767
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.516869
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "2. Liga",
+        "confidence": 0.512216
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.531688
+      }
+    ]
+  },
+  "2455253358944854015": {
+    "team_name": "Berlin Monkes - UEB",
+    "abbreviation": "BM",
+    "league": "1. Liga",
+    "group": "N",
+    "predicted_league": "1. Liga",
+    "current_confidence": 0.913932,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.882957
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.915923
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.839601
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.74781
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.745718
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.710154
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.863956
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.787586
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.888795
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.897822
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "predicted_league": "1. Liga",
+        "confidence": 0.913932
+      }
+    ]
+  }
+}

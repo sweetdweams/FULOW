@@ -1,0 +1,4068 @@
+{
+  "2458293810740322303": {
+    "team_name": "Berlin Makaken - UEB",
+    "abbreviation": "BMAK",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 1180.92,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 917.02
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 945.16
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 981.29
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1058.62
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1100.3
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1116.48
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1136.98
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1144.61
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1153.36
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 1157.3
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1174.34
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1162.58
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1180.92
+      }
+    ]
+  },
+  "2458315718763620351": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HSGL PM",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 832.1,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 767.14
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 821.33
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 916.12
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 979.5
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 931.17
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 884.79
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 822.83
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 790.3
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 799.33
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 842.29
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 833.17
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 849.78
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 832.1
+      }
+    ]
+  },
+  "2453358508558624767": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 1039.46,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 942.37
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 968.51
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1017.91
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 941.92
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 963.83
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1005.96
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1039.65
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1059.4
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1079.73
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 1091.65
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1050.75
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1055.92
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1039.46
+      }
+    ]
+  },
+  "2458315210318176255": {
+    "team_name": "AIX Super C(lap)",
+    "abbreviation": "AClap",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 819.44,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 717.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 842.1
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 940.09
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 816.59
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 902.34
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 873.59
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 916.33
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 889.22
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 819.44
+      }
+    ]
+  },
+  "2458381228396799999": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "T.E.E.",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 827.7,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 717.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 646.62
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 790.36
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 915.87
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 952.4
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 901.21
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 941.3
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 879.46
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 827.7
+      }
+    ]
+  },
+  "2458834202482046975": {
+    "team_name": "PBE Mondhasen",
+    "abbreviation": "PBE",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 968.2,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 392.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 517.47
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 691.55
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 794.69
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 770.01
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 858.82
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 830.1
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 894.4
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 920.08
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 962.63
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 947.57
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 968.2
+      }
+    ]
+  },
+  "2458308178326030335": {
+    "team_name": "DG Lotus",
+    "abbreviation": "DGL",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 769.27,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 859.48
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 900.6
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 794.79
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 872.87
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 786.07
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 831.39
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 792.25
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 824.15
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 808.98
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 827.3
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 769.27
+      }
+    ]
+  },
+  "2458312445734109183": {
+    "team_name": "Skill IssUEH",
+    "abbreviation": "UEH",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 643.2,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 717.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 842.1
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 744.1
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 642.98
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 709.38
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 665.77
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 627.47
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 635.57
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 660.61
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 656.24
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 643.2
+      }
+    ]
+  },
+  "2458310547763941375": {
+    "team_name": "Bremer Wasch Dienst",
+    "abbreviation": "BWD",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 621.32,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 453.36
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 412.39
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 576.08
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 708.66
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 670.72
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 716.14
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 641.21
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 563.16
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 572.65
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 614.6
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 621.32
+      }
+    ]
+  },
+  "2458316121597951999": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 668.77,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 392.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 517.47
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 435.76
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 534.36
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 634.91
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 714.69
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 704.58
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 669.87
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 683.11
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 681.6
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 668.77
+      }
+    ]
+  },
+  "2453356153042853887": {
+    "team_name": "T\u00dc F\u00fcnf Freunde",
+    "abbreviation": "T\u00dcFF",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 669.74,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 760.8
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 620.24
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 702.52
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 596.09
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 642.51
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 592.81
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 560.01
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 588.79
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 635.99
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 692.96
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 686.95
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 669.74
+      }
+    ]
+  },
+  "2459096406543218687": {
+    "team_name": "ESUG PlatParty",
+    "abbreviation": "ESUG PP",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 524.73,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 852.41
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 697.68
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 568.33
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 666.38
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 571.44
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 531.38
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 499.15
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 513.04
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 524.73
+      }
+    ]
+  },
+  "2458316842195173375": {
+    "team_name": "UKGrrr S\u00fc\u00dfm\u00e4use",
+    "abbreviation": "UKGS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 388.35,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 392.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 267.9
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 365.9
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 475.29
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 442.48
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 472.43
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 430.59
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 419.16
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 388.35
+      }
+    ]
+  },
+  "2458305389242806271": {
+    "team_name": "Hamburger Hai Noon",
+    "abbreviation": "HN",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 646.92,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 717.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 592.53
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 674.24
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 638.58
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 555.52
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 603.38
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 674.18
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 614.15
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 657.04
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 653.55
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 646.92
+      }
+    ]
+  },
+  "2458320445761081343": {
+    "team_name": "LES Leutzscher Lappen",
+    "abbreviation": "LES LL",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 547.31,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 495.88
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 700.93
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 777.78
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 700.16
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 734.14
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 651.58
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 686.2
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 622.58
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 579.06
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 541.12
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 547.31
+      }
+    ]
+  },
+  "2458313152067667967": {
+    "team_name": "BeK F\u00f6rdeschwimmer",
+    "abbreviation": "BeK F\u00f6S",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 698.39,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 717.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 592.53
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 734.11
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 608.38
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 689.88
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 733.01
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 772.53
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 761.96
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 736.59
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 672.83
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 698.39
+      }
+    ]
+  },
+  "2458311937543841791": {
+    "team_name": "LUNA Nova",
+    "abbreviation": "LUNV",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 129.47,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 392.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 267.9
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 169.91
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 315.02
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 268.53
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 233.01
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 199.63
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 191.03
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 178.36
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 136.24
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 129.47
+      }
+    ]
+  },
+  "2453355658618331135": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 601.72,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 490.76
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 595.73
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 516.64
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 447.91
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 493.95
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 446.14
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 468.93
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 503.54
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 478.66
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 541.05
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 601.72
+      }
+    ]
+  },
+  "2458309605046794239": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSPZ",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 581.38,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 392.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 293.01
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 476.09
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 373.47
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 481.19
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 527.76
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 569.39
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 631.82
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 627.24
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 607.62
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 581.38
+      }
+    ]
+  },
+  "2458317276939200511": {
+    "team_name": "Purrfect Aim",
+    "abbreviation": "purr",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 527.48,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 852.41
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 757.95
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 626.61
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 528.08
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 429.36
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 462.57
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 427.05
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 498.2
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 527.48
+      }
+    ]
+  },
+  "2458301179344383999": {
+    "team_name": "UKG Gopniki",
+    "abbreviation": "UKGG",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 354.52,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 749.16
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 610.8
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 528.63
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 435.99
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 360.2
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 400.49
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 366.44
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 391.72
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 364.76
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 354.52
+      }
+    ]
+  },
+  "2459148916221290495": {
+    "team_name": "BUW Strays",
+    "abbreviation": "BUWS",
+    "league": "4. Liga",
+    "group": "N",
+    "current_rating": 203.56,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 749.16
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 610.8
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 501.01
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 385.62
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 280.99
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 237.44
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 213.29
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 194.16
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 181.48
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 173.27
+      },
+      {
+        "matchday": "10",
+        "date": "10.06.2026",
+        "rating": 209.51
+      },
+      {
+        "matchday": "12",
+        "date": "17.06.2026",
+        "rating": 203.56
+      }
+    ]
+  },
+  "2459102748088823807": {
+    "team_name": "RUB Goats Venom",
+    "abbreviation": "RUBGV",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1611.01,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1018.39
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1173.98
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1278.21
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1322.78
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1375.08
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1388.27
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1474.88
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1543.03
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1601.68
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1630.66
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1620.99
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1611.01
+      }
+    ]
+  },
+  "2458296557184772095": {
+    "team_name": "UKG Fehler",
+    "abbreviation": "UKGF",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1670.26,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1282.69
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1427.27
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1542.92
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1554.22
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1585.25
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1680.97
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1575.84
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1584.61
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1533.64
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1605.5
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1670.26
+      }
+    ]
+  },
+  "2458269009974116351": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGL FEN",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1551.89,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1670.3
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1700.9
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1717.3
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1741.2
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1744.88
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1639.88
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1656.31
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1570.78
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1592.31
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1574.33
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1551.89
+      }
+    ]
+  },
+  "2458287164429412351": {
+    "team_name": "Bielefeld Sapphire",
+    "abbreviation": "BIAS",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1501.16,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 995.06
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1206.45
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1290.89
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1254.41
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1282.86
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1264.95
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1331.34
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1375.38
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1472.75
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1453.65
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1501.16
+      }
+    ]
+  },
+  "2458292097719058431": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1186.29,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1282.69
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1249.09
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1125.86
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1069.22
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1136.69
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1096.38
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1129.08
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1121.7
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1166.53
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1170.85
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1186.29
+      }
+    ]
+  },
+  "2453358092537442303": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMW Medics",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1230.67,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1534.28
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1340.6
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1309.15
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1223.94
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1278.39
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1296.93
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1234.73
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1207.53
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1211.69
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1230.67
+      }
+    ]
+  },
+  "2458291728097167359": {
+    "team_name": "LES GOOO",
+    "abbreviation": "LESGO",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 1021.52,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1130.14
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1099.53
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1012.61
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1003.35
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1000.21
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 985.51
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 949.63
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 898.92
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 957.72
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1011.12
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 995.47
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1021.52
+      }
+    ]
+  },
+  "2458303410449139711": {
+    "team_name": "Hamburger Haiground",
+    "abbreviation": "HG",
+    "league": "3. Liga",
+    "group": "A",
+    "current_rating": 976.02,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1176.85
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1152.82
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1071.82
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 972.43
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 944.17
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 924.6
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 990.07
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 960.08
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 909.41
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 923.95
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 976.02
+      }
+    ]
+  },
+  "2458383164153321471": {
+    "team_name": "Bremer Bestattungs Dienst",
+    "abbreviation": "BBD",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1710.69,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1018.67
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1290.58
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1543.33
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1591.99
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1606.78
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1677.94
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1702.83
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1616.75
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1690.9
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1710.69
+      }
+    ]
+  },
+  "2458290726156562431": {
+    "team_name": "Mogontiacum",
+    "abbreviation": "UEM",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1654.4,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1586.22
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1468.28
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1537.57
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1556.56
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1597.48
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1542.83
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1572.55
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1622.37
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1591.39
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1604.84
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1654.4
+      }
+    ]
+  },
+  "2459096138888755199": {
+    "team_name": "ESUG L\u00fcckenf\u00fcller",
+    "abbreviation": "ESUG LF",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1317.06,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1030.69
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1213.02
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1089.97
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1183.41
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1302.31
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1356.03
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1376.92
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1351.56
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1333.36
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1330.21
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1317.06
+      }
+    ]
+  },
+  "2458289262839339007": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1434.73,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1077.54
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1279.59
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1356.76
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1385.42
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1344.0
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1409.89
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1389.47
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1416.85
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1418.5
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1434.73
+      }
+    ]
+  },
+  "2453354098630838271": {
+    "team_name": "404 Average Cookie Enjoyer",
+    "abbreviation": "404 KEKS",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1253.52,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1586.22
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1704.16
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1502.17
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1322.77
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1350.19
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1277.1
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1315.86
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1272.75
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1270.38
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1253.52
+      }
+    ]
+  },
+  "2458295283315978239": {
+    "team_name": "Aix AuHuur",
+    "abbreviation": "AAH",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1044.22,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1155.5
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1277.59
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1343.94
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1303.37
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1279.2
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1236.39
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1163.86
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1138.43
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1100.11
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1106.13
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1083.54
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1044.22
+      }
+    ]
+  },
+  "2458297854066604031": {
+    "team_name": "UKG Gl\u00fccksb\u00e4rchis",
+    "abbreviation": "UKGGB",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 1192.6,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1323.35
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1258.05
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1127.15
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1037.22
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1015.61
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 995.71
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1087.34
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1130.61
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1155.28
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1166.32
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1192.6
+      }
+    ]
+  },
+  "2458292651146076159": {
+    "team_name": "THM Knights",
+    "abbreviation": "THMK",
+    "league": "3. Liga",
+    "group": "B",
+    "current_rating": 945.22,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1323.35
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1258.05
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1177.08
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1127.64
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1113.21
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1103.42
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1081.76
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1038.61
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 979.01
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 959.89
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 971.36
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 945.22
+      }
+    ]
+  },
+  "2453353314820749311": {
+    "team_name": "RUB Goats Kanoqel",
+    "abbreviation": "RUBGK",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 2417.07,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2257.58
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2297.29
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2359.78
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2368.55
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2410.67
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2421.65
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2316.25
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2362.3
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2385.31
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2427.73
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 2417.07
+      }
+    ]
+  },
+  "2458283527078658047": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 2115.13,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2144.57
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1973.07
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2200.4
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2226.7
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2271.15
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2279.77
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2176.03
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2196.55
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2149.34
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2115.13
+      }
+    ]
+  },
+  "2453239214721171455": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 2396.21,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2274.49
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2295.57
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2164.62
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2237.54
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2248.26
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2264.91
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2275.19
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2338.31
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2395.6
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2394.88
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2412.42
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 2396.21
+      }
+    ]
+  },
+  "2458267751790897151": {
+    "team_name": "UwUwutch",
+    "abbreviation": "UwU",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 2116.3,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2162.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2211.97
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2070.54
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2135.55
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2102.2
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2198.29
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2209.63
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2135.51
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2116.3
+      }
+    ]
+  },
+  "2453354910522222591": {
+    "team_name": "KIT SC White Lotus",
+    "abbreviation": "KIT\ud804\udc4d",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 1964.46,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2162.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1910.57
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1986.65
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1918.49
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1894.77
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1885.14
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1863.15
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1948.18
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1950.83
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1964.46
+      }
+    ]
+  },
+  "2459098645339410431": {
+    "team_name": "LUNA Augsburg",
+    "abbreviation": "LUNA",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 1686.24,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1837.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1796.94
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1763.54
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1744.17
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1902.25
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1774.11
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1760.21
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1792.37
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1710.51
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1686.24
+      }
+    ]
+  },
+  "2458266121121003519": {
+    "team_name": "T\u00dc Phoenix",
+    "abbreviation": "T\u00dcP",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 1721.23,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1837.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2089.43
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2027.1
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1976.21
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1848.31
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1833.71
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1887.23
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1827.74
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1846.96
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1777.54
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1721.23
+      }
+    ]
+  },
+  "2453342614893223935": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "2. Liga",
+    "group": "A",
+    "current_rating": 1702.69,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1846.45
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1814.02
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1775.44
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1714.68
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1707.28
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1698.39
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1806.6
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1754.76
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1799.56
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1720.53
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1744.23
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1702.69
+      }
+    ]
+  },
+  "2453356957136621567": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LES CC",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 2347.55,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2162.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2287.1
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2389.86
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2427.34
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2431.25
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2439.01
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2474.9
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2396.29
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2386.01
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2347.55
+      }
+    ]
+  },
+  "2458301451269550079": {
+    "team_name": "UBTeufelsrochen",
+    "abbreviation": "UBT",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 2226.21,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 1917.39
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2055.7
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2098.24
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2154.69
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2235.35
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2270.71
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2275.41
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2251.03
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2221.47
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2243.14
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2226.21
+      }
+    ]
+  },
+  "2453253901889753087": {
+    "team_name": "HSK Centauri",
+    "abbreviation": "HSKC",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 2218.39,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2177.33
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2268.54
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2285.75
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2229.65
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2159.82
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2166.41
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2195.18
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2207.38
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2239.83
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2218.39
+      }
+    ]
+  },
+  "2459106440313382911": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 2118.16,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2162.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2037.53
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1950.25
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1984.94
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2043.45
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2004.06
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2070.81
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2134.36
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2118.16
+      }
+    ]
+  },
+  "2458381349642074111": {
+    "team_name": "BeK Flotten Sprotten",
+    "abbreviation": "BeK FloS",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 1920.08,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2202.03
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2073.74
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2121.0
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2146.78
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2118.06
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2079.86
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2088.99
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2030.07
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1970.56
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1892.19
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1909.86
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1920.08
+      }
+    ]
+  },
+  "2453246194745919487": {
+    "team_name": "Bremer Rush Dienst",
+    "abbreviation": "BRD",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 1929.97,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2020.38
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1881.09
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1834.67
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1888.14
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1926.58
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1885.05
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1879.65
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1866.15
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1910.02
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1913.07
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1929.97
+      }
+    ]
+  },
+  "2453351382525351935": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 1480.67,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1837.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1764.55
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1678.97
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1644.16
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1634.17
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1621.6
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1573.69
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1546.46
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1509.35
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 1526.1
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1480.67
+      }
+    ]
+  },
+  "2458290077985910783": {
+    "team_name": "1. ECF Mainhardt",
+    "abbreviation": "ECF MH",
+    "league": "2. Liga",
+    "group": "B",
+    "current_rating": 1746.55,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 1837.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 1802.98
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 1759.11
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 1692.8
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 1688.49
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 1681.01
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 1736.54
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 1684.65
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 1723.59
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 1701.86
+      },
+      {
+        "matchday": "17",
+        "date": "17.06.2026",
+        "rating": 1746.55
+      }
+    ]
+  },
+  "2453265666845382655": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 3479.2,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 3282.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 3407.1
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 3409.71
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 3448.48
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 3454.09
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 3471.23
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 3475.36
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 3392.09
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 3396.67
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 3409.91
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 3479.2
+      }
+    ]
+  },
+  "2453245312148115455": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 3452.42,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 3282.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 3337.28
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 3359.84
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 3362.83
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 3368.94
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 3410.04
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 3427.91
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 3510.69
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 3516.53
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 3523.26
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 3452.42
+      }
+    ]
+  },
+  "2453250922573823999": {
+    "team_name": "T\u00dc Wyvern",
+    "abbreviation": "T\u00dcW",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2744.57,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2466.17
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2574.57
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2699.27
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2682.85
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2662.41
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2659.05
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2734.38
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2727.51
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2779.53
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2776.69
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2779.95
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2735.67
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 2744.57
+      }
+    ]
+  },
+  "2454052653916420095": {
+    "team_name": "Berlin B\u00fcrgergeld",
+    "abbreviation": "BBG",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2893.97,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 3282.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2856.71
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 3097.65
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 3056.8
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 3115.65
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 3083.24
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2950.21
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2958.67
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2937.5
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2893.97
+      }
+    ]
+  },
+  "2455253298819690495": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE XR",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 3159.05,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2957.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2902.72
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 3045.28
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 3157.91
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 3203.98
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 3206.99
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 3216.71
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 3226.26
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 3246.16
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 3159.05
+      }
+    ]
+  },
+  "2453257645178953727": {
+    "team_name": "DArmadillos",
+    "abbreviation": "DA",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2988.69,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2957.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 3082.47
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 3112.47
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2999.09
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 3009.62
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2995.23
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2980.78
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 3045.49
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2953.94
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2993.41
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2988.69
+      }
+    ]
+  },
+  "2453252104580190207": {
+    "team_name": "404 Average Cake Enjoyer",
+    "abbreviation": "404 Cake",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 3005.46,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 3282.31
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 3157.53
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2973.26
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 3008.64
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2960.75
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2990.64
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2997.76
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2939.07
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2934.51
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 3014.86
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 3005.46
+      }
+    ]
+  },
+  "2454504071097526271": {
+    "team_name": "HGI Amber",
+    "abbreviation": "[HGI]",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2727.96,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2957.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2832.9
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2811.91
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2919.52
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2870.36
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2758.18
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2754.94
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2745.76
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2653.92
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2671.54
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2727.96
+      }
+    ]
+  },
+  "2454502608426256383": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2576.91,
+    "history": [
+      {
+        "matchday": "0",
+        "date": "22.04.2026",
+        "rating": 2670.29
+      },
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2490.56
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2471.36
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2469.22
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2466.83
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2456.94
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2453.84
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2446.07
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2437.71
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2539.41
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2569.37
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2553.3
+      },
+      {
+        "matchday": "16",
+        "date": "17.06.2026",
+        "rating": 2576.91
+      }
+    ]
+  },
+  "2455253358944854015": {
+    "team_name": "Berlin Monkes - UEB",
+    "abbreviation": "BM",
+    "league": "1. Liga",
+    "group": "N",
+    "current_rating": 2855.61,
+    "history": [
+      {
+        "matchday": "1",
+        "date": "22.04.2026",
+        "rating": 2957.69
+      },
+      {
+        "matchday": "2",
+        "date": "22.04.2026",
+        "rating": 2988.92
+      },
+      {
+        "matchday": "3",
+        "date": "29.04.2026",
+        "rating": 2838.21
+      },
+      {
+        "matchday": "4",
+        "date": "06.05.2026",
+        "rating": 2732.88
+      },
+      {
+        "matchday": "5",
+        "date": "13.05.2026",
+        "rating": 2727.86
+      },
+      {
+        "matchday": "6",
+        "date": "20.05.2026",
+        "rating": 2694.36
+      },
+      {
+        "matchday": "7",
+        "date": "27.05.2026",
+        "rating": 2820.69
+      },
+      {
+        "matchday": "8",
+        "date": "03.06.2026",
+        "rating": 2741.95
+      },
+      {
+        "matchday": "9",
+        "date": "03.06.2026",
+        "rating": 2832.88
+      },
+      {
+        "matchday": "14",
+        "date": "17.06.2026",
+        "rating": 2839.92
+      },
+      {
+        "matchday": "15",
+        "date": "17.06.2026",
+        "rating": 2855.61
+      }
+    ]
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "2590375477015050239": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HsGLP",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 1,
+    "longest_streak_matchdays": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "2590325631906181119": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "3. Liga",
+    "group": "B",
+    "longest_winstreak": 4,
+    "current_winstreak": 4,
+    "longest_streak_matchdays": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2592997859432607743": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "2590371840929994751": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "3. Liga",
+    "group": "B",
+    "longest_winstreak": 7,
+    "current_winstreak": 1,
+    "longest_streak_matchdays": [
+      "0",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "2590344744779218943": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSP",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "2590301407059513343": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGLF",
+    "league": "2. Liga",
+    "group": "B",
+    "longest_winstreak": 4,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "2590958367687888895": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "2590351879733934079": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "A",
+    "longest_winstreak": 4,
+    "current_winstreak": 1,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "2590391281190303743": {
+    "team_name": "AIX Au Huur",
+    "abbreviation": "AIXAH",
+    "league": "3. Liga",
+    "group": "A",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590363675853115391": {
+    "team_name": "THM Knights",
+    "abbreviation": "THM",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  "2590340016575748095": {
+    "team_name": "RUB Goats",
+    "abbreviation": "RUBG",
+    "league": "2. Liga",
+    "group": "B",
+    "longest_winstreak": 7,
+    "current_winstreak": 7,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2586525734124064767": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "2590319602359265279": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
+    "longest_streak_matchdays": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590293821056663551": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "3. Liga",
+    "group": "A",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2585145856863547391": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LESCC",
+    "league": "2. Liga",
+    "group": "B",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "2590306783029176319": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 5,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "2590331218635223039": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "3. Liga",
+    "group": "B",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2585108322625959935": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 7,
+    "current_winstreak": 7,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590308275345852415": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 7,
+    "current_winstreak": 7,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2585128015468699647": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590296913800220671": {
+    "team_name": "UEBertrieben gutaussehend",
+    "abbreviation": "UEB",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 1,
+    "longest_streak_matchdays": [
+      "3",
+      "4",
+      "5"
+    ]
+  },
+  "2585138453276159999": {
+    "team_name": "DA Purrgatory",
+    "abbreviation": "DAP",
+    "league": "2. Liga",
+    "group": "B",
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
+    "longest_streak_matchdays": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590382746176030719": {
+    "team_name": "1. ECF SendHelpAgain",
+    "abbreviation": "ECFS",
+    "league": "3. Liga",
+    "group": "A",
+    "longest_winstreak": 9,
+    "current_winstreak": 9,
+    "longest_streak_matchdays": [
+      "0",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ]
+  },
+  "2590958711318716415": {
+    "team_name": "KIT SC Holy Inting Gamblers",
+    "abbreviation": "KITSCH",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "0",
+      "1",
+      "2"
+    ]
+  },
+  "2590352747142187007": {
+    "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
+    "abbreviation": "T\u00dcV",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 6,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "2590401095831134207": {
+    "team_name": "UKG Runaway",
+    "abbreviation": "UKGR",
+    "league": "3. Liga",
+    "group": "B",
+    "longest_winstreak": 7,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ]
+  },
+  "2590366953442781183": {
+    "team_name": "OSGG Pink DinOS",
+    "abbreviation": "OSGG",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 4,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ]
+  },
+  "2590956252586708991": {
+    "team_name": "OVGU Esports",
+    "abbreviation": "OVGU",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "6",
+      "7"
+    ]
+  }
+}

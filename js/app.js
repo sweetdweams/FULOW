@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.14.1-b */
+/* Webseite version = 1.2.14.2-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
@@ -649,9 +649,12 @@ function parseChangelog(text) {
       return;
     }
 
-    const subreleaseMatch = line.match(/^\s*(?:#{1,6}\s+)?(\d+(?:\.\d+)+)\s*$/);
+    const subreleaseMatch = line.match(
+      /^\s*(?:#{2,6}\s+(.+?)|(\d+(?:\.\d+)+(?:-[A-Za-z0-9._-]+)?))\s*$/
+    );
     if (release && subreleaseMatch) {
-      const subrelease = { version: subreleaseMatch[1], changes: [] };
+      const version = (subreleaseMatch[1] || subreleaseMatch[2]).trim();
+      const subrelease = { version, changes: [] };
       release.subreleases.push(subrelease);
       activeChanges = subrelease.changes;
       return;

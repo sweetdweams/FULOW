@@ -1,0 +1,6466 @@
+{
+  "2458293810740322303": {
+    "team_name": "Berlin Makaken - UEB",
+    "abbreviation": "BMAK",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.376844,
+    "matches": [
+      {
+        "match_id": "M003",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M012",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M015",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M037",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.415254
+      },
+      {
+        "match_id": "M062",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.630888
+      },
+      {
+        "match_id": "M094",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.115396
+      },
+      {
+        "match_id": "M126",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.280504
+      },
+      {
+        "match_id": "M158",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.401445
+      },
+      {
+        "match_id": "M190",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.620591
+      },
+      {
+        "match_id": "M223",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.631834
+      },
+      {
+        "match_id": "M254",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.773825
+      },
+      {
+        "match_id": "M286",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.851407
+      },
+      {
+        "match_id": "M303",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.41064
+      },
+      {
+        "match_id": "M328",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.356689
+      },
+      {
+        "match_id": "M362",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.164184
+      }
+    ]
+  },
+  "2458315718763620351": {
+    "team_name": "HsGL Pumas",
+    "abbreviation": "HSGL PM",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.209235,
+    "matches": [
+      {
+        "match_id": "M007",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M014",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M030",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.247824
+      },
+      {
+        "match_id": "M066",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.162819
+      },
+      {
+        "match_id": "M096",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.243702
+      },
+      {
+        "match_id": "M126",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.280504
+      },
+      {
+        "match_id": "M159",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.078663
+      },
+      {
+        "match_id": "M192",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.287402
+      },
+      {
+        "match_id": "M225",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.098487
+      },
+      {
+        "match_id": "M260",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.471446
+      },
+      {
+        "match_id": "M289",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.210821
+      },
+      {
+        "match_id": "M305",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.495205
+      },
+      {
+        "match_id": "M334",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.23487
+      },
+      {
+        "match_id": "M361",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.117544
+      }
+    ]
+  },
+  "2453358508558624767": {
+    "team_name": "HSK Satyrus",
+    "abbreviation": "HSKS",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.252414,
+    "matches": [
+      {
+        "match_id": "M002",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M008",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M013",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M035",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.440535
+      },
+      {
+        "match_id": "M063",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.341907
+      },
+      {
+        "match_id": "M094",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.115396
+      },
+      {
+        "match_id": "M129",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.275519
+      },
+      {
+        "match_id": "M159",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.078663
+      },
+      {
+        "match_id": "M191",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.104255
+      },
+      {
+        "match_id": "M222",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.265209
+      },
+      {
+        "match_id": "M255",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.380664
+      },
+      {
+        "match_id": "M287",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.692989
+      },
+      {
+        "match_id": "M307",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.36354
+      },
+      {
+        "match_id": "M333",
+        "matchday": "16",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.563344
+      },
+      {
+        "match_id": "M362",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.164184
+      }
+    ]
+  },
+  "2458315210318176255": {
+    "team_name": "AIX Super C(lap)",
+    "abbreviation": "AClap",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.223329,
+    "matches": [
+      {
+        "match_id": "M036",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M065",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M095",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M128",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.336112
+      },
+      {
+        "match_id": "M160",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.014463
+      },
+      {
+        "match_id": "M190",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.620591
+      },
+      {
+        "match_id": "M225",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.098487
+      },
+      {
+        "match_id": "M255",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.380664
+      },
+      {
+        "match_id": "M290",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.559644
+      }
+    ]
+  },
+  "2458381228396799999": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "T.E.E.",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.275197,
+    "matches": [
+      {
+        "match_id": "M032",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M062",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.630888
+      },
+      {
+        "match_id": "M099",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.290743
+      },
+      {
+        "match_id": "M128",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.336112
+      },
+      {
+        "match_id": "M161",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.313485
+      },
+      {
+        "match_id": "M191",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.104255
+      },
+      {
+        "match_id": "M224",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.345649
+      },
+      {
+        "match_id": "M256",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.244821
+      },
+      {
+        "match_id": "M289",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.210821
+      }
+    ]
+  },
+  "2458834202482046975": {
+    "team_name": "PBE Mondhasen",
+    "abbreviation": "PBE",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.218998,
+    "matches": [
+      {
+        "match_id": "M036",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M069",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M097",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.497836
+      },
+      {
+        "match_id": "M127",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.070296
+      },
+      {
+        "match_id": "M158",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.401445
+      },
+      {
+        "match_id": "M192",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.287402
+      },
+      {
+        "match_id": "M222",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.265209
+      },
+      {
+        "match_id": "M256",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.244821
+      },
+      {
+        "match_id": "M288",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.385737
+      },
+      {
+        "match_id": "M309",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.048798
+      },
+      {
+        "match_id": "M331",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.308885
+      },
+      {
+        "match_id": "M361",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.117544
+      }
+    ]
+  },
+  "2458308178326030335": {
+    "team_name": "DG Lotus",
+    "abbreviation": "DGL",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.283847,
+    "matches": [
+      {
+        "match_id": "M038",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.240311
+      },
+      {
+        "match_id": "M067",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.299717
+      },
+      {
+        "match_id": "M096",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.243702
+      },
+      {
+        "match_id": "M130",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.024999
+      },
+      {
+        "match_id": "M160",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.014463
+      },
+      {
+        "match_id": "M193",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.058004
+      },
+      {
+        "match_id": "M224",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.345649
+      },
+      {
+        "match_id": "M257",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.202613
+      },
+      {
+        "match_id": "M287",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.692989
+      },
+      {
+        "match_id": "M322",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.470386
+      },
+      {
+        "match_id": "M353",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.529483
+      }
+    ]
+  },
+  "2458312445734109183": {
+    "team_name": "Skill IssUEH",
+    "abbreviation": "UEH",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.205081,
+    "matches": [
+      {
+        "match_id": "M034",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M064",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M095",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M127",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.070296
+      },
+      {
+        "match_id": "M162",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.010719
+      },
+      {
+        "match_id": "M193",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.058004
+      },
+      {
+        "match_id": "M226",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.007569
+      },
+      {
+        "match_id": "M262",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.646508
+      },
+      {
+        "match_id": "M291",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.375097
+      },
+      {
+        "match_id": "M308",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.677497
+      },
+      {
+        "match_id": "M332",
+        "matchday": "16",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.410201
+      }
+    ]
+  },
+  "2458310547763941375": {
+    "team_name": "Bremer Wasch Dienst",
+    "abbreviation": "BWD",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.386387,
+    "matches": [
+      {
+        "match_id": "M030",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.247824
+      },
+      {
+        "match_id": "M067",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.299717
+      },
+      {
+        "match_id": "M102",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.154803
+      },
+      {
+        "match_id": "M131",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.21223
+      },
+      {
+        "match_id": "M161",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.313485
+      },
+      {
+        "match_id": "M196",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.441999
+      },
+      {
+        "match_id": "M227",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.414143
+      },
+      {
+        "match_id": "M261",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.665049
+      },
+      {
+        "match_id": "M295",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.764702
+      },
+      {
+        "match_id": "M324",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.010146
+      },
+      {
+        "match_id": "M354",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.726156
+      }
+    ]
+  },
+  "2458316121597951999": {
+    "team_name": "KIT SC Bober",
+    "abbreviation": "KITB",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.263252,
+    "matches": [
+      {
+        "match_id": "M034",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M070",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M098",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.012173
+      },
+      {
+        "match_id": "M133",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.009981
+      },
+      {
+        "match_id": "M163",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.110837
+      },
+      {
+        "match_id": "M194",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.084802
+      },
+      {
+        "match_id": "M223",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.631834
+      },
+      {
+        "match_id": "M257",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.202613
+      },
+      {
+        "match_id": "M293",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.644298
+      },
+      {
+        "match_id": "M302",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.818189
+      },
+      {
+        "match_id": "M335",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.381041
+      }
+    ]
+  },
+  "2453356153042853887": {
+    "team_name": "T\u00dc F\u00fcnf Freunde",
+    "abbreviation": "T\u00dcFF",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.191994,
+    "matches": [
+      {
+        "match_id": "M001",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M016",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M038",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.240311
+      },
+      {
+        "match_id": "M068",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.012784
+      },
+      {
+        "match_id": "M097",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.497836
+      },
+      {
+        "match_id": "M132",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.062829
+      },
+      {
+        "match_id": "M162",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.010719
+      },
+      {
+        "match_id": "M195",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.06153
+      },
+      {
+        "match_id": "M230",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.306807
+      },
+      {
+        "match_id": "M259",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.080376
+      },
+      {
+        "match_id": "M290",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 0.559644
+      },
+      {
+        "match_id": "M304",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.42821
+      },
+      {
+        "match_id": "M334",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.23487
+      }
+    ]
+  },
+  "2459096406543218687": {
+    "team_name": "ESUG PlatParty",
+    "abbreviation": "ESUG PP",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.343094,
+    "matches": [
+      {
+        "match_id": "M033",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.227187
+      },
+      {
+        "match_id": "M066",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.162819
+      },
+      {
+        "match_id": "M101",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.404485
+      },
+      {
+        "match_id": "M134",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.080463
+      },
+      {
+        "match_id": "M163",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.110837
+      },
+      {
+        "match_id": "M196",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.441999
+      },
+      {
+        "match_id": "M229",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.131314
+      },
+      {
+        "match_id": "M264",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.777867
+      },
+      {
+        "match_id": "M294",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.750871
+      }
+    ]
+  },
+  "2458316842195173375": {
+    "team_name": "UKGrrr S\u00fc\u00dfm\u00e4use",
+    "abbreviation": "UKGS",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.226151,
+    "matches": [
+      {
+        "match_id": "M031",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M070",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M103",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M135",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.074844
+      },
+      {
+        "match_id": "M164",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.289212
+      },
+      {
+        "match_id": "M198",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.661186
+      },
+      {
+        "match_id": "M228",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.205885
+      },
+      {
+        "match_id": "M260",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.471446
+      },
+      {
+        "match_id": "M296",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.332785
+      }
+    ]
+  },
+  "2458305389242806271": {
+    "team_name": "Hamburger Hai Noon",
+    "abbreviation": "HN",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.212434,
+    "matches": [
+      {
+        "match_id": "M031",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M064",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M098",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.012173
+      },
+      {
+        "match_id": "M129",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.275519
+      },
+      {
+        "match_id": "M165",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.107383
+      },
+      {
+        "match_id": "M197",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.090873
+      },
+      {
+        "match_id": "M227",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.414143
+      },
+      {
+        "match_id": "M259",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.080376
+      },
+      {
+        "match_id": "M292",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.108557
+      },
+      {
+        "match_id": "M306",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.6844
+      },
+      {
+        "match_id": "M333",
+        "matchday": "16",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.563344
+      }
+    ]
+  },
+  "2458320445761081343": {
+    "team_name": "LES Leutzscher Lappen",
+    "abbreviation": "LES LL",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.215838,
+    "matches": [
+      {
+        "match_id": "M035",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.440535
+      },
+      {
+        "match_id": "M072",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.14465
+      },
+      {
+        "match_id": "M100",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.281432
+      },
+      {
+        "match_id": "M130",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.024999
+      },
+      {
+        "match_id": "M164",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.289212
+      },
+      {
+        "match_id": "M194",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.084802
+      },
+      {
+        "match_id": "M229",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.131314
+      },
+      {
+        "match_id": "M258",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.112407
+      },
+      {
+        "match_id": "M292",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.108557
+      },
+      {
+        "match_id": "M324",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.010146
+      },
+      {
+        "match_id": "M355",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.746169
+      }
+    ]
+  },
+  "2458313152067667967": {
+    "team_name": "BeK F\u00f6rdeschwimmer",
+    "abbreviation": "BeK F\u00f6S",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.226753,
+    "matches": [
+      {
+        "match_id": "M039",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M065",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315210318176255",
+        "opponent_name": "AIX Super C(lap)",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M101",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.404485
+      },
+      {
+        "match_id": "M131",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.21223
+      },
+      {
+        "match_id": "M165",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.107383
+      },
+      {
+        "match_id": "M195",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.06153
+      },
+      {
+        "match_id": "M226",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.007569
+      },
+      {
+        "match_id": "M254",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.773825
+      },
+      {
+        "match_id": "M288",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.385737
+      },
+      {
+        "match_id": "M323",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.531019
+      },
+      {
+        "match_id": "M352",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.010507
+      }
+    ]
+  },
+  "2458311937543841791": {
+    "team_name": "LUNA Nova",
+    "abbreviation": "LUNV",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.302811,
+    "matches": [
+      {
+        "match_id": "M039",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M069",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M103",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M136",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.267058
+      },
+      {
+        "match_id": "M166",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.196561
+      },
+      {
+        "match_id": "M200",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.320711
+      },
+      {
+        "match_id": "M232",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.346836
+      },
+      {
+        "match_id": "M262",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.646508
+      },
+      {
+        "match_id": "M294",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.750871
+      },
+      {
+        "match_id": "M325",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.056202
+      },
+      {
+        "match_id": "M355",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.746169
+      }
+    ]
+  },
+  "2453355658618331135": {
+    "team_name": "DG Strix",
+    "abbreviation": "DGS",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.320515,
+    "matches": [
+      {
+        "match_id": "M037",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.415254
+      },
+      {
+        "match_id": "M071",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.131378
+      },
+      {
+        "match_id": "M100",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.281432
+      },
+      {
+        "match_id": "M132",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.062829
+      },
+      {
+        "match_id": "M166",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.196561
+      },
+      {
+        "match_id": "M197",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.090873
+      },
+      {
+        "match_id": "M231",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.728871
+      },
+      {
+        "match_id": "M263",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.182869
+      },
+      {
+        "match_id": "M291",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.375097
+      },
+      {
+        "match_id": "M323",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.531019
+      },
+      {
+        "match_id": "M353",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.529483
+      }
+    ]
+  },
+  "2458309605046794239": {
+    "team_name": "KIT SC Spezi auf 1",
+    "abbreviation": "KITSPZ",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.235296,
+    "matches": [
+      {
+        "match_id": "M032",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M071",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.131378
+      },
+      {
+        "match_id": "M104",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.431018
+      },
+      {
+        "match_id": "M133",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.009981
+      },
+      {
+        "match_id": "M167",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.184864
+      },
+      {
+        "match_id": "M199",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.180426
+      },
+      {
+        "match_id": "M228",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.205885
+      },
+      {
+        "match_id": "M258",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.112407
+      },
+      {
+        "match_id": "M286",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.851407
+      },
+      {
+        "match_id": "M322",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458308178326030335",
+        "opponent_name": "DG Lotus",
+        "confidence": 0.470386
+      },
+      {
+        "match_id": "M352",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458313152067667967",
+        "opponent_name": "BeK F\u00f6rdeschwimmer",
+        "confidence": 0.010507
+      }
+    ]
+  },
+  "2458317276939200511": {
+    "team_name": "Purrfect Aim",
+    "abbreviation": "purr",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.305613,
+    "matches": [
+      {
+        "match_id": "M040",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.227187
+      },
+      {
+        "match_id": "M063",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.341907
+      },
+      {
+        "match_id": "M099",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381228396799999",
+        "opponent_name": "Ilmenauer T.E.E.",
+        "confidence": 0.290743
+      },
+      {
+        "match_id": "M134",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.080463
+      },
+      {
+        "match_id": "M167",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.184864
+      },
+      {
+        "match_id": "M200",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.320711
+      },
+      {
+        "match_id": "M230",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.306807
+      },
+      {
+        "match_id": "M261",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.665049
+      },
+      {
+        "match_id": "M296",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.332785
+      }
+    ]
+  },
+  "2458301179344383999": {
+    "team_name": "UKG Gopniki",
+    "abbreviation": "UKGG",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.180145,
+    "matches": [
+      {
+        "match_id": "M002",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M012",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M033",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.227187
+      },
+      {
+        "match_id": "M068",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.012784
+      },
+      {
+        "match_id": "M102",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.154803
+      },
+      {
+        "match_id": "M135",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.074844
+      },
+      {
+        "match_id": "M168",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 0.157543
+      },
+      {
+        "match_id": "M199",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.180426
+      },
+      {
+        "match_id": "M232",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.346836
+      },
+      {
+        "match_id": "M263",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.182869
+      },
+      {
+        "match_id": "M293",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.644298
+      }
+    ]
+  },
+  "2459148916221290495": {
+    "team_name": "BUW Strays",
+    "abbreviation": "BUWS",
+    "league": "4. Liga",
+    "group": "N",
+    "average_confidence": 0.380188,
+    "matches": [
+      {
+        "match_id": "M005",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M011",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M040",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458317276939200511",
+        "opponent_name": "Purrfect Aim",
+        "confidence": 0.227187
+      },
+      {
+        "match_id": "M072",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458320445761081343",
+        "opponent_name": "LES Leutzscher Lappen",
+        "confidence": 0.14465
+      },
+      {
+        "match_id": "M104",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458309605046794239",
+        "opponent_name": "KIT SC Spezi auf 1",
+        "confidence": 0.431018
+      },
+      {
+        "match_id": "M136",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.267058
+      },
+      {
+        "match_id": "M168",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458301179344383999",
+        "opponent_name": "UKG Gopniki",
+        "confidence": 0.157543
+      },
+      {
+        "match_id": "M198",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458316842195173375",
+        "opponent_name": "UKGrrrS\u00fc\u00dfm\u00e4use",
+        "confidence": 0.661186
+      },
+      {
+        "match_id": "M231",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453355658618331135",
+        "opponent_name": "DG Strix",
+        "confidence": 0.728871
+      },
+      {
+        "match_id": "M264",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459096406543218687",
+        "opponent_name": "ESUG PlatParty",
+        "confidence": 0.777867
+      },
+      {
+        "match_id": "M295",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.764702
+      },
+      {
+        "match_id": "M325",
+        "matchday": "10",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458311937543841791",
+        "opponent_name": "LUNA Nova",
+        "confidence": 0.056202
+      },
+      {
+        "match_id": "M354",
+        "matchday": "12",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458310547763941375",
+        "opponent_name": "Bremer Wasch Dienst",
+        "confidence": 0.726156
+      }
+    ]
+  },
+  "2459102748088823807": {
+    "team_name": "RUB Goats Venom",
+    "abbreviation": "RUBGV",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.370711,
+    "matches": [
+      {
+        "match_id": "M009",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M016",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M017",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.761341
+      },
+      {
+        "match_id": "M021",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.761341
+      },
+      {
+        "match_id": "M041",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.492184
+      },
+      {
+        "match_id": "M074",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.106922
+      },
+      {
+        "match_id": "M107",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.22589
+      },
+      {
+        "match_id": "M140",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.310963
+      },
+      {
+        "match_id": "M172",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.796775
+      },
+      {
+        "match_id": "M203",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.40594
+      },
+      {
+        "match_id": "M234",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.116325
+      },
+      {
+        "match_id": "M265",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.251452
+      },
+      {
+        "match_id": "M311",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.254992
+      },
+      {
+        "match_id": "M336",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.592528
+      },
+      {
+        "match_id": "M365",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.484012
+      }
+    ]
+  },
+  "2458296557184772095": {
+    "team_name": "UKG Fehler",
+    "abbreviation": "UKGF",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.301796,
+    "matches": [
+      {
+        "match_id": "M001",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M007",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M044",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.21123
+      },
+      {
+        "match_id": "M075",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.134865
+      },
+      {
+        "match_id": "M106",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.686559
+      },
+      {
+        "match_id": "M137",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.513966
+      },
+      {
+        "match_id": "M170",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.097426
+      },
+      {
+        "match_id": "M203",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.40594
+      },
+      {
+        "match_id": "M236",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.76628
+      },
+      {
+        "match_id": "M266",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.025975
+      },
+      {
+        "match_id": "M313",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.372885
+      },
+      {
+        "match_id": "M337",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.406429
+      }
+    ]
+  },
+  "2458269009974116351": {
+    "team_name": "HsGL Fennecs",
+    "abbreviation": "HsGL FEN",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.366958,
+    "matches": [
+      {
+        "match_id": "M017",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.761341
+      },
+      {
+        "match_id": "M019",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M022",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M043",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.432311
+      },
+      {
+        "match_id": "M076",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.588786
+      },
+      {
+        "match_id": "M108",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.466876
+      },
+      {
+        "match_id": "M139",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.883291
+      },
+      {
+        "match_id": "M170",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.097426
+      },
+      {
+        "match_id": "M201",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.568516
+      },
+      {
+        "match_id": "M234",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.116325
+      },
+      {
+        "match_id": "M267",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.382864
+      },
+      {
+        "match_id": "M312",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.201934
+      },
+      {
+        "match_id": "M342",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.270779
+      }
+    ]
+  },
+  "2458287164429412351": {
+    "team_name": "Bielefeld Sapphire",
+    "abbreviation": "BIAS",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.343679,
+    "matches": [
+      {
+        "match_id": "M041",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.492184
+      },
+      {
+        "match_id": "M073",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.133071
+      },
+      {
+        "match_id": "M105",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.076075
+      },
+      {
+        "match_id": "M137",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.513966
+      },
+      {
+        "match_id": "M169",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.713337
+      },
+      {
+        "match_id": "M201",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.568516
+      },
+      {
+        "match_id": "M233",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.023925
+      },
+      {
+        "match_id": "M268",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.050597
+      },
+      {
+        "match_id": "M314",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.668292
+      },
+      {
+        "match_id": "M338",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.374562
+      },
+      {
+        "match_id": "M366",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.165949
+      }
+    ]
+  },
+  "2458292097719058431": {
+    "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+    "abbreviation": "KITKAT",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.296435,
+    "matches": [
+      {
+        "match_id": "M004",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M009",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M043",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.432311
+      },
+      {
+        "match_id": "M074",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.106922
+      },
+      {
+        "match_id": "M105",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.076075
+      },
+      {
+        "match_id": "M138",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.436528
+      },
+      {
+        "match_id": "M171",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.109582
+      },
+      {
+        "match_id": "M204",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.410733
+      },
+      {
+        "match_id": "M236",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.76628
+      },
+      {
+        "match_id": "M270",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.232404
+      },
+      {
+        "match_id": "M308",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.677497
+      },
+      {
+        "match_id": "M331",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.308885
+      }
+    ]
+  },
+  "2453358092537442303": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMW Medics",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.338233,
+    "matches": [
+      {
+        "match_id": "M042",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.386308
+      },
+      {
+        "match_id": "M075",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.134865
+      },
+      {
+        "match_id": "M108",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.466876
+      },
+      {
+        "match_id": "M140",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.310963
+      },
+      {
+        "match_id": "M171",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.109582
+      },
+      {
+        "match_id": "M202",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.679611
+      },
+      {
+        "match_id": "M233",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.023925
+      },
+      {
+        "match_id": "M269",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.289253
+      },
+      {
+        "match_id": "M306",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458305389242806271",
+        "opponent_name": "Hai Noon",
+        "confidence": 0.6844
+      },
+      {
+        "match_id": "M330",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.296544
+      }
+    ]
+  },
+  "2458291728097167359": {
+    "team_name": "LES GOOO",
+    "abbreviation": "LESGO",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.297551,
+    "matches": [
+      {
+        "match_id": "M006",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M011",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M013",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M042",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.386308
+      },
+      {
+        "match_id": "M073",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.133071
+      },
+      {
+        "match_id": "M106",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.686559
+      },
+      {
+        "match_id": "M139",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.883291
+      },
+      {
+        "match_id": "M172",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.796775
+      },
+      {
+        "match_id": "M204",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.410733
+      },
+      {
+        "match_id": "M235",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.036962
+      },
+      {
+        "match_id": "M272",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.134761
+      },
+      {
+        "match_id": "M307",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 0.36354
+      },
+      {
+        "match_id": "M330",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.296544
+      },
+      {
+        "match_id": "M360",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.037164
+      }
+    ]
+  },
+  "2458303410449139711": {
+    "team_name": "Hamburger Haiground",
+    "abbreviation": "HG",
+    "league": "3. Liga",
+    "group": "A",
+    "average_confidence": 0.352123,
+    "matches": [
+      {
+        "match_id": "M044",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.21123
+      },
+      {
+        "match_id": "M076",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.588786
+      },
+      {
+        "match_id": "M107",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.22589
+      },
+      {
+        "match_id": "M138",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.436528
+      },
+      {
+        "match_id": "M169",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.713337
+      },
+      {
+        "match_id": "M202",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.679611
+      },
+      {
+        "match_id": "M235",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.036962
+      },
+      {
+        "match_id": "M271",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.303115
+      },
+      {
+        "match_id": "M309",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458834202482046975",
+        "opponent_name": "PBE Mondhasen",
+        "confidence": 0.048798
+      },
+      {
+        "match_id": "M332",
+        "matchday": "16",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458312445734109183",
+        "opponent_name": "Skill IssUEH",
+        "confidence": 0.410201
+      },
+      {
+        "match_id": "M359",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.218898
+      }
+    ]
+  },
+  "2458383164153321471": {
+    "team_name": "Bremer Bestattungs Dienst",
+    "abbreviation": "BBD",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.377642,
+    "matches": [
+      {
+        "match_id": "M046",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.474593
+      },
+      {
+        "match_id": "M079",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.293232
+      },
+      {
+        "match_id": "M112",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.49043
+      },
+      {
+        "match_id": "M144",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.395659
+      },
+      {
+        "match_id": "M175",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.850328
+      },
+      {
+        "match_id": "M206",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.00485
+      },
+      {
+        "match_id": "M237",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.538681
+      },
+      {
+        "match_id": "M265",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.251452
+      },
+      {
+        "match_id": "M315",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.102632
+      },
+      {
+        "match_id": "M338",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.374562
+      }
+    ]
+  },
+  "2458290726156562431": {
+    "team_name": "Mogontiacum",
+    "abbreviation": "UEM",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.227226,
+    "matches": [
+      {
+        "match_id": "M048",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.165947
+      },
+      {
+        "match_id": "M080",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M111",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.169748
+      },
+      {
+        "match_id": "M142",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.807766
+      },
+      {
+        "match_id": "M173",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.461079
+      },
+      {
+        "match_id": "M206",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.00485
+      },
+      {
+        "match_id": "M239",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.275351
+      },
+      {
+        "match_id": "M266",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.025975
+      },
+      {
+        "match_id": "M317",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.072254
+      },
+      {
+        "match_id": "M340",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.501218
+      },
+      {
+        "match_id": "M363",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.015302
+      }
+    ]
+  },
+  "2459096138888755199": {
+    "team_name": "ESUG L\u00fcckenf\u00fcller",
+    "abbreviation": "ESUG LF",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.306567,
+    "matches": [
+      {
+        "match_id": "M004",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M014",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M046",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.474593
+      },
+      {
+        "match_id": "M077",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.170454
+      },
+      {
+        "match_id": "M110",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.042058
+      },
+      {
+        "match_id": "M143",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.265446
+      },
+      {
+        "match_id": "M176",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.169202
+      },
+      {
+        "match_id": "M208",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.722004
+      },
+      {
+        "match_id": "M239",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.275351
+      },
+      {
+        "match_id": "M267",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.382864
+      },
+      {
+        "match_id": "M316",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.675618
+      },
+      {
+        "match_id": "M340",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.501218
+      }
+    ]
+  },
+  "2458289262839339007": {
+    "team_name": "RUB Goats Aqua",
+    "abbreviation": "RUBGA",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.384375,
+    "matches": [
+      {
+        "match_id": "M045",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.359766
+      },
+      {
+        "match_id": "M077",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.170454
+      },
+      {
+        "match_id": "M109",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.117365
+      },
+      {
+        "match_id": "M141",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.648644
+      },
+      {
+        "match_id": "M173",
+        "matchday": "5",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.461079
+      },
+      {
+        "match_id": "M205",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.083629
+      },
+      {
+        "match_id": "M237",
+        "matchday": "7",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.538681
+      },
+      {
+        "match_id": "M269",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453358092537442303",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.289253
+      },
+      {
+        "match_id": "M302",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.818189
+      },
+      {
+        "match_id": "M328",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.356689
+      }
+    ]
+  },
+  "2453354098630838271": {
+    "team_name": "404 Average Cookie Enjoyer",
+    "abbreviation": "404 KEKS",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.278425,
+    "matches": [
+      {
+        "match_id": "M047",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.165947
+      },
+      {
+        "match_id": "M080",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M112",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.49043
+      },
+      {
+        "match_id": "M143",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.265446
+      },
+      {
+        "match_id": "M174",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.573638
+      },
+      {
+        "match_id": "M205",
+        "matchday": "6",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.083629
+      },
+      {
+        "match_id": "M238",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.261682
+      },
+      {
+        "match_id": "M268",
+        "matchday": "8",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.050597
+      },
+      {
+        "match_id": "M310",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.741267
+      },
+      {
+        "match_id": "M343",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.151616
+      }
+    ]
+  },
+  "2458295283315978239": {
+    "team_name": "Aix AuHuur",
+    "abbreviation": "AAH",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.206912,
+    "matches": [
+      {
+        "match_id": "M005",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459148916221290495",
+        "opponent_name": "BUW Strays",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M010",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M015",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M045",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.359766
+      },
+      {
+        "match_id": "M078",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.021144
+      },
+      {
+        "match_id": "M111",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.169748
+      },
+      {
+        "match_id": "M144",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.395659
+      },
+      {
+        "match_id": "M176",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.169202
+      },
+      {
+        "match_id": "M207",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.547728
+      },
+      {
+        "match_id": "M238",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.261682
+      },
+      {
+        "match_id": "M270",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458292097719058431",
+        "opponent_name": "KIT SC [k\u0153ri]werk addicted tryhards",
+        "confidence": 0.232404
+      },
+      {
+        "match_id": "M304",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453356153042853887",
+        "opponent_name": "T\u00dc F\u00fcnf Freunde",
+        "confidence": 0.42821
+      },
+      {
+        "match_id": "M329",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.092331
+      },
+      {
+        "match_id": "M359",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.218898
+      }
+    ]
+  },
+  "2458297854066604031": {
+    "team_name": "UKG Gl\u00fccksb\u00e4rchis",
+    "abbreviation": "UKGGB",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.281914,
+    "matches": [
+      {
+        "match_id": "M003",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M008",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453358508558624767",
+        "opponent_name": "HSK Satyrus",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M048",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.165947
+      },
+      {
+        "match_id": "M079",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.293232
+      },
+      {
+        "match_id": "M110",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.042058
+      },
+      {
+        "match_id": "M141",
+        "matchday": "4",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.648644
+      },
+      {
+        "match_id": "M174",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.573638
+      },
+      {
+        "match_id": "M207",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.547728
+      },
+      {
+        "match_id": "M240",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458292651146076159",
+        "opponent_name": "THM Knights",
+        "confidence": 0.22107
+      },
+      {
+        "match_id": "M271",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458303410449139711",
+        "opponent_name": "Haiground",
+        "confidence": 0.303115
+      },
+      {
+        "match_id": "M305",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458315718763620351",
+        "opponent_name": "HsGL Pumas",
+        "confidence": 0.495205
+      },
+      {
+        "match_id": "M329",
+        "matchday": "15",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.092331
+      }
+    ]
+  },
+  "2458292651146076159": {
+    "team_name": "THM Knights",
+    "abbreviation": "THMK",
+    "league": "3. Liga",
+    "group": "B",
+    "average_confidence": 0.297633,
+    "matches": [
+      {
+        "match_id": "M006",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M010",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M047",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.165947
+      },
+      {
+        "match_id": "M078",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458295283315978239",
+        "opponent_name": "AIX Au Huur",
+        "confidence": 0.021144
+      },
+      {
+        "match_id": "M109",
+        "matchday": "3",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458289262839339007",
+        "opponent_name": "RUB Goats Aqua",
+        "confidence": 0.117365
+      },
+      {
+        "match_id": "M142",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.807766
+      },
+      {
+        "match_id": "M175",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.850328
+      },
+      {
+        "match_id": "M208",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.722004
+      },
+      {
+        "match_id": "M240",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458297854066604031",
+        "opponent_name": "UKG Gl\u00fccksb\u00e4rchis",
+        "confidence": 0.22107
+      },
+      {
+        "match_id": "M272",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.134761
+      },
+      {
+        "match_id": "M303",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458293810740322303",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.41064
+      },
+      {
+        "match_id": "M335",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458316121597951999",
+        "opponent_name": "KIT SC Bober",
+        "confidence": 0.381041
+      },
+      {
+        "match_id": "M360",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458291728097167359",
+        "opponent_name": "LES GOOO",
+        "confidence": 0.037164
+      }
+    ]
+  },
+  "2453353314820749311": {
+    "team_name": "RUB Goats Kanoqel",
+    "abbreviation": "RUBGK",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.407835,
+    "matches": [
+      {
+        "match_id": "M050",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.164687
+      },
+      {
+        "match_id": "M083",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.470518
+      },
+      {
+        "match_id": "M116",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.259309
+      },
+      {
+        "match_id": "M148",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.866188
+      },
+      {
+        "match_id": "M179",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.674265
+      },
+      {
+        "match_id": "M210",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.859759
+      },
+      {
+        "match_id": "M241",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.226033
+      },
+      {
+        "match_id": "M274",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.073169
+      },
+      {
+        "match_id": "M320",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.526329
+      },
+      {
+        "match_id": "M349",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.171982
+      },
+      {
+        "match_id": "M356",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.066824
+      },
+      {
+        "match_id": "M367",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.534962
+      }
+    ]
+  },
+  "2458283527078658047": {
+    "team_name": "DG Elysium",
+    "abbreviation": "DGE",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.395815,
+    "matches": [
+      {
+        "match_id": "M019",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M050",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.164687
+      },
+      {
+        "match_id": "M081",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.408452
+      },
+      {
+        "match_id": "M114",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.482609
+      },
+      {
+        "match_id": "M147",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.580461
+      },
+      {
+        "match_id": "M180",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.905573
+      },
+      {
+        "match_id": "M212",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.549379
+      },
+      {
+        "match_id": "M243",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.685166
+      },
+      {
+        "match_id": "M275",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.077877
+      },
+      {
+        "match_id": "M347",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.103946
+      }
+    ]
+  },
+  "2453239214721171455": {
+    "team_name": "LUnatics Ludwigshafen",
+    "abbreviation": "LU",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.339842,
+    "matches": [
+      {
+        "match_id": "M025",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M026",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M029",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M049",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.503724
+      },
+      {
+        "match_id": "M081",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.408452
+      },
+      {
+        "match_id": "M113",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.091716
+      },
+      {
+        "match_id": "M145",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.778944
+      },
+      {
+        "match_id": "M177",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.623428
+      },
+      {
+        "match_id": "M209",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.842123
+      },
+      {
+        "match_id": "M241",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.226033
+      },
+      {
+        "match_id": "M273",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.2303
+      },
+      {
+        "match_id": "M319",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.187007
+      },
+      {
+        "match_id": "M346",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.359209
+      },
+      {
+        "match_id": "M357",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.621731
+      },
+      {
+        "match_id": "M368",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.224953
+      }
+    ]
+  },
+  "2458267751790897151": {
+    "team_name": "UwUwutch",
+    "abbreviation": "UwU",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.338552,
+    "matches": [
+      {
+        "match_id": "M051",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M082",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.410727
+      },
+      {
+        "match_id": "M113",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.091716
+      },
+      {
+        "match_id": "M146",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.048675
+      },
+      {
+        "match_id": "M179",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.674265
+      },
+      {
+        "match_id": "M212",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.549379
+      },
+      {
+        "match_id": "M244",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.776955
+      },
+      {
+        "match_id": "M276",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.158301
+      },
+      {
+        "match_id": "M348",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.336947
+      }
+    ]
+  },
+  "2453354910522222591": {
+    "team_name": "KIT SC White Lotus",
+    "abbreviation": "KIT\ud804\udc4d",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.42697,
+    "matches": [
+      {
+        "match_id": "M052",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M084",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.374165
+      },
+      {
+        "match_id": "M115",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.175247
+      },
+      {
+        "match_id": "M146",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.048675
+      },
+      {
+        "match_id": "M177",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.623428
+      },
+      {
+        "match_id": "M210",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.859759
+      },
+      {
+        "match_id": "M243",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.685166
+      },
+      {
+        "match_id": "M277",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.169467
+      },
+      {
+        "match_id": "M310",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.741267
+      },
+      {
+        "match_id": "M336",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.592528
+      }
+    ]
+  },
+  "2459098645339410431": {
+    "team_name": "LUNA Augsburg",
+    "abbreviation": "LUNA",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.403007,
+    "matches": [
+      {
+        "match_id": "M052",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M083",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.470518
+      },
+      {
+        "match_id": "M114",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.482609
+      },
+      {
+        "match_id": "M145",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.778944
+      },
+      {
+        "match_id": "M178",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.550712
+      },
+      {
+        "match_id": "M211",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.282965
+      },
+      {
+        "match_id": "M244",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.776955
+      },
+      {
+        "match_id": "M280",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.280338
+      },
+      {
+        "match_id": "M315",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458383164153321471",
+        "opponent_name": "Bremer Bestattungs Dienst",
+        "confidence": 0.102632
+      },
+      {
+        "match_id": "M341",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.304392
+      }
+    ]
+  },
+  "2458266121121003519": {
+    "team_name": "T\u00dc Phoenix",
+    "abbreviation": "T\u00dcP",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.30775,
+    "matches": [
+      {
+        "match_id": "M051",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M084",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.374165
+      },
+      {
+        "match_id": "M116",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.259309
+      },
+      {
+        "match_id": "M147",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.580461
+      },
+      {
+        "match_id": "M178",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.550712
+      },
+      {
+        "match_id": "M209",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.842123
+      },
+      {
+        "match_id": "M242",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.093049
+      },
+      {
+        "match_id": "M278",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.06176
+      },
+      {
+        "match_id": "M312",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.201934
+      },
+      {
+        "match_id": "M337",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.406429
+      },
+      {
+        "match_id": "M363",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.015302
+      }
+    ]
+  },
+  "2453342614893223935": {
+    "team_name": "DG Chronos",
+    "abbreviation": "DGC",
+    "league": "2. Liga",
+    "group": "A",
+    "average_confidence": 0.36545,
+    "matches": [
+      {
+        "match_id": "M020",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M021",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.761341
+      },
+      {
+        "match_id": "M049",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.503724
+      },
+      {
+        "match_id": "M082",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.410727
+      },
+      {
+        "match_id": "M115",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.175247
+      },
+      {
+        "match_id": "M148",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.866188
+      },
+      {
+        "match_id": "M180",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.905573
+      },
+      {
+        "match_id": "M211",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.282965
+      },
+      {
+        "match_id": "M242",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.093049
+      },
+      {
+        "match_id": "M279",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.043946
+      },
+      {
+        "match_id": "M313",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458296557184772095",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.372885
+      },
+      {
+        "match_id": "M342",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 0.270779
+      },
+      {
+        "match_id": "M364",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.064426
+      }
+    ]
+  },
+  "2453356957136621567": {
+    "team_name": "LES Connewitz Crusaders",
+    "abbreviation": "LES CC",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.31852,
+    "matches": [
+      {
+        "match_id": "M055",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M088",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M120",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.00184
+      },
+      {
+        "match_id": "M151",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.647093
+      },
+      {
+        "match_id": "M182",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.95643
+      },
+      {
+        "match_id": "M213",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.905412
+      },
+      {
+        "match_id": "M246",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.272894
+      },
+      {
+        "match_id": "M273",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.2303
+      },
+      {
+        "match_id": "M321",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.085982
+      },
+      {
+        "match_id": "M348",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.336947
+      },
+      {
+        "match_id": "M356",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.066824
+      }
+    ]
+  },
+  "2458301451269550079": {
+    "team_name": "UBTeufelsrochen",
+    "abbreviation": "UBT",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.295404,
+    "matches": [
+      {
+        "match_id": "M018",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M022",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458269009974116351",
+        "opponent_name": "HsGL Fennecs",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M053",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.092543
+      },
+      {
+        "match_id": "M086",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.2737
+      },
+      {
+        "match_id": "M119",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.082029
+      },
+      {
+        "match_id": "M152",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.196878
+      },
+      {
+        "match_id": "M184",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.521816
+      },
+      {
+        "match_id": "M215",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.936006
+      },
+      {
+        "match_id": "M246",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.272894
+      },
+      {
+        "match_id": "M274",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.073169
+      },
+      {
+        "match_id": "M318",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.665538
+      },
+      {
+        "match_id": "M347",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.103946
+      },
+      {
+        "match_id": "M357",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.621731
+      }
+    ]
+  },
+  "2453253901889753087": {
+    "team_name": "HSK Centauri",
+    "abbreviation": "HSKC",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.220758,
+    "matches": [
+      {
+        "match_id": "M023",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M027",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M028",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M054",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.068802
+      },
+      {
+        "match_id": "M087",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.511188
+      },
+      {
+        "match_id": "M120",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.00184
+      },
+      {
+        "match_id": "M152",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.196878
+      },
+      {
+        "match_id": "M183",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.796767
+      },
+      {
+        "match_id": "M214",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.093352
+      },
+      {
+        "match_id": "M245",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.730402
+      },
+      {
+        "match_id": "M275",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458283527078658047",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.077877
+      },
+      {
+        "match_id": "M349",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.171982
+      }
+    ]
+  },
+  "2459106440313382911": {
+    "team_name": "DG Athena",
+    "abbreviation": "DGA",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.186879,
+    "matches": [
+      {
+        "match_id": "M056",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M088",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M119",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.082029
+      },
+      {
+        "match_id": "M150",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.413681
+      },
+      {
+        "match_id": "M181",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.383157
+      },
+      {
+        "match_id": "M214",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.093352
+      },
+      {
+        "match_id": "M247",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.192177
+      },
+      {
+        "match_id": "M276",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458267751790897151",
+        "opponent_name": "UwUwutch",
+        "confidence": 0.158301
+      },
+      {
+        "match_id": "M346",
+        "matchday": "14",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.359209
+      }
+    ]
+  },
+  "2458381349642074111": {
+    "team_name": "BeK Flotten Sprotten",
+    "abbreviation": "BeK FloS",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.350241,
+    "matches": [
+      {
+        "match_id": "M018",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M020",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M054",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.068802
+      },
+      {
+        "match_id": "M085",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.397554
+      },
+      {
+        "match_id": "M118",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.401554
+      },
+      {
+        "match_id": "M151",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.647093
+      },
+      {
+        "match_id": "M184",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.521816
+      },
+      {
+        "match_id": "M216",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.697975
+      },
+      {
+        "match_id": "M247",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.192177
+      },
+      {
+        "match_id": "M277",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453354910522222591",
+        "opponent_name": "KIT SC White Lotus",
+        "confidence": 0.169467
+      },
+      {
+        "match_id": "M314",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.668292
+      },
+      {
+        "match_id": "M341",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.304392
+      },
+      {
+        "match_id": "M365",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.484012
+      }
+    ]
+  },
+  "2453246194745919487": {
+    "team_name": "Bremer Rush Dienst",
+    "abbreviation": "BRD",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.32213,
+    "matches": [
+      {
+        "match_id": "M025",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M027",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M053",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.092543
+      },
+      {
+        "match_id": "M085",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.397554
+      },
+      {
+        "match_id": "M117",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.094829
+      },
+      {
+        "match_id": "M149",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.321342
+      },
+      {
+        "match_id": "M181",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.383157
+      },
+      {
+        "match_id": "M213",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.905412
+      },
+      {
+        "match_id": "M245",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.730402
+      },
+      {
+        "match_id": "M278",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2458266121121003519",
+        "opponent_name": "T\u00dc Phoenix",
+        "confidence": 0.06176
+      },
+      {
+        "match_id": "M316",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2459096138888755199",
+        "opponent_name": "ESUG L\u00fcckenf\u00fcller",
+        "confidence": 0.675618
+      },
+      {
+        "match_id": "M339",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.202935
+      }
+    ]
+  },
+  "2453351382525351935": {
+    "team_name": "bUDSweiser",
+    "abbreviation": "UDS",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.298247,
+    "matches": [
+      {
+        "match_id": "M055",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M086",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.2737
+      },
+      {
+        "match_id": "M117",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.094829
+      },
+      {
+        "match_id": "M150",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 0.413681
+      },
+      {
+        "match_id": "M183",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.796767
+      },
+      {
+        "match_id": "M216",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.697975
+      },
+      {
+        "match_id": "M248",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2458290077985910783",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.150874
+      },
+      {
+        "match_id": "M280",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2459098645339410431",
+        "opponent_name": "LUNA Augsburg",
+        "confidence": 0.280338
+      },
+      {
+        "match_id": "M311",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2459102748088823807",
+        "opponent_name": "RUB Goats Venom",
+        "confidence": 0.254992
+      },
+      {
+        "match_id": "M343",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453354098630838271",
+        "opponent_name": "404 Average Cookie Enjoyer",
+        "confidence": 0.151616
+      },
+      {
+        "match_id": "M366",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2458287164429412351",
+        "opponent_name": "Bielefeld Sapphire",
+        "confidence": 0.165949
+      }
+    ]
+  },
+  "2458290077985910783": {
+    "team_name": "1. ECF Mainhardt",
+    "abbreviation": "ECF MH",
+    "league": "2. Liga",
+    "group": "B",
+    "average_confidence": 0.332814,
+    "matches": [
+      {
+        "match_id": "M056",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2459106440313382911",
+        "opponent_name": "DG Athena",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M087",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.511188
+      },
+      {
+        "match_id": "M118",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2458381349642074111",
+        "opponent_name": "BeK Flotten Sprotten",
+        "confidence": 0.401554
+      },
+      {
+        "match_id": "M149",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.321342
+      },
+      {
+        "match_id": "M182",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.95643
+      },
+      {
+        "match_id": "M215",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.936006
+      },
+      {
+        "match_id": "M248",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453351382525351935",
+        "opponent_name": "bUDSweiser",
+        "confidence": 0.150874
+      },
+      {
+        "match_id": "M279",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.043946
+      },
+      {
+        "match_id": "M317",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458290726156562431",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.072254
+      },
+      {
+        "match_id": "M339",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453246194745919487",
+        "opponent_name": "Bremer Rush Dienst",
+        "confidence": 0.202935
+      },
+      {
+        "match_id": "M364",
+        "matchday": "17",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453342614893223935",
+        "opponent_name": "DG Chronos",
+        "confidence": 0.064426
+      }
+    ]
+  },
+  "2453265666845382655": {
+    "team_name": "Hamburger Delfine",
+    "abbreviation": "HD",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.557291,
+    "matches": [
+      {
+        "match_id": "M061",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M092",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M121",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.851497
+      },
+      {
+        "match_id": "M157",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.654617
+      },
+      {
+        "match_id": "M189",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.937472
+      },
+      {
+        "match_id": "M219",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.896382
+      },
+      {
+        "match_id": "M252",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.946636
+      },
+      {
+        "match_id": "M281",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.094005
+      },
+      {
+        "match_id": "M301",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.889376
+      },
+      {
+        "match_id": "M351",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.599154
+      },
+      {
+        "match_id": "M358",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.261061
+      }
+    ]
+  },
+  "2453245312148115455": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.580734,
+    "matches": [
+      {
+        "match_id": "M058",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M089",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.374165
+      },
+      {
+        "match_id": "M122",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.57349
+      },
+      {
+        "match_id": "M154",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.955755
+      },
+      {
+        "match_id": "M186",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.917368
+      },
+      {
+        "match_id": "M218",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.80028
+      },
+      {
+        "match_id": "M250",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.807669
+      },
+      {
+        "match_id": "M281",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.094005
+      },
+      {
+        "match_id": "M299",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.877322
+      },
+      {
+        "match_id": "M350",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.726957
+      },
+      {
+        "match_id": "M358",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.261061
+      }
+    ]
+  },
+  "2453250922573823999": {
+    "team_name": "T\u00dc Wyvern",
+    "abbreviation": "T\u00dcW",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.361447,
+    "matches": [
+      {
+        "match_id": "M023",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M024",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M028",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453253901889753087",
+        "opponent_name": "HSK Centauri",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M029",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M060",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.373345
+      },
+      {
+        "match_id": "M090",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.732682
+      },
+      {
+        "match_id": "M123",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.272254
+      },
+      {
+        "match_id": "M153",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.097765
+      },
+      {
+        "match_id": "M186",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.917368
+      },
+      {
+        "match_id": "M217",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.081737
+      },
+      {
+        "match_id": "M251",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.863479
+      },
+      {
+        "match_id": "M282",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.057865
+      },
+      {
+        "match_id": "M301",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.889376
+      },
+      {
+        "match_id": "M318",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2458301451269550079",
+        "opponent_name": "UBTeufelsrochen",
+        "confidence": 0.665538
+      },
+      {
+        "match_id": "M344",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.296783
+      },
+      {
+        "match_id": "M367",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.534962
+      }
+    ]
+  },
+  "2454052653916420095": {
+    "team_name": "Berlin B\u00fcrgergeld",
+    "abbreviation": "BBG",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.546671,
+    "matches": [
+      {
+        "match_id": "M059",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M090",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.732682
+      },
+      {
+        "match_id": "M124",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.364924
+      },
+      {
+        "match_id": "M157",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.654617
+      },
+      {
+        "match_id": "M187",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.704765
+      },
+      {
+        "match_id": "M218",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.80028
+      },
+      {
+        "match_id": "M249",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.688372
+      },
+      {
+        "match_id": "M283",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.801175
+      },
+      {
+        "match_id": "M298",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.677793
+      },
+      {
+        "match_id": "M326",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.042104
+      }
+    ]
+  },
+  "2455253298819690495": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE XR",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.504854,
+    "matches": [
+      {
+        "match_id": "M061",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M089",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.374165
+      },
+      {
+        "match_id": "M125",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.029205
+      },
+      {
+        "match_id": "M155",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.318839
+      },
+      {
+        "match_id": "M188",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.270531
+      },
+      {
+        "match_id": "M221",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.939572
+      },
+      {
+        "match_id": "M251",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.863479
+      },
+      {
+        "match_id": "M284",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.8752
+      },
+      {
+        "match_id": "M298",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.677793
+      },
+      {
+        "match_id": "M327",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.699754
+      }
+    ]
+  },
+  "2453257645178953727": {
+    "team_name": "DArmadillos",
+    "abbreviation": "DA",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.411224,
+    "matches": [
+      {
+        "match_id": "M059",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M091",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M123",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.272254
+      },
+      {
+        "match_id": "M155",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.318839
+      },
+      {
+        "match_id": "M185",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.823563
+      },
+      {
+        "match_id": "M219",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.896382
+      },
+      {
+        "match_id": "M250",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.807669
+      },
+      {
+        "match_id": "M285",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.070913
+      },
+      {
+        "match_id": "M297",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.564785
+      },
+      {
+        "match_id": "M326",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.042104
+      },
+      {
+        "match_id": "M350",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.726957
+      }
+    ]
+  },
+  "2453252104580190207": {
+    "team_name": "404 Average Cake Enjoyer",
+    "abbreviation": "404 Cake",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.382496,
+    "matches": [
+      {
+        "match_id": "M057",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M092",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M124",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.364924
+      },
+      {
+        "match_id": "M153",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.097765
+      },
+      {
+        "match_id": "M188",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.270531
+      },
+      {
+        "match_id": "M220",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.456611
+      },
+      {
+        "match_id": "M253",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.770477
+      },
+      {
+        "match_id": "M285",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.070913
+      },
+      {
+        "match_id": "M299",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.877322
+      },
+      {
+        "match_id": "M327",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.699754
+      },
+      {
+        "match_id": "M351",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.599154
+      }
+    ]
+  },
+  "2454504071097526271": {
+    "team_name": "HGI Amber",
+    "abbreviation": "[HGI]",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.40001,
+    "matches": [
+      {
+        "match_id": "M057",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M091",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M122",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.57349
+      },
+      {
+        "match_id": "M156",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.226361
+      },
+      {
+        "match_id": "M187",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.704765
+      },
+      {
+        "match_id": "M217",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.081737
+      },
+      {
+        "match_id": "M252",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.946636
+      },
+      {
+        "match_id": "M284",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.8752
+      },
+      {
+        "match_id": "M300",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.508127
+      },
+      {
+        "match_id": "M319",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.187007
+      },
+      {
+        "match_id": "M344",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.296783
+      }
+    ]
+  },
+  "2454502608426256383": {
+    "team_name": "KIT SC Eclipse",
+    "abbreviation": "KITE",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.520836,
+    "matches": [
+      {
+        "match_id": "M024",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M026",
+        "matchday": "0",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M060",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.373345
+      },
+      {
+        "match_id": "M093",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.538204
+      },
+      {
+        "match_id": "M121",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.851497
+      },
+      {
+        "match_id": "M154",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.955755
+      },
+      {
+        "match_id": "M185",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.823563
+      },
+      {
+        "match_id": "M221",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.939572
+      },
+      {
+        "match_id": "M253",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.770477
+      },
+      {
+        "match_id": "M283",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.801175
+      },
+      {
+        "match_id": "M300",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.508127
+      },
+      {
+        "match_id": "M321",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453356957136621567",
+        "opponent_name": "LES Connewitz Crusaders",
+        "confidence": 0.085982
+      },
+      {
+        "match_id": "M345",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2455253358944854015",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.419049
+      },
+      {
+        "match_id": "M368",
+        "matchday": "16",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2453239214721171455",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.224953
+      }
+    ]
+  },
+  "2455253358944854015": {
+    "team_name": "Berlin Monkes - UEB",
+    "abbreviation": "BM",
+    "league": "1. Liga",
+    "group": "N",
+    "average_confidence": 0.404023,
+    "matches": [
+      {
+        "match_id": "M058",
+        "matchday": "1",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2453245312148115455",
+        "opponent_name": "DG Infinite",
+        "confidence": 1e-06
+      },
+      {
+        "match_id": "M093",
+        "matchday": "2",
+        "date": "22.04.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.538204
+      },
+      {
+        "match_id": "M125",
+        "matchday": "3",
+        "date": "29.04.2026",
+        "opponent_toornament_id": "2455253298819690495",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.029205
+      },
+      {
+        "match_id": "M156",
+        "matchday": "4",
+        "date": "06.05.2026",
+        "opponent_toornament_id": "2454504071097526271",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.226361
+      },
+      {
+        "match_id": "M189",
+        "matchday": "5",
+        "date": "13.05.2026",
+        "opponent_toornament_id": "2453265666845382655",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.937472
+      },
+      {
+        "match_id": "M220",
+        "matchday": "6",
+        "date": "20.05.2026",
+        "opponent_toornament_id": "2453252104580190207",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.456611
+      },
+      {
+        "match_id": "M249",
+        "matchday": "7",
+        "date": "27.05.2026",
+        "opponent_toornament_id": "2454052653916420095",
+        "opponent_name": "Berlin B\u00fcrgergeld",
+        "confidence": 0.688372
+      },
+      {
+        "match_id": "M282",
+        "matchday": "8",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453250922573823999",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.057865
+      },
+      {
+        "match_id": "M297",
+        "matchday": "9",
+        "date": "03.06.2026",
+        "opponent_toornament_id": "2453257645178953727",
+        "opponent_name": "Darmadillos",
+        "confidence": 0.564785
+      },
+      {
+        "match_id": "M320",
+        "matchday": "14",
+        "date": "10.06.2026",
+        "opponent_toornament_id": "2453353314820749311",
+        "opponent_name": "RUB Goats",
+        "confidence": 0.526329
+      },
+      {
+        "match_id": "M345",
+        "matchday": "15",
+        "date": "17.06.2026",
+        "opponent_toornament_id": "2454502608426256383",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.419049
+      }
+    ]
+  }
+}

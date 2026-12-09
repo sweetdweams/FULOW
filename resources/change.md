@@ -5,6 +5,8 @@
 ## 1.2.14.2-b
 - Korrektur fehlerhafter Anzeige beim Performance Rating
 - Warnhinweis zugefügt
+# 1.2.14.3-b
+- Nachtrag Seedingweek Vorhersagen
 
 # 1.2.13-b -- 04.12.2026
 - Datenaktualisierung
