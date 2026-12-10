@@ -4,7 +4,7 @@
     "abbreviation": "BMAK",
     "league": "3. Liga",
     "group": "B",
-    "average_confidence": 0.533953,
+    "average_confidence": 0.534691,
     "matches": [
       {
         "match_id": "M011",
@@ -21,6 +21,14 @@
         "opponent_toornament_id": "2590354292185350143",
         "opponent_name": "DA Meowntain Dew",
         "confidence": 0.349504
+      },
+      {
+        "match_id": "M352",
+        "matchday": "0",
+        "date": "17.10.2026 18:47",
+        "opponent_toornament_id": "2590957478285658111",
+        "opponent_name": "HSMW Esports Medics",
+        "confidence": 0.542069
       },
       {
         "match_id": "M359",
@@ -1432,8 +1440,16 @@
     "abbreviation": "UKGF",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.579363,
+    "average_confidence": 0.57112,
     "matches": [
+      {
+        "match_id": "M419",
+        "matchday": "1",
+        "date": "21.10.2026 22:43",
+        "opponent_toornament_id": "2586483836587278335",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.513416
+      },
       {
         "match_id": "M426",
         "matchday": "1",
@@ -1724,7 +1740,7 @@
     "abbreviation": "HSMWM",
     "league": "2. Liga",
     "group": "B",
-    "average_confidence": 0.603129,
+    "average_confidence": 0.597023,
     "matches": [
       {
         "match_id": "M012",
@@ -1733,6 +1749,14 @@
         "opponent_toornament_id": "2590958711318716415",
         "opponent_name": "KIT SC Holy Inting Gamblers",
         "confidence": 0.245728
+      },
+      {
+        "match_id": "M352",
+        "matchday": "0",
+        "date": "17.10.2026 18:47",
+        "opponent_toornament_id": "2590337051487920127",
+        "opponent_name": "Berlin Makaken",
+        "confidence": 0.542069
       },
       {
         "match_id": "M359",
@@ -1959,7 +1983,7 @@
     "abbreviation": "MOGO",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.580114,
+    "average_confidence": 0.586743,
     "matches": [
       {
         "match_id": "M001",
@@ -1978,12 +2002,28 @@
         "confidence": 0.432231
       },
       {
+        "match_id": "M419",
+        "matchday": "1",
+        "date": "21.10.2026 22:43",
+        "opponent_toornament_id": "2590349006074681343",
+        "opponent_name": "UKG Fehler",
+        "confidence": 0.513416
+      },
+      {
         "match_id": "M426",
         "matchday": "1",
         "date": "21.10.2026 22:43",
         "opponent_toornament_id": "2590349006074681343",
         "opponent_name": "UKG Fehler",
         "confidence": 0.456982
+      },
+      {
+        "match_id": "M422",
+        "matchday": "2",
+        "date": "01.11.2026 18:48",
+        "opponent_toornament_id": "2590306783029176319",
+        "opponent_name": "DG Athena",
+        "confidence": 0.71973
       },
       {
         "match_id": "M429",
@@ -2381,7 +2421,7 @@
     "abbreviation": "DGE",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.595188,
+    "average_confidence": 0.59351,
     "matches": [
       {
         "match_id": "M003",
@@ -2414,6 +2454,14 @@
         "opponent_toornament_id": "2585138453276159999",
         "opponent_name": "DA Purrgatory",
         "confidence": 0.377916
+      },
+      {
+        "match_id": "M375",
+        "matchday": "1",
+        "date": "25.10.2026 20:14",
+        "opponent_toornament_id": "2585130224314968063",
+        "opponent_name": "HGI Amber",
+        "confidence": 0.57505
       },
       {
         "match_id": "M382",
@@ -2478,8 +2526,16 @@
     "abbreviation": "LU",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.597099,
+    "average_confidence": 0.571068,
     "matches": [
+      {
+        "match_id": "M416",
+        "matchday": "1",
+        "date": "21.10.2026 22:41",
+        "opponent_toornament_id": "2590334561887791103",
+        "opponent_name": "clUEHless",
+        "confidence": 0.469785
+      },
       {
         "match_id": "M423",
         "matchday": "1",
@@ -2487,6 +2543,14 @@
         "opponent_toornament_id": "2590334561887791103",
         "opponent_name": "clUEHless",
         "confidence": 0.486418
+      },
+      {
+        "match_id": "M420",
+        "matchday": "2",
+        "date": "28.10.2026 22:00",
+        "opponent_toornament_id": "2590958711318716415",
+        "opponent_name": "KIT SC Holy Inting Gamblers",
+        "confidence": 0.490136
       },
       {
         "match_id": "M427",
@@ -2754,7 +2818,7 @@
     "abbreviation": "HSKC",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.60954,
+    "average_confidence": 0.62562,
     "matches": [
       {
         "match_id": "M003",
@@ -2771,6 +2835,14 @@
         "opponent_toornament_id": "2585138453276159999",
         "opponent_name": "DA Purrgatory",
         "confidence": 0.35039
+      },
+      {
+        "match_id": "M374",
+        "matchday": "1",
+        "date": "21.10.2026 21:00",
+        "opponent_toornament_id": "2590308275345852415",
+        "opponent_name": "DG Infinite",
+        "confidence": 0.770339
       },
       {
         "match_id": "M381",
@@ -2835,8 +2907,16 @@
     "abbreviation": "DGA",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.585028,
+    "average_confidence": 0.619461,
     "matches": [
+      {
+        "match_id": "M417",
+        "matchday": "1",
+        "date": "21.10.2026 22:13",
+        "opponent_toornament_id": "2590958711318716415",
+        "opponent_name": "KIT SC Holy Inting Gamblers",
+        "confidence": 0.760229
+      },
       {
         "match_id": "M424",
         "matchday": "1",
@@ -2844,6 +2924,14 @@
         "opponent_toornament_id": "2590958711318716415",
         "opponent_name": "KIT SC Holy Inting Gamblers",
         "confidence": 0.270622
+      },
+      {
+        "match_id": "M422",
+        "matchday": "2",
+        "date": "01.11.2026 18:48",
+        "opponent_toornament_id": "2586483836587278335",
+        "opponent_name": "Mogontiacum",
+        "confidence": 0.71973
       },
       {
         "match_id": "M429",
@@ -3030,8 +3118,16 @@
     "abbreviation": "MH",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.573236,
+    "average_confidence": 0.514898,
     "matches": [
+      {
+        "match_id": "M418",
+        "matchday": "1",
+        "date": "24.10.2026 23:14",
+        "opponent_toornament_id": "2590392939621117951",
+        "opponent_name": "RUB Goats N\u00f6 LG",
+        "confidence": 0.143096
+      },
       {
         "match_id": "M425",
         "matchday": "1",
@@ -3039,6 +3135,14 @@
         "opponent_toornament_id": "2590392939621117951",
         "opponent_name": "RUB Goats N\u00f6 LG",
         "confidence": 0.346741
+      },
+      {
+        "match_id": "M421",
+        "matchday": "2",
+        "date": "01.11.2026 21:56",
+        "opponent_toornament_id": "2590334561887791103",
+        "opponent_name": "clUEHless",
+        "confidence": 0.478336
       },
       {
         "match_id": "M428",
@@ -3095,8 +3199,16 @@
     "abbreviation": "HD",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.758107,
+    "average_confidence": 0.760913,
     "matches": [
+      {
+        "match_id": "M372",
+        "matchday": "1",
+        "date": "22.10.2026 23:46",
+        "opponent_toornament_id": "2585128015468699647",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.772749
+      },
       {
         "match_id": "M379",
         "matchday": "1",
@@ -3104,6 +3216,14 @@
         "opponent_toornament_id": "2585128015468699647",
         "opponent_name": "KIT SC Eclipse",
         "confidence": 0.698164
+      },
+      {
+        "match_id": "M376",
+        "matchday": "2",
+        "date": "28.10.2026 21:21",
+        "opponent_toornament_id": "2590296913800220671",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.768725
       },
       {
         "match_id": "M383",
@@ -3160,8 +3280,16 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.746902,
+    "average_confidence": 0.749831,
     "matches": [
+      {
+        "match_id": "M374",
+        "matchday": "1",
+        "date": "21.10.2026 21:00",
+        "opponent_toornament_id": "2585139525469296639",
+        "opponent_name": "HSK Centauri",
+        "confidence": 0.770339
+      },
       {
         "match_id": "M381",
         "matchday": "1",
@@ -3225,8 +3353,16 @@
     "abbreviation": "T\u00dcW",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.691811,
+    "average_confidence": 0.692345,
     "matches": [
+      {
+        "match_id": "M373",
+        "matchday": "1",
+        "date": "21.10.2026 22:17",
+        "opponent_toornament_id": "2590296913800220671",
+        "opponent_name": "UEBertrieben gutaussehend",
+        "confidence": 0.696083
+      },
       {
         "match_id": "M380",
         "matchday": "1",
@@ -3290,8 +3426,16 @@
     "abbreviation": "WUE",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.640973,
+    "average_confidence": 0.65102,
     "matches": [
+      {
+        "match_id": "M371",
+        "matchday": "1",
+        "date": "21.10.2026 21:08",
+        "opponent_toornament_id": "2585115943237111807",
+        "opponent_name": "404 Average Cake Enjoyer",
+        "confidence": 0.73633
+      },
       {
         "match_id": "M378",
         "matchday": "1",
@@ -3299,6 +3443,14 @@
         "opponent_toornament_id": "2585115943237111807",
         "opponent_name": "404 Average Cake Enjoyer",
         "confidence": 0.648775
+      },
+      {
+        "match_id": "M377",
+        "matchday": "2",
+        "date": "28.10.2026 21:20",
+        "opponent_toornament_id": "2585128015468699647",
+        "opponent_name": "KIT SC Eclipse",
+        "confidence": 0.636041
       },
       {
         "match_id": "M384",
@@ -3355,8 +3507,16 @@
     "abbreviation": "404",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.635957,
+    "average_confidence": 0.648503,
     "matches": [
+      {
+        "match_id": "M371",
+        "matchday": "1",
+        "date": "21.10.2026 21:08",
+        "opponent_toornament_id": "2590310476602314751",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.73633
+      },
       {
         "match_id": "M378",
         "matchday": "1",
@@ -3420,8 +3580,16 @@
     "abbreviation": "HGI",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.566425,
+    "average_confidence": 0.567503,
     "matches": [
+      {
+        "match_id": "M375",
+        "matchday": "1",
+        "date": "25.10.2026 20:14",
+        "opponent_toornament_id": "2586525734124064767",
+        "opponent_name": "DG Elysium",
+        "confidence": 0.57505
+      },
       {
         "match_id": "M382",
         "matchday": "1",
@@ -3485,8 +3653,16 @@
     "abbreviation": "KITE",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.650056,
+    "average_confidence": 0.662131,
     "matches": [
+      {
+        "match_id": "M372",
+        "matchday": "1",
+        "date": "22.10.2026 23:46",
+        "opponent_toornament_id": "2585108322625959935",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.772749
+      },
       {
         "match_id": "M379",
         "matchday": "1",
@@ -3494,6 +3670,14 @@
         "opponent_toornament_id": "2585108322625959935",
         "opponent_name": "Hamburger Delfine",
         "confidence": 0.698164
+      },
+      {
+        "match_id": "M377",
+        "matchday": "2",
+        "date": "28.10.2026 21:20",
+        "opponent_toornament_id": "2590310476602314751",
+        "opponent_name": "WUE X-Rays",
+        "confidence": 0.636041
       },
       {
         "match_id": "M384",
@@ -3550,8 +3734,16 @@
     "abbreviation": "UEB",
     "league": "1. Liga",
     "group": "N",
-    "average_confidence": 0.646182,
+    "average_confidence": 0.665342,
     "matches": [
+      {
+        "match_id": "M373",
+        "matchday": "1",
+        "date": "21.10.2026 22:17",
+        "opponent_toornament_id": "2590295683919237119",
+        "opponent_name": "T\u00dc Wyvern",
+        "confidence": 0.696083
+      },
       {
         "match_id": "M380",
         "matchday": "1",
@@ -3559,6 +3751,14 @@
         "opponent_toornament_id": "2590295683919237119",
         "opponent_name": "T\u00dc Wyvern",
         "confidence": 0.560514
+      },
+      {
+        "match_id": "M376",
+        "matchday": "2",
+        "date": "28.10.2026 21:21",
+        "opponent_toornament_id": "2585108322625959935",
+        "opponent_name": "Hamburger Delfine",
+        "confidence": 0.768725
       },
       {
         "match_id": "M383",
@@ -3720,7 +3920,7 @@
     "abbreviation": "clUEH",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.490838,
+    "average_confidence": 0.488042,
     "matches": [
       {
         "match_id": "M008",
@@ -3747,12 +3947,28 @@
         "confidence": 0.360166
       },
       {
+        "match_id": "M416",
+        "matchday": "1",
+        "date": "21.10.2026 22:41",
+        "opponent_toornament_id": "2590319602359265279",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.469785
+      },
+      {
         "match_id": "M423",
         "matchday": "1",
         "date": "21.10.2026 22:41",
         "opponent_toornament_id": "2590319602359265279",
         "opponent_name": "LUnatics Ludwigshafen",
         "confidence": 0.486418
+      },
+      {
+        "match_id": "M421",
+        "matchday": "2",
+        "date": "01.11.2026 21:56",
+        "opponent_toornament_id": "2590379344771510271",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.478336
       },
       {
         "match_id": "M428",
@@ -3906,7 +4122,7 @@
     "abbreviation": "RUBGN\u00d6",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.556246,
+    "average_confidence": 0.510341,
     "matches": [
       {
         "match_id": "M011",
@@ -3915,6 +4131,14 @@
         "opponent_toornament_id": "2590337051487920127",
         "opponent_name": "Berlin Makaken",
         "confidence": 0.342069
+      },
+      {
+        "match_id": "M418",
+        "matchday": "1",
+        "date": "24.10.2026 23:14",
+        "opponent_toornament_id": "2590379344771510271",
+        "opponent_name": "Mainhardt",
+        "confidence": 0.143096
       },
       {
         "match_id": "M425",
@@ -3979,7 +4203,7 @@
     "abbreviation": "KITSCH",
     "league": "2. Liga",
     "group": "A",
-    "average_confidence": 0.569021,
+    "average_confidence": 0.580254,
     "matches": [
       {
         "match_id": "M012",
@@ -3990,12 +4214,28 @@
         "confidence": 0.245728
       },
       {
+        "match_id": "M417",
+        "matchday": "1",
+        "date": "21.10.2026 22:13",
+        "opponent_toornament_id": "2590306783029176319",
+        "opponent_name": "DG Athena",
+        "confidence": 0.760229
+      },
+      {
         "match_id": "M424",
         "matchday": "1",
         "date": "21.10.2026 22:13",
         "opponent_toornament_id": "2590306783029176319",
         "opponent_name": "DG Athena",
         "confidence": 0.270622
+      },
+      {
+        "match_id": "M420",
+        "matchday": "2",
+        "date": "28.10.2026 22:00",
+        "opponent_toornament_id": "2590319602359265279",
+        "opponent_name": "LUnatics Ludwigshafen",
+        "confidence": 0.490136
       },
       {
         "match_id": "M427",

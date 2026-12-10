@@ -1,3 +1,6 @@
+# 1.2.15-b -- 10.12.2026
+- Datenaktualisierung
+
 # 1.2.14-b -- 06.12.2026
 - Datenaktualisierung
 ## 1.2.14.1-b

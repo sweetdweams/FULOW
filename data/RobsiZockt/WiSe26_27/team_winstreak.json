@@ -212,9 +212,10 @@
     "abbreviation": "DGA",
     "league": "2. Liga",
     "group": "A",
-    "longest_winstreak": 5,
+    "longest_winstreak": 6,
     "current_winstreak": 0,
     "longest_streak_matchdays": [
+      "2",
       "2",
       "3",
       "4",
@@ -235,15 +236,31 @@
       "7"
     ]
   },
+  "2590379344771510271": {
+    "team_name": "Mainhardt",
+    "abbreviation": "MH",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 4,
+    "current_winstreak": 1,
+    "longest_streak_matchdays": [
+      "1",
+      "1",
+      "2",
+      "2"
+    ]
+  },
   "2585108322625959935": {
     "team_name": "Hamburger Delfine",
     "abbreviation": "HD",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 7,
-    "current_winstreak": 7,
+    "longest_winstreak": 9,
+    "current_winstreak": 9,
     "longest_streak_matchdays": [
       "1",
+      "1",
+      "2",
       "2",
       "3",
       "4",
@@ -257,9 +274,10 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 7,
-    "current_winstreak": 7,
+    "longest_winstreak": 8,
+    "current_winstreak": 8,
     "longest_streak_matchdays": [
+      "1",
       "1",
       "2",
       "3",
@@ -267,6 +285,19 @@
       "5",
       "6",
       "7"
+    ]
+  },
+  "2585130224314968063": {
+    "team_name": "HGI Amber",
+    "abbreviation": "HGI",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 0,
+    "longest_streak_matchdays": [
+      "1",
+      "1",
+      "2"
     ]
   },
   "2585128015468699647": {
@@ -277,9 +308,9 @@
     "longest_winstreak": 3,
     "current_winstreak": 3,
     "longest_streak_matchdays": [
-      "5",
-      "6",
-      "7"
+      "2",
+      "2",
+      "3"
     ]
   },
   "2590296913800220671": {
@@ -334,11 +365,13 @@
     "abbreviation": "KITSCH",
     "league": "2. Liga",
     "group": "A",
-    "longest_winstreak": 3,
+    "longest_winstreak": 5,
     "current_winstreak": 0,
     "longest_streak_matchdays": [
       "0",
       "1",
+      "1",
+      "2",
       "2"
     ]
   },

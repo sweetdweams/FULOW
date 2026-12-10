@@ -7,12 +7,12 @@
     "wins_to_0": 1,
     "wins_to_1": 3,
     "wins_to_2": 0,
-    "losses_0_to": 4,
+    "losses_0_to": 5,
     "losses_1_to": 1,
     "losses_2_to": 1,
     "total_wins": 4,
-    "total_losses": 6,
-    "total_matches": 10
+    "total_losses": 7,
+    "total_matches": 11
   },
   "2590375477015050239": {
     "team_name": "HsGL Pumas",
@@ -306,13 +306,13 @@
     "group": "A",
     "wins_to_0": 0,
     "wins_to_1": 2,
-    "wins_to_2": 1,
+    "wins_to_2": 2,
     "losses_0_to": 3,
     "losses_1_to": 0,
     "losses_2_to": 1,
-    "total_wins": 3,
+    "total_wins": 4,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 8
   },
   "2590301407059513343": {
     "team_name": "HsGL Fennecs",
@@ -364,15 +364,15 @@
     "abbreviation": "HSMWM",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 2,
+    "wins_to_0": 3,
     "wins_to_1": 0,
     "wins_to_2": 1,
     "losses_0_to": 5,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 3,
+    "total_wins": 4,
     "total_losses": 6,
-    "total_matches": 9
+    "total_matches": 10
   },
   "2590957835701493759": {
     "team_name": "LES GOOO",
@@ -412,12 +412,12 @@
     "wins_to_0": 1,
     "wins_to_1": 0,
     "wins_to_2": 2,
-    "losses_0_to": 3,
+    "losses_0_to": 4,
     "losses_1_to": 1,
-    "losses_2_to": 2,
+    "losses_2_to": 3,
     "total_wins": 3,
-    "total_losses": 6,
-    "total_matches": 9
+    "total_losses": 8,
+    "total_matches": 11
   },
   "2590359482246379519": {
     "team_name": "ESUG L\u00fcckenf\u00fcller",
@@ -504,10 +504,10 @@
     "wins_to_2": 2,
     "losses_0_to": 4,
     "losses_1_to": 1,
-    "losses_2_to": 1,
+    "losses_2_to": 2,
     "total_wins": 5,
-    "total_losses": 6,
-    "total_matches": 11
+    "total_losses": 7,
+    "total_matches": 12
   },
   "2590319602359265279": {
     "team_name": "LUnatics Ludwigshafen",
@@ -516,13 +516,13 @@
     "group": "A",
     "wins_to_0": 3,
     "wins_to_1": 1,
-    "wins_to_2": 2,
+    "wins_to_2": 3,
     "losses_0_to": 0,
     "losses_1_to": 0,
-    "losses_2_to": 1,
-    "total_wins": 6,
-    "total_losses": 1,
-    "total_matches": 7
+    "losses_2_to": 2,
+    "total_wins": 7,
+    "total_losses": 2,
+    "total_matches": 9
   },
   "2590342235314575359": {
     "team_name": "KIT SC White Lotus",
@@ -577,27 +577,27 @@
     "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 0,
-    "losses_0_to": 3,
+    "losses_0_to": 4,
     "losses_1_to": 2,
     "losses_2_to": 2,
     "total_wins": 2,
-    "total_losses": 7,
-    "total_matches": 9
+    "total_losses": 8,
+    "total_matches": 10
   },
   "2590306783029176319": {
     "team_name": "DG Athena",
     "abbreviation": "DGA",
     "league": "2. Liga",
     "group": "A",
-    "wins_to_0": 3,
+    "wins_to_0": 4,
     "wins_to_1": 1,
     "wins_to_2": 1,
     "losses_0_to": 0,
-    "losses_1_to": 2,
+    "losses_1_to": 3,
     "losses_2_to": 0,
-    "total_wins": 5,
-    "total_losses": 2,
-    "total_matches": 7
+    "total_wins": 6,
+    "total_losses": 3,
+    "total_matches": 9
   },
   "2590385460707395583": {
     "team_name": "BeK Flotten Sprotten",
@@ -635,44 +635,44 @@
     "league": "2. Liga",
     "group": "A",
     "wins_to_0": 0,
-    "wins_to_1": 2,
-    "wins_to_2": 1,
+    "wins_to_1": 3,
+    "wins_to_2": 2,
     "losses_0_to": 1,
     "losses_1_to": 2,
     "losses_2_to": 1,
-    "total_wins": 3,
+    "total_wins": 5,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 9
   },
   "2585108322625959935": {
     "team_name": "Hamburger Delfine",
     "abbreviation": "HD",
     "league": "1. Liga",
     "group": "N",
-    "wins_to_0": 6,
+    "wins_to_0": 8,
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 0,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 7,
+    "total_wins": 9,
     "total_losses": 0,
-    "total_matches": 7
+    "total_matches": 9
   },
   "2590308275345852415": {
     "team_name": "DG Infinite",
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "wins_to_0": 5,
+    "wins_to_0": 6,
     "wins_to_1": 2,
     "wins_to_2": 0,
     "losses_0_to": 0,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 7,
+    "total_wins": 8,
     "total_losses": 0,
-    "total_matches": 7
+    "total_matches": 8
   },
   "2590295683919237119": {
     "team_name": "T\u00dc Wyvern",
@@ -683,11 +683,11 @@
     "wins_to_1": 1,
     "wins_to_2": 1,
     "losses_0_to": 2,
-    "losses_1_to": 2,
+    "losses_1_to": 3,
     "losses_2_to": 1,
     "total_wins": 2,
-    "total_losses": 5,
-    "total_matches": 7
+    "total_losses": 6,
+    "total_matches": 8
   },
   "2590310476602314751": {
     "team_name": "WUE X-Rays",
@@ -695,14 +695,14 @@
     "league": "1. Liga",
     "group": "N",
     "wins_to_0": 1,
-    "wins_to_1": 2,
+    "wins_to_1": 3,
     "wins_to_2": 0,
     "losses_0_to": 1,
-    "losses_1_to": 3,
+    "losses_1_to": 4,
     "losses_2_to": 0,
-    "total_wins": 3,
-    "total_losses": 4,
-    "total_matches": 7
+    "total_wins": 4,
+    "total_losses": 5,
+    "total_matches": 9
   },
   "2585115943237111807": {
     "team_name": "404 Average Cake Enjoyer",
@@ -713,11 +713,11 @@
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 2,
-    "losses_1_to": 4,
+    "losses_1_to": 5,
     "losses_2_to": 0,
     "total_wins": 1,
-    "total_losses": 6,
-    "total_matches": 7
+    "total_losses": 7,
+    "total_matches": 8
   },
   "2585130224314968063": {
     "team_name": "HGI Amber",
@@ -726,13 +726,13 @@
     "group": "N",
     "wins_to_0": 1,
     "wins_to_1": 1,
-    "wins_to_2": 1,
+    "wins_to_2": 2,
     "losses_0_to": 2,
     "losses_1_to": 1,
     "losses_2_to": 1,
-    "total_wins": 3,
+    "total_wins": 4,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 8
   },
   "2585128015468699647": {
     "team_name": "KIT SC Eclipse",
@@ -740,14 +740,14 @@
     "league": "1. Liga",
     "group": "N",
     "wins_to_0": 1,
-    "wins_to_1": 3,
+    "wins_to_1": 4,
     "wins_to_2": 1,
-    "losses_0_to": 2,
+    "losses_0_to": 3,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 5,
-    "total_losses": 2,
-    "total_matches": 7
+    "total_wins": 6,
+    "total_losses": 3,
+    "total_matches": 9
   },
   "2590296913800220671": {
     "team_name": "UEBertrieben gutaussehend",
@@ -755,14 +755,14 @@
     "league": "1. Liga",
     "group": "N",
     "wins_to_0": 2,
-    "wins_to_1": 3,
+    "wins_to_1": 4,
     "wins_to_2": 0,
-    "losses_0_to": 1,
+    "losses_0_to": 2,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 5,
-    "total_losses": 2,
-    "total_matches": 7
+    "total_wins": 6,
+    "total_losses": 3,
+    "total_matches": 9
   },
   "2585138453276159999": {
     "team_name": "DA Purrgatory",
@@ -788,11 +788,11 @@
     "wins_to_1": 1,
     "wins_to_2": 1,
     "losses_0_to": 4,
-    "losses_1_to": 1,
-    "losses_2_to": 2,
+    "losses_1_to": 2,
+    "losses_2_to": 3,
     "total_wins": 3,
-    "total_losses": 7,
-    "total_matches": 10
+    "total_losses": 9,
+    "total_matches": 12
   },
   "2590382746176030719": {
     "team_name": "1. ECF SendHelpAgain",
@@ -819,10 +819,10 @@
     "wins_to_2": 1,
     "losses_0_to": 1,
     "losses_1_to": 1,
-    "losses_2_to": 2,
+    "losses_2_to": 3,
     "total_wins": 4,
-    "total_losses": 4,
-    "total_matches": 8
+    "total_losses": 5,
+    "total_matches": 9
   },
   "2590958711318716415": {
     "team_name": "KIT SC Holy Inting Gamblers",
@@ -830,14 +830,14 @@
     "league": "2. Liga",
     "group": "A",
     "wins_to_0": 2,
-    "wins_to_1": 2,
-    "wins_to_2": 1,
+    "wins_to_1": 3,
+    "wins_to_2": 2,
     "losses_0_to": 0,
     "losses_1_to": 2,
     "losses_2_to": 1,
-    "total_wins": 5,
+    "total_wins": 7,
     "total_losses": 3,
-    "total_matches": 8
+    "total_matches": 10
   },
   "2590354292185350143": {
     "team_name": "DA Meowntain Dew",

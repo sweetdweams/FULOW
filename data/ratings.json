@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T23:02:10+00:00",
-  "rating_updated_at": "2026-12-06T23:02:10+00:00",
+  "generated_at": "2026-12-10T08:33:42+00:00",
+  "rating_updated_at": "2026-12-10T08:33:42+00:00",
   "matchday_timestamps": {
     "0": "2026-11-29T10:23:54+00:00",
     "1": "2026-10-25T20:00:00+00:00",
@@ -10,7 +10,7 @@
     "5": "2026-11-25T11:02:07+00:00",
     "6": "2026-12-04T13:04:33+00:00",
     "17": "2026-11-29T09:40:11+00:00",
-    "7": "2026-12-06T23:02:10+00:00"
+    "7": "2026-12-10T08:33:42+00:00"
   },
   "rating_date": "06.12.2026 21:26",
   "season": "Season WiSe26/27",
@@ -499,7 +499,7 @@
       "matchday": 7,
       "initial_rating": 1250.0,
       "rating": 1219.9461,
-      "power_rating": 1214.6396,
+      "power_rating": 1214.6397,
       "form": -0.1667,
       "rating_deviation": 106.1299,
       "matches_played": 10,
@@ -547,7 +547,7 @@
       "matchday": 7,
       "initial_rating": 1850.0,
       "rating": 2002.8798,
-      "power_rating": 1995.0299,
+      "power_rating": 1995.0298,
       "form": -0.2333,
       "rating_deviation": 112.1426,
       "matches_played": 8,
@@ -835,7 +835,7 @@
       "matchday": 7,
       "initial_rating": 2450,
       "rating": 2386.2679,
-      "power_rating": 2365.3917,
+      "power_rating": 2365.3918,
       "form": -0.6333,
       "rating_deviation": 109.8747,
       "matches_played": 11,
@@ -1075,7 +1075,7 @@
       "matchday": 7,
       "initial_rating": 2450,
       "rating": 3451.2787,
-      "power_rating": 3499.6637,
+      "power_rating": 3499.6636,
       "form": 0.9667,
       "rating_deviation": 166.8447,
       "matches_played": 7,
