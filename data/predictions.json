@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T08:33:42+00:00",
-  "matchday": 8,
+  "generated_at": "2026-12-13T19:51:16+00:00",
+  "matchday": 9,
   "predictions": [
     {
       "match_id": "ROW_682",
@@ -17,85 +17,9 @@
         "id": "T030",
         "name": "Haiground"
       },
-      "probability_a": 0.448442,
-      "probability_b": 0.551558,
-      "confidence": 0.486029
-    },
-    {
-      "match_id": "M407",
-      "date": "09.12.2026 22:36",
-      "season": "Season WiSe26/27",
-      "league": "1. Liga",
-      "phase": "Regular Season",
-      "matchday": "8",
-      "team_a": {
-        "id": "T063",
-        "name": "KIT SC Eclipse"
-      },
-      "team_b": {
-        "id": "T040",
-        "name": "DG Elysium"
-      },
-      "probability_a": 0.894984,
-      "probability_b": 0.105016,
-      "confidence": 0.826031
-    },
-    {
-      "match_id": "M409",
-      "date": "09.12.2026 22:36",
-      "season": "Season WiSe26/27",
-      "league": "1. Liga",
-      "phase": "Regular Season",
-      "matchday": "8",
-      "team_a": {
-        "id": "T061",
-        "name": "404 Average Cake Enjoyer"
-      },
-      "team_b": {
-        "id": "T057",
-        "name": "T\u00dc Wyvern"
-      },
-      "probability_a": 0.480551,
-      "probability_b": 0.519449,
-      "confidence": 0.473731
-    },
-    {
-      "match_id": "M641",
-      "date": "10.12.2026 20:00",
-      "season": "Season WiSe26/27",
-      "league": "4. Liga",
-      "phase": "Regular Season",
-      "matchday": "8",
-      "team_a": {
-        "id": "T027",
-        "name": "KIT SC [k\u0153ri]werk addicted tryhards"
-      },
-      "team_b": {
-        "id": "T086",
-        "name": "HSMW Esports Quacksalber"
-      },
-      "probability_a": 0.785755,
-      "probability_b": 0.214245,
-      "confidence": 0.737404
-    },
-    {
-      "match_id": "ROW_681",
-      "date": "10.12.2026 20:00",
-      "season": "Season WiSe26/27",
-      "league": "3. Liga",
-      "phase": "Regular Season",
-      "matchday": "8",
-      "team_a": {
-        "id": "T029",
-        "name": "LES GOOO"
-      },
-      "team_b": {
-        "id": "T053",
-        "name": "bUDSweiser"
-      },
-      "probability_a": 0.35228,
-      "probability_b": 0.64772,
-      "confidence": 0.696101
+      "probability_a": 0.443984,
+      "probability_b": 0.556016,
+      "confidence": 0.496185
     },
     {
       "match_id": "ROW_688",
@@ -112,9 +36,389 @@
         "id": "T076",
         "name": "UKG Runaway"
       },
-      "probability_a": 0.600738,
-      "probability_b": 0.399262,
-      "confidence": 0.530876
+      "probability_a": 0.599705,
+      "probability_b": 0.400295,
+      "confidence": 0.529173
+    },
+    {
+      "match_id": "M411",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "1. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T059",
+        "name": "WUE X-Rays"
+      },
+      "team_b": {
+        "id": "T057",
+        "name": "T\u00dc Wyvern"
+      },
+      "probability_a": 0.791063,
+      "probability_b": 0.208937,
+      "confidence": 0.793745
+    },
+    {
+      "match_id": "M412",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "1. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T063",
+        "name": "KIT SC Eclipse"
+      },
+      "team_b": {
+        "id": "T049",
+        "name": "HSK Centauri"
+      },
+      "probability_a": 0.925019,
+      "probability_b": 0.074981,
+      "confidence": 0.837822
+    },
+    {
+      "match_id": "M413",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "1. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T061",
+        "name": "404 Average Cake Enjoyer"
+      },
+      "team_b": {
+        "id": "T040",
+        "name": "DG Elysium"
+      },
+      "probability_a": 0.790911,
+      "probability_b": 0.209089,
+      "confidence": 0.77176
+    },
+    {
+      "match_id": "M414",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "1. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T055",
+        "name": "Hamburger Delfine"
+      },
+      "team_b": {
+        "id": "T062",
+        "name": "HGI Amber"
+      },
+      "probability_a": 0.924479,
+      "probability_b": 0.075521,
+      "confidence": 0.855329
+    },
+    {
+      "match_id": "M415",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "1. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T064",
+        "name": "UEBertrieben gutaussehend"
+      },
+      "team_b": {
+        "id": "T056",
+        "name": "DG Infinite"
+      },
+      "probability_a": 0.156688,
+      "probability_b": 0.843312,
+      "confidence": 0.803207
+    },
+    {
+      "match_id": "M648",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T074",
+        "name": "T\u00dc V\u00ed\u00f0\u00f3pnir"
+      },
+      "team_b": {
+        "id": "T002",
+        "name": "HsGL Pumas"
+      },
+      "probability_a": 0.77552,
+      "probability_b": 0.22448,
+      "confidence": 0.729662
+    },
+    {
+      "match_id": "M649",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T038",
+        "name": "THM Knights"
+      },
+      "team_b": {
+        "id": "T005",
+        "name": "Ilmenauer T.E.E."
+      },
+      "probability_a": 0.7028,
+      "probability_b": 0.2972,
+      "confidence": 0.679183
+    },
+    {
+      "match_id": "M650",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T085",
+        "name": "OVGU Esports"
+      },
+      "team_b": {
+        "id": "T072",
+        "name": "Mia san Meta"
+      },
+      "probability_a": 0.450728,
+      "probability_b": 0.549272,
+      "confidence": 0.473752
+    },
+    {
+      "match_id": "M651",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T081",
+        "name": "DA Katerstrophe"
+      },
+      "team_b": {
+        "id": "T075",
+        "name": "DA Wasted Pawtential"
+      },
+      "probability_a": 0.753675,
+      "probability_b": 0.246325,
+      "confidence": 0.716862
+    },
+    {
+      "match_id": "M652",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T010",
+        "name": "KIT SC Bober"
+      },
+      "team_b": {
+        "id": "T083",
+        "name": "OSGG Pink DinOS"
+      },
+      "probability_a": 0.369999,
+      "probability_b": 0.630001,
+      "confidence": 0.647703
+    },
+    {
+      "match_id": "M653",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T012",
+        "name": "ESUG PlatParty"
+      },
+      "team_b": {
+        "id": "T020",
+        "name": "Purrfect Aim"
+      },
+      "probability_a": 0.615927,
+      "probability_b": 0.384073,
+      "confidence": 0.644657
+    },
+    {
+      "match_id": "M654",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T086",
+        "name": "HSMW Esports Quacksalber"
+      },
+      "team_b": {
+        "id": "T019",
+        "name": "KIT SC Spezi auf 1"
+      },
+      "probability_a": 0.564239,
+      "probability_b": 0.435761,
+      "confidence": 0.488053
+    },
+    {
+      "match_id": "M655",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T078",
+        "name": "KIT SC Ragebait Raudis"
+      },
+      "team_b": {
+        "id": "T014",
+        "name": "Hai Noon"
+      },
+      "probability_a": 0.563378,
+      "probability_b": 0.436622,
+      "confidence": 0.621367
+    },
+    {
+      "match_id": "M656",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T007",
+        "name": "DG Lotus"
+      },
+      "team_b": {
+        "id": "T027",
+        "name": "KIT SC [k\u0153ri]werk addicted tryhards"
+      },
+      "probability_a": 0.351365,
+      "probability_b": 0.648635,
+      "confidence": 0.662657
+    },
+    {
+      "match_id": "M657",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T022",
+        "name": "BUW Strays"
+      },
+      "team_b": {
+        "id": "T016",
+        "name": "BeK F\u00f6rdeschwimmer"
+      },
+      "probability_a": 0.402706,
+      "probability_b": 0.597294,
+      "confidence": 0.578945
+    },
+    {
+      "match_id": "M658",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T084",
+        "name": "UKGarKeinPlan"
+      },
+      "team_b": {
+        "id": "T008",
+        "name": "Skill IssUEH"
+      },
+      "probability_a": 0.826615,
+      "probability_b": 0.173385,
+      "confidence": 0.756193
+    },
+    {
+      "match_id": "M659",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T015",
+        "name": "LES Leutzscher Lappen"
+      },
+      "team_b": {
+        "id": "T017",
+        "name": "LUNA Nova"
+      },
+      "probability_a": 0.649619,
+      "probability_b": 0.350381,
+      "confidence": 0.656332
+    },
+    {
+      "match_id": "M660",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T080",
+        "name": "DA Meowfia"
+      },
+      "team_b": {
+        "id": "T073",
+        "name": "AIX Super C9"
+      },
+      "probability_a": 0.826319,
+      "probability_b": 0.173681,
+      "confidence": 0.756616
+    },
+    {
+      "match_id": "M661",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T009",
+        "name": "Bremer Wasch Dienst"
+      },
+      "team_b": {
+        "id": "T079",
+        "name": "UKG GutGuterAmGutesten"
+      },
+      "probability_a": 0.573103,
+      "probability_b": 0.426897,
+      "confidence": 0.507289
+    },
+    {
+      "match_id": "M662",
+      "date": "",
+      "season": "Season WiSe26/27",
+      "league": "4. Liga",
+      "phase": "Regular Season",
+      "matchday": "9",
+      "team_a": {
+        "id": "T082",
+        "name": "DG Orion"
+      },
+      "team_b": {
+        "id": "T013",
+        "name": "UKGrrrS\u00fc\u00dfm\u00e4use"
+      },
+      "probability_a": 0.850962,
+      "probability_b": 0.149038,
+      "confidence": 0.750102
     }
   ]
 }

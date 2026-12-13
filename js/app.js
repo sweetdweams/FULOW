@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.14.3-b */
+/* Webseite version = 1.2.15-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
@@ -22,6 +22,24 @@ let matchDateLoadPromise = null;
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const GERMAN_DATE_RE = /^(\d{2})\.(\d{2})\.(\d{4})$/;
 const MATCH_ID_RE = /^[A-Za-z0-9_-]{1,32}$/;
+
+function normalizeSeasonKey(value) {
+  return String(value || '')
+    .trim()
+    .replace(/^(?:(?:season|saison)(?:\s+|$))+/i, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function sameSeason(a, b) {
+  return normalizeSeasonKey(a).toLowerCase() === normalizeSeasonKey(b).toLowerCase();
+}
+
+function formatSeasonLabel(value, prefix = 'Saison') {
+  const core = normalizeSeasonKey(value);
+  if (!core) return prefix || '';
+  return prefix ? `${prefix} ${core}` : core;
+}
 
 function isValidIsoDate(value) {
   if (typeof value !== 'string' || !ISO_DATE_RE.test(value)) return false;
@@ -437,7 +455,7 @@ function currentLeagueThresholds(teamsData, performanceHistory) {
 function currentCrosszoneEntry(teamsData, performanceHistory) {
   const currentSeason = teamsData?.season;
   const historyEntries = performanceHistory?.history || [];
-  const currentEntries = historyEntries.filter(entry => entry.season === currentSeason);
+  const currentEntries = historyEntries.filter(entry => sameSeason(entry.season, currentSeason));
   return currentEntries.length ? currentEntries[currentEntries.length - 1] : null;
 }
 
@@ -457,18 +475,87 @@ function predictedSustainableLevel(team) {
 const SUN_SVG = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`;
 const MOON_SVG = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
 
+const TEAM_BACK_TARGETS = {
+  predictions: {
+    href: '../predictions/predictions.html',
+    text: '← Zurück zu den Vorhersagen',
+    navHref: '../predictions/predictions.html'
+  },
+  home: {
+    href: '../index.html',
+    text: '← Zurück zur Startseite',
+    navHref: '../index.html'
+  },
+  compare: {
+    href: '../compare/compare.html',
+    text: '← Zurück zum Teamvergleich',
+    navHref: '../compare/compare.html'
+  },
+  teams: {
+    href: 'team_ranking.html',
+    text: '← Back to performance ranking',
+    navHref: '../teams/team_ranking.html'
+  }
+};
+
+function currentTeamOrigin() {
+  if (page === 'team-detail') {
+    return new URLSearchParams(window.location.search).get('from') || '';
+  }
+  return page || '';
+}
+
+function teamDetailHref(id) {
+  const params = new URLSearchParams({ id });
+  const origin = currentTeamOrigin();
+  if (origin) params.set('from', origin);
+  return `${ROOT}teams/team_detail.html?${params.toString()}`;
+}
+
+function resolveTeamBackOrigin() {
+  const fromParam = new URLSearchParams(window.location.search).get('from');
+  if (fromParam && TEAM_BACK_TARGETS[fromParam]) return fromParam;
+
+  if (document.referrer) {
+    try {
+      const refPath = new URL(document.referrer).pathname;
+      if (refPath.endsWith('/predictions.html')) return 'predictions';
+      if (refPath.endsWith('/compare.html')) return 'compare';
+      if (refPath.endsWith('/index.html') || refPath === '/' || refPath.endsWith('/FULOW/')) return 'home';
+    } catch (e) {
+      // ignore invalid referrer
+    }
+  }
+  return 'teams';
+}
+
+function applyTeamBackNavigation() {
+  const origin = resolveTeamBackOrigin();
+  const target = TEAM_BACK_TARGETS[origin] || TEAM_BACK_TARGETS.teams;
+  const backLink = document.querySelector('#team-back-link');
+  if (backLink) {
+    backLink.setAttribute('href', target.href);
+    backLink.textContent = target.text;
+  }
+  const navLinks = document.querySelectorAll('#site-nav a');
+  navLinks.forEach(link => {
+    const isActive = link.getAttribute('href') === target.navHref;
+    link.classList.toggle('active', isActive);
+  });
+}
+
 function teamLink(id, name, className = 'team-link') {
   if (!id) return element('span', { className, text: name });
-  return element('a', { className, text: name, attributes: { href: `${ROOT}teams/team_detail.html?id=${encodeURIComponent(id)}` } });
+  return element('a', { className, text: name, attributes: { href: teamDetailHref(id) } });
 }
 function teamfLink(id, name, className = 'teamf-link') {
   if (!id) return element('span', { className, text: name });
-  return element('a', { className, text: name, attributes: { href: `${ROOT}teams/team_detail.html?id=${encodeURIComponent(id)}` } });
+  return element('a', { className, text: name, attributes: { href: teamDetailHref(id) } });
 }
 
 function computeTeamTrends(teams, ratingHistory) {
   const activeSeason = teams.find(t => t.season)?.season || (ratingHistory?.history?.[ratingHistory.history.length - 1]?.season);
-  let seasonHistory = (ratingHistory?.history || []).filter(entry => entry.season === activeSeason);
+  let seasonHistory = (ratingHistory?.history || []).filter(entry => sameSeason(entry.season, activeSeason));
 
   // Bestimme den aktuell publizierten Spieltag über alle Teams
   const publishedMd = Math.max(...teams.map(t => Number(t.matchday) || 0), 0);
@@ -1370,13 +1457,13 @@ function weightsHistoryChart(history) {
 
     // Season boundaries
     pointsWithWeights.forEach((point, index) => {
-      if (index > 0 && point.season !== pointsWithWeights[index - 1].season) {
+      if (index > 0 && !sameSeason(point.season, pointsWithWeights[index - 1].season)) {
         const xPos = x(index);
         svg.append(svgElement('line', {
           attributes: { x1: xPos, x2: xPos, y1: padding.top, y2: height - padding.bottom },
           style: { stroke: 'var(--line)', strokeDasharray: '4 4', strokeWidth: '1.5' }
         }));
-        const seasonName = (point.season || '').replace('Season ', '');
+        const seasonName = normalizeSeasonKey(point.season);
         svg.append(svgElement('text', {
           className: 'chart-x-label',
           attributes: { x: xPos + 4, y: padding.top + 14, 'text-anchor': 'start' },
@@ -1394,7 +1481,7 @@ function weightsHistoryChart(history) {
       labelIndices.add(0);
       labelIndices.add(pointsWithWeights.length - 1);
       pointsWithWeights.forEach((p, idx) => {
-        if (idx > 0 && p.season !== pointsWithWeights[idx - 1].season) {
+        if (idx > 0 && !sameSeason(p.season, pointsWithWeights[idx - 1].season)) {
           labelIndices.add(idx - 1);
           labelIndices.add(idx);
         }
@@ -1405,7 +1492,7 @@ function weightsHistoryChart(history) {
 
     Array.from(labelIndices).sort((a, b) => a - b).forEach(index => {
       const p = pointsWithWeights[index];
-      const seasonShort = (p.season || '').replace('Season ', '');
+      const seasonShort = normalizeSeasonKey(p.season);
       const text = p.matchday != null ? `${seasonShort} Tag ${p.matchday}` : (p.label || p.key);
       svg.append(svgElement('text', {
         className: 'chart-x-label',
@@ -1810,9 +1897,7 @@ async function home() {
   // Model Performance (with explicit evaluation period)
   const homePerf = document.querySelector('#home-performance');
   if (homePerf) {
-    const performanceSeason = String(performance.season || '2026')
-      .replace(/^Season\s+/i, '')
-      .trim();
+    const performanceSeason = normalizeSeasonKey(performance.season) || '2026';
     replaceChildren(homePerf, [
       element('div', { className: 'performance-overview' }, [
         element('div', { className: 'performance-period' }, [
@@ -1925,12 +2010,12 @@ async function teamsPage() {
     }
 
     const perfEntry = (performanceHistory.history || []).slice().reverse().find(row =>
-      (!currentSeason || row.season === currentSeason) && String(row.matchday) === mdStr && row.date
+      (!currentSeason || sameSeason(row.season, currentSeason)) && String(row.matchday) === mdStr && row.date
     );
     if (perfEntry?.date) return perfEntry.date;
 
     const ratingEntry = (ratingHistory.history || []).slice().reverse().find(row =>
-      (!currentSeason || row.season === currentSeason) && String(row.matchday) === mdStr && row.date
+      (!currentSeason || sameSeason(row.season, currentSeason)) && String(row.matchday) === mdStr && row.date
     );
     if (ratingEntry?.date) return ratingEntry.date;
 
@@ -1971,7 +2056,7 @@ async function teamsPage() {
     const selectedLeague = leagueSelect ? leagueSelect.value : (urlLeague || '');
 
     const teams = data.teams
-      .filter(team => !currentSeason || !team.season || team.season === currentSeason)
+      .filter(team => !currentSeason || !team.season || sameSeason(team.season, currentSeason))
       .filter(team => team.name.toLowerCase().includes(query))
       .filter(team => !selectedLeague || team.league === selectedLeague)
       .sort((a,b) => sort === 'name' ? a.name.localeCompare(b.name) : sort === 'matches' ? b.matches_played - a.matches_played : (Number(b.power_rating ?? b.rating) - Number(a.power_rating ?? a.rating)));
@@ -2106,7 +2191,7 @@ async function teamsPage() {
       ]);
     }
 
-    const histogramTeams = teams.filter(team => !currentSeason || team.season === currentSeason);
+    const histogramTeams = teams.filter(team => !currentSeason || sameSeason(team.season, currentSeason));
     if (histogram) replaceChildren(histogram, [ratingHistogram(histogramTeams, Number(rangeSelect?.value) || 100, leagueThresholds)]);
   };
 
@@ -2390,18 +2475,16 @@ function lineChart(series, label, chartInfo = {}) {
         : {}),
       class: `chart-season-label ${row.event_type}`
     });
-    const seasonLabel = String(row.season || '')
-      .replace(/^Season\s+/i, '')
-      .trim();
+    const seasonLabel = normalizeSeasonKey(row.season);
     boundaryLabel.textContent = row.event_type === 'wildcard_start'
       ? `Wildcard ${seasonLabel}`
       : row.event_type === 'season_start'
         ? `Saison ${seasonLabel}`
-        : row.label || row.season || 'Saisonwechsel';
+        : row.label || formatSeasonLabel(row.season) || 'Saisonwechsel';
     const title = svgNode('title');
     title.textContent = row.event_type === 'wildcard_start'
-      ? `Wildcard-Start · ${row.season || 'Saison'}`
-      : `Saisonbeginn · ${row.season || 'Saison'}`;
+      ? `Wildcard-Start · ${formatSeasonLabel(row.season)}`
+      : `Saisonbeginn · ${formatSeasonLabel(row.season)}`;
     separator.append(title);
     svg.append(separator, boundaryLabel);
     if (
@@ -2415,7 +2498,7 @@ function lineChart(series, label, chartInfo = {}) {
       if (!qualified) {
         while (
           previousIndex >= 0
-          && preparedSeries[0].rows[previousIndex].season === row.season
+          && sameSeason(preparedSeries[0].rows[previousIndex].season, row.season)
           && preparedSeries[0].rows[previousIndex].event_type !== 'wildcard_start'
         ) previousIndex -= 1;
         if (
@@ -2453,12 +2536,10 @@ function lineChart(series, label, chartInfo = {}) {
           'text-anchor': 'middle',
           class: 'chart-season-label wildcard_start'
         });
-        const seasonLabel = String(row.season || '')
-          .replace(/^Season\s+/i, '')
-          .trim();
+        const seasonLabel = normalizeSeasonKey(row.season);
         boundaryLabel.textContent = `Wildcard ${seasonLabel}`;
         const title = svgNode('title');
-        title.textContent = `Wildcard-Start · ${row.season || 'Saison'} · Rating ${Math.round(row.wildcard_start_rating)}`;
+        title.textContent = `Wildcard-Start · ${formatSeasonLabel(row.season)} · Rating ${Math.round(row.wildcard_start_rating)}`;
         separator.append(title);
         svg.append(separator, boundaryLabel);
       });
@@ -2615,10 +2696,9 @@ function lineChart(series, label, chartInfo = {}) {
 }
 
 function sustainabilityChart(team, sustainabilityData) {
-  const normalizeSeason = s => String(s || '').replace(/^Season\s+/i, '').trim();
   const snapshots = (sustainabilityData?.history || [])
     .filter(snapshot => {
-      const matchSeason = !team.season || snapshot.season === team.season || normalizeSeason(snapshot.season) === normalizeSeason(team.season);
+      const matchSeason = !team.season || sameSeason(snapshot.season, team.season);
       return matchSeason && snapshot.teams?.[team.id];
     });
   const teamSnapshots = snapshots.length ? snapshots : (sustainabilityData?.history || []).filter(snapshot => snapshot.teams?.[team.id]);
@@ -3116,7 +3196,7 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
         row.season &&
         row.matchday != null
       )
-      .map(row => `${row.season}|${String(row.matchday)}`)
+      .map(row => `${normalizeSeasonKey(row.season)}|${String(row.matchday)}`)
   );
 
   const rawSnapshots = (sustainabilityData?.history || [])
@@ -3124,10 +3204,10 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
       snap.teams &&
       snap.teams[team.id] &&
       !isWildcard(snap) &&
-      playedMatchdays.has(`${snap.season}|${String(snap.matchday)}`)
+      playedMatchdays.has(`${normalizeSeasonKey(snap.season)}|${String(snap.matchday)}`)
     );
 
-  const seasons = [...new Set(rawSnapshots.map(snap => snap.season).filter(Boolean))];
+  const seasons = [...new Set(rawSnapshots.map(snap => normalizeSeasonKey(snap.season)).filter(Boolean))];
   const hasMultipleSeasons = seasons.length > 1;
 
   const points = [];
@@ -3136,21 +3216,19 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
   seasons.forEach((season, seasonIdx) => {
     const seasonSnapByMatchday = new Map();
     rawSnapshots
-      .filter(snap => snap.season === season)
+      .filter(snap => sameSeason(snap.season, season))
       .forEach(snap => seasonSnapByMatchday.set(String(snap.matchday), snap));
     const seasonSnaps = [...seasonSnapByMatchday.entries()]
       .sort((left, right) => Number(left[0]) - Number(right[0]))
       .map(([, snap]) => snap);
     if (!seasonSnaps.length) return;
 
-    const seasonShort = String(season || '')
-      .replace(/^Season\s+/i, '')
-      .trim();
+    const seasonShort = normalizeSeasonKey(season);
     const seasonPrefix = seasonShort.startsWith('SoSe') ? 'SoSe' : (seasonShort.startsWith('WiSe') ? 'WiSe' : seasonShort);
 
     const firstRegularMatch = (history || []).find(row =>
       row.team_id === team.id &&
-      row.season === season &&
+      sameSeason(row.season, season) &&
       row.rating_source === 'regular'
     );
     const fallbackMatch = seasonIdx === 0 ? (history || []).find(row =>
@@ -3161,7 +3239,7 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
 
     const transition = (seasonTransitions || []).find(row =>
       row.team_id === team.id &&
-      row.season === season
+      sameSeason(row.season, season)
     );
 
     const initialRating = Number(
@@ -3222,13 +3300,13 @@ function historyPanel(team, history, leagueThresholds, sustainabilityData, seaso
   const dedupedPoints = [];
   const seenPointKeys = new Set();
   points.forEach(pt => {
-    const ptKey = `${pt.season || ''}|${pt.matchday}|${pt.label}`;
+    const ptKey = `${normalizeSeasonKey(pt.season)}|${pt.matchday}|${pt.label}`;
     if (!seenPointKeys.has(ptKey)) {
       seenPointKeys.add(ptKey);
       const prev = dedupedPoints[dedupedPoints.length - 1];
       if (
         prev &&
-        prev.season === pt.season &&
+        sameSeason(prev.season, pt.season) &&
         Math.abs(prev.rating - pt.rating) < 1e-4 &&
         Math.abs(prev.rating_deviation - pt.rating_deviation) < 1e-4 &&
         prev.isInitial &&
@@ -3432,9 +3510,9 @@ async function comparePage() {
         element('div', { className: 'compare-rating', text: Math.round(a.rating) }),
         element('p', { className: 'muted', text: `Rating-Abweichung: ${Math.round(a.rating_deviation)}` }),
         element('div', { className: 'team-extra' }, [
-          element('span', { text: `Saison: ${a.season}` }),
+          element('span', { text: `Saison: ${formatSeasonLabel(a.season, '')}` }),
           element('span', { text: `Gruppe: ${a.group ? 'Gruppe ' + a.group : 'Nicht veröffentlicht'}` }),
-          element('a', { className: 'team-link team-link-a', text: 'Teamdetails anzeigen →', attributes: { href: `${ROOT}teams/team_detail.html?id=${encodeURIComponent(a.id)}` } })
+          element('a', { className: 'team-link team-link-a', text: 'Teamdetails anzeigen →', attributes: { href: teamDetailHref(a.id) } })
         ])
       ]),
       element('article', { className: 'compare-card', style: { borderTop: '4px solid var(--red)' } }, [
@@ -3443,9 +3521,9 @@ async function comparePage() {
         element('div', { className: 'compare-rating', style: { color: 'var(--red)' }, text: Math.round(b.rating) }),
         element('p', { className: 'muted', text: `Rating-Abweichung: ${Math.round(b.rating_deviation)}` }),
         element('div', { className: 'team-extra' }, [
-          element('span', { text: `Saison: ${b.season}` }),
+          element('span', { text: `Saison: ${formatSeasonLabel(b.season, '')}` }),
           element('span', { text: `Gruppe: ${b.group ? 'Gruppe ' + b.group : 'Nicht veröffentlicht'}` }),
-          element('a', { className: 'team-link team-link-b', text: 'Teamdetails anzeigen →', attributes: { href: `${ROOT}teams/team_detail.html?id=${encodeURIComponent(b.id)}` } })
+          element('a', { className: 'team-link team-link-b', text: 'Teamdetails anzeigen →', attributes: { href: teamDetailHref(b.id) } })
         ])
       ])
     ]);
@@ -3477,6 +3555,7 @@ async function comparePage() {
 }
 
 async function teamDetailPage() {
+  applyTeamBackNavigation();
   const [teams, history, predictionHistory, performanceHistory, sustainability] = await Promise.all([
     load('teams'),
     load('ratingHistory'),
@@ -3509,7 +3588,7 @@ async function teamDetailPage() {
       || history?.matchday_timestamps?.[String(teamMd)]
       || teams.rating_updated_at
       || (performanceHistory?.history || []).slice().reverse().find(row =>
-        (!team.season || row.season === team.season) && String(row.matchday) === String(teamMd) && row.date
+        (!team.season || sameSeason(row.season, team.season)) && String(row.matchday) === String(teamMd) && row.date
       )?.date
       || (history?.history || []).slice().reverse().find(row => row.team_id === team.id && row.date)?.date
       || teams.rating_date
@@ -3545,7 +3624,7 @@ async function teamDetailPage() {
           element('span', { text: team.name }),
           element('small', { className: 'team-abbreviation team-detail-abbreviation', text: teamAbbreviation(team) })
         ]),
-        element('p', { className: 'muted', text: `${team.season}` })
+        element('p', { className: 'muted', text: formatSeasonLabel(team.season) })
       ]),
       element('section', { className: 'team-stats' }, statCards),
       resultsPanel(team, predictionHistory.history),

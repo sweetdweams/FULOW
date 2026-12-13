@@ -5,7 +5,7 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.854384,
+    "current_confidence": 0.854779,
     "history": [
       {
         "matchday": "0",
@@ -23,37 +23,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.738538
+        "confidence": 0.7386
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.85765
+        "confidence": 0.857822
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.863806
+        "confidence": 0.8641
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.834141
+        "confidence": 0.834554
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.853775
+        "confidence": 0.854161
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.854384
+        "confidence": 0.854779
       }
     ]
   },
@@ -63,7 +63,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.529334,
+    "current_confidence": 0.527656,
     "history": [
       {
         "matchday": "1",
@@ -75,37 +75,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "4. Liga",
-        "confidence": 0.806474
+        "confidence": 0.804574
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.729655
+        "confidence": 0.727665
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.652008
+        "confidence": 0.650019
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.526587
+        "confidence": 0.524736
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.600338
+        "confidence": 0.598643
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.529334
+        "confidence": 0.527656
       }
     ]
   },
@@ -115,7 +115,7 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.89602,
+    "current_confidence": 0.89575,
     "history": [
       {
         "matchday": "0",
@@ -133,37 +133,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.887437
+        "confidence": 0.887427
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.898386
+        "confidence": 0.898384
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.902512
+        "confidence": 0.902516
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.911711
+        "confidence": 0.911706
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.8993
+        "confidence": 0.899072
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.89602
+        "confidence": 0.89575
       }
     ]
   },
@@ -173,7 +173,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.793475,
+    "current_confidence": 0.793142,
     "history": [
       {
         "matchday": "1",
@@ -191,31 +191,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.931734
+        "confidence": 0.931532
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.89369
+        "confidence": 0.893434
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.835142
+        "confidence": 0.834832
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.864827
+        "confidence": 0.86458
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.793475
+        "confidence": 0.793142
       }
     ]
   },
@@ -225,7 +225,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.694977,
+    "current_confidence": 0.687494,
     "history": [
       {
         "matchday": "1",
@@ -237,37 +237,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "4. Liga",
-        "confidence": 0.629255
+        "confidence": 0.629815
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.588765
+        "confidence": 0.581199
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.810703
+        "confidence": 0.805164
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.811078
+        "confidence": 0.805402
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.726592
+        "confidence": 0.719383
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.694977
+        "confidence": 0.687494
       }
     ]
   },
@@ -277,7 +277,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.89597,
+    "current_confidence": 0.89591,
     "history": [
       {
         "matchday": "1",
@@ -301,25 +301,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.816396
+        "confidence": 0.816334
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.802407
+        "confidence": 0.802327
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.858435
+        "confidence": 0.858367
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.89597
+        "confidence": 0.89591
       }
     ]
   },
@@ -329,7 +329,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.996467,
+    "current_confidence": 0.996464,
     "history": [
       {
         "matchday": "0",
@@ -371,13 +371,13 @@
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.996344
+        "confidence": 0.996341
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.996467
+        "confidence": 0.996464
       }
     ]
   },
@@ -439,7 +439,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.689259,
+    "current_confidence": 0.689107,
     "history": [
       {
         "matchday": "1",
@@ -463,25 +463,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.529163
+        "confidence": 0.528959
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.620947
+        "confidence": 0.620774
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.599307
+        "confidence": 0.599127
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.689259
+        "confidence": 0.689107
       }
     ]
   },
@@ -491,7 +491,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.506223,
+    "current_confidence": 0.50615,
     "history": [
       {
         "matchday": "1",
@@ -521,19 +521,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.623477
+        "confidence": 0.623434
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.570375
+        "confidence": 0.57032
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.506223
+        "confidence": 0.50615
       }
     ]
   },
@@ -561,7 +561,7 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.999112
+        "confidence": 0.99911
       },
       {
         "matchday": "4",
@@ -595,7 +595,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.955455,
+    "current_confidence": 0.95543,
     "history": [
       {
         "matchday": "1",
@@ -625,19 +625,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.986534
+        "confidence": 0.986531
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.965469
+        "confidence": 0.96545
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.955455
+        "confidence": 0.95543
       }
     ]
   },
@@ -647,7 +647,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.973871,
+    "current_confidence": 0.973825,
     "history": [
       {
         "matchday": "1",
@@ -683,13 +683,13 @@
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.983429
+        "confidence": 0.983406
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.973871
+        "confidence": 0.973825
       }
     ]
   },
@@ -699,7 +699,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.949389,
+    "current_confidence": 0.949277,
     "history": [
       {
         "matchday": "1",
@@ -729,19 +729,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.946904
+        "confidence": 0.946878
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.929084
+        "confidence": 0.928986
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.949389
+        "confidence": 0.949277
       }
     ]
   },
@@ -751,7 +751,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.997983,
+    "current_confidence": 0.997982,
     "history": [
       {
         "matchday": "1",
@@ -775,13 +775,13 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.998375
+        "confidence": 0.998374
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.994426
+        "confidence": 0.994425
       },
       {
         "matchday": "6",
@@ -793,7 +793,7 @@
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.997983
+        "confidence": 0.997982
       }
     ]
   },
@@ -803,55 +803,55 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.744863,
+    "current_confidence": 0.740181,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
         "predicted_league": "3. Liga",
-        "confidence": 0.685499
+        "confidence": 0.691415
       },
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "3. Liga",
-        "confidence": 0.783409
+        "confidence": 0.779672
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.713519
+        "confidence": 0.707923
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.686591
+        "confidence": 0.680633
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.671698
+        "confidence": 0.665605
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.662695
+        "confidence": 0.656487
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.796497
+        "confidence": 0.79243
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.744863
+        "confidence": 0.740181
       }
     ]
   },
@@ -861,7 +861,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.962848,
+    "current_confidence": 0.962729,
     "history": [
       {
         "matchday": "1",
@@ -885,25 +885,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.952602
+        "confidence": 0.95254
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.935896
+        "confidence": 0.935823
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.950648
+        "confidence": 0.950479
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.962848
+        "confidence": 0.962729
       }
     ]
   },
@@ -913,7 +913,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.814452,
+    "current_confidence": 0.813914,
     "history": [
       {
         "matchday": "0",
@@ -949,19 +949,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.723462
+        "confidence": 0.722859
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.758337
+        "confidence": 0.757765
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.814452
+        "confidence": 0.813914
       }
     ]
   },
@@ -971,7 +971,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.972924,
+    "current_confidence": 0.972876,
     "history": [
       {
         "matchday": "1",
@@ -995,25 +995,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.970888
+        "confidence": 0.970873
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.969902
+        "confidence": 0.969877
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.980637
+        "confidence": 0.980618
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.972924
+        "confidence": 0.972876
       }
     ]
   },
@@ -1023,55 +1023,55 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.818918,
+    "current_confidence": 0.820041,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
         "predicted_league": "3. Liga",
-        "confidence": 0.747151
+        "confidence": 0.748537
       },
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "3. Liga",
-        "confidence": 0.846356
+        "confidence": 0.846675
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.818875
+        "confidence": 0.820027
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.760077
+        "confidence": 0.761584
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.815561
+        "confidence": 0.81673
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.809238
+        "confidence": 0.810423
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.801677
+        "confidence": 0.802909
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.818918
+        "confidence": 0.820041
       }
     ]
   },
@@ -1133,7 +1133,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "2. Liga",
-    "current_confidence": 0.896659,
+    "current_confidence": 0.890911,
     "history": [
       {
         "matchday": "0",
@@ -1163,25 +1163,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.932368
+        "confidence": 0.93235
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.937346
+        "confidence": 0.937312
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "2. Liga",
-        "confidence": 0.939294
+        "confidence": 0.939208
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "2. Liga",
-        "confidence": 0.896659
+        "confidence": 0.890911
       }
     ]
   },
@@ -1191,7 +1191,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.656382,
+    "current_confidence": 0.786966,
     "history": [
       {
         "matchday": "1",
@@ -1203,37 +1203,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.651636
+        "confidence": 0.780177
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.589528
+        "confidence": 0.740664
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.672173
+        "confidence": 0.797488
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.699817
+        "confidence": 0.816544
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.714375
+        "confidence": 0.827746
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.656382
+        "confidence": 0.786966
       }
     ]
   },
@@ -1243,7 +1243,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.525725,
+    "current_confidence": 0.525441,
     "history": [
       {
         "matchday": "0",
@@ -1285,13 +1285,13 @@
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.516776
+        "confidence": 0.516809
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.525725
+        "confidence": 0.525441
       }
     ]
   },
@@ -1301,7 +1301,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.602807,
+    "current_confidence": 0.89435,
     "history": [
       {
         "matchday": "0",
@@ -1312,44 +1312,44 @@
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
-        "predicted_league": "2. Liga",
-        "confidence": 0.506844
+        "predicted_league": "3. Liga",
+        "confidence": 0.838359
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.738706
+        "confidence": 0.80266
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.776756
+        "confidence": 0.806093
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.78981
+        "confidence": 0.811325
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.795164
+        "confidence": 0.816916
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.745451
+        "confidence": 0.870242
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.602807
+        "confidence": 0.89435
       }
     ]
   },
@@ -1359,55 +1359,55 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.906632,
+    "current_confidence": 0.902312,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
-        "predicted_league": "4. Liga",
-        "confidence": 0.516123
+        "predicted_league": "3. Liga",
+        "confidence": 0.505796
       },
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "3. Liga",
-        "confidence": 0.845177
+        "confidence": 0.826814
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.867864
+        "confidence": 0.861358
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.882215
+        "confidence": 0.882554
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.902241
+        "confidence": 0.899959
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.909848
+        "confidence": 0.908422
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.905698
+        "confidence": 0.901638
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.906632
+        "confidence": 0.902312
       }
     ]
   },
@@ -1417,49 +1417,49 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.817759,
+    "current_confidence": 0.817516,
     "history": [
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "4. Liga",
-        "confidence": 0.522085
+        "confidence": 0.521287
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "4. Liga",
-        "confidence": 0.690886
+        "confidence": 0.690492
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.761258
+        "confidence": 0.761028
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.783028
+        "confidence": 0.782834
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.785066
+        "confidence": 0.784875
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.799999
+        "confidence": 0.799798
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.817759
+        "confidence": 0.817516
       }
     ]
   },
@@ -1527,7 +1527,7 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.500627,
+    "current_confidence": 0.501234,
     "history": [
       {
         "matchday": "1",
@@ -1545,31 +1545,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.635033
+        "confidence": 0.635077
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.607782
+        "confidence": 0.608108
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.586377
+        "confidence": 0.586928
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.526624
+        "confidence": 0.527196
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.500627
+        "confidence": 0.501234
       }
     ]
   },
@@ -1579,49 +1579,49 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.877533,
+    "current_confidence": 0.879891,
     "history": [
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "3. Liga",
-        "confidence": 0.765295
+        "confidence": 0.769291
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.721215
+        "confidence": 0.727087
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.715243
+        "confidence": 0.72142
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.71745
+        "confidence": 0.723909
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.790113
+        "confidence": 0.794755
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.868997
+        "confidence": 0.871366
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.877533
+        "confidence": 0.879891
       }
     ]
   },
@@ -1631,7 +1631,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.887923,
+    "current_confidence": 0.886343,
     "history": [
       {
         "matchday": "0",
@@ -1661,25 +1661,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.672644
+        "confidence": 0.672469
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.737101
+        "confidence": 0.734336
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.856048
+        "confidence": 0.853945
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.887923
+        "confidence": 0.886343
       }
     ]
   },
@@ -1689,7 +1689,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.861568,
+    "current_confidence": 0.861654,
     "history": [
       {
         "matchday": "1",
@@ -1719,19 +1719,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.718252
+        "confidence": 0.718273
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.798624
+        "confidence": 0.798668
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.861568
+        "confidence": 0.861654
       }
     ]
   },
@@ -1741,49 +1741,49 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "2. Liga",
-    "current_confidence": 0.551065,
+    "current_confidence": 0.556904,
     "history": [
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "2. Liga",
-        "confidence": 0.771262
+        "confidence": 0.77638
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "2. Liga",
-        "confidence": 0.591953
+        "confidence": 0.594746
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "2. Liga",
-        "confidence": 0.59289
+        "confidence": 0.597504
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.589894
+        "confidence": 0.59438
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.583333
+        "confidence": 0.588923
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "2. Liga",
-        "confidence": 0.571697
+        "confidence": 0.576601
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "2. Liga",
-        "confidence": 0.551065
+        "confidence": 0.556904
       }
     ]
   },
@@ -1903,7 +1903,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "2. Liga",
-    "current_confidence": 0.764204,
+    "current_confidence": 0.713517,
     "history": [
       {
         "matchday": "1",
@@ -1921,31 +1921,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "2. Liga",
-        "confidence": 0.715087
+        "confidence": 0.673083
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.810349
+        "confidence": 0.76878
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.817719
+        "confidence": 0.777023
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "2. Liga",
-        "confidence": 0.781885
+        "confidence": 0.733895
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "2. Liga",
-        "confidence": 0.764204
+        "confidence": 0.713517
       }
     ]
   },
@@ -1955,7 +1955,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.777507,
+    "current_confidence": 0.779575,
     "history": [
       {
         "matchday": "1",
@@ -1973,31 +1973,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.744685
+        "confidence": 0.745541
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.838561
+        "confidence": 0.839076
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.840371
+        "confidence": 0.841313
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.787378
+        "confidence": 0.789247
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.777507
+        "confidence": 0.779575
       }
     ]
   },
@@ -2007,7 +2007,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "2. Liga",
-    "current_confidence": 0.944279,
+    "current_confidence": 0.942381,
     "history": [
       {
         "matchday": "0",
@@ -2037,25 +2037,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.911699
+        "confidence": 0.904405
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.930373
+        "confidence": 0.925748
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "2. Liga",
-        "confidence": 0.937903
+        "confidence": 0.937282
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "2. Liga",
-        "confidence": 0.944279
+        "confidence": 0.942381
       }
     ]
   },
@@ -2175,7 +2175,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.537635,
+    "current_confidence": 0.573888,
     "history": [
       {
         "matchday": "1",
@@ -2193,31 +2193,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "2. Liga",
-        "confidence": 0.671889
+        "confidence": 0.671663
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.595983
+        "confidence": 0.59549
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.58639
+        "confidence": 0.58589
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
-        "predicted_league": "2. Liga",
-        "confidence": 0.516431
+        "predicted_league": "3. Liga",
+        "confidence": 0.507093
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.537635
+        "confidence": 0.573888
       }
     ]
   },
@@ -2227,49 +2227,49 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.908266,
+    "current_confidence": 0.908254,
     "history": [
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "3. Liga",
-        "confidence": 0.737428
+        "confidence": 0.737124
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.842517
+        "confidence": 0.842441
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.863954
+        "confidence": 0.864042
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.864505
+        "confidence": 0.864755
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.891848
+        "confidence": 0.891961
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.900851
+        "confidence": 0.90089
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.908266
+        "confidence": 0.908254
       }
     ]
   },
@@ -2747,7 +2747,7 @@
     "league": "2. Liga",
     "group": "B",
     "predicted_league": "2. Liga",
-    "current_confidence": 0.831294,
+    "current_confidence": 0.8362,
     "history": [
       {
         "matchday": "0",
@@ -2765,37 +2765,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "2. Liga",
-        "confidence": 0.833728
+        "confidence": 0.835019
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "2. Liga",
-        "confidence": 0.868507
+        "confidence": 0.869511
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "2. Liga",
-        "confidence": 0.839708
+        "confidence": 0.841124
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "2. Liga",
-        "confidence": 0.835171
+        "confidence": 0.838013
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "2. Liga",
-        "confidence": 0.834556
+        "confidence": 0.838347
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "2. Liga",
-        "confidence": 0.831294
+        "confidence": 0.8362
       }
     ]
   },
@@ -2863,7 +2863,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.526653,
+    "current_confidence": 0.52879,
     "history": [
       {
         "matchday": "0",
@@ -2893,25 +2893,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.591927
+        "confidence": 0.592179
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.536199
+        "confidence": 0.53748
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.539464
+        "confidence": 0.541008
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.526653
+        "confidence": 0.52879
       }
     ]
   },
@@ -3037,7 +3037,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.619098,
+    "current_confidence": 0.641909,
     "history": [
       {
         "matchday": "0",
@@ -3055,37 +3055,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.70146
+        "confidence": 0.673006
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.541474
+        "confidence": 0.512189
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.56384
+        "confidence": 0.589293
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.607893
+        "confidence": 0.630964
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.609585
+        "confidence": 0.632689
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.619098
+        "confidence": 0.641909
       }
     ]
   },
@@ -3095,55 +3095,55 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.563206,
+    "current_confidence": 0.558503,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
         "predicted_league": "4. Liga",
-        "confidence": 0.852429
+        "confidence": 0.846977
       },
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "4. Liga",
-        "confidence": 0.587048
+        "confidence": 0.578745
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "3. Liga",
-        "confidence": 0.557502
+        "confidence": 0.564558
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.582159
+        "confidence": 0.575614
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.547809
+        "confidence": 0.553462
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.637769
+        "confidence": 0.632911
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.609046
+        "confidence": 0.604303
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.563206
+        "confidence": 0.558503
       }
     ]
   },
@@ -3195,7 +3195,7 @@
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.998882
+        "confidence": 0.998881
       },
       {
         "matchday": "7",
@@ -3211,13 +3211,13 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.838131,
+    "current_confidence": 0.838656,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
         "predicted_league": "4. Liga",
-        "confidence": 0.504097
+        "confidence": 0.503596
       },
       {
         "matchday": "1",
@@ -3235,31 +3235,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.76641
+        "confidence": 0.767349
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.822282
+        "confidence": 0.822868
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.869484
+        "confidence": 0.86975
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.881141
+        "confidence": 0.881359
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.838131
+        "confidence": 0.838656
       }
     ]
   },
@@ -3269,13 +3269,13 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.773998,
+    "current_confidence": 0.772739,
     "history": [
       {
         "matchday": "0",
         "date": "18.10.2026 17:38",
         "predicted_league": "4. Liga",
-        "confidence": 0.588406
+        "confidence": 0.583962
       },
       {
         "matchday": "1",
@@ -3299,25 +3299,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.723579
+        "confidence": 0.72226
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.844893
+        "confidence": 0.84377
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.803964
+        "confidence": 0.80274
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.773998
+        "confidence": 0.772739
       }
     ]
   },
@@ -3327,7 +3327,7 @@
     "league": "3. Liga",
     "group": "B",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.71311,
+    "current_confidence": 0.712196,
     "history": [
       {
         "matchday": "0",
@@ -3351,31 +3351,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.612951
+        "confidence": 0.612943
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.584411
+        "confidence": 0.584294
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.58568
+        "confidence": 0.585558
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.574283
+        "confidence": 0.574085
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.71311
+        "confidence": 0.712196
       }
     ]
   },
@@ -3385,7 +3385,7 @@
     "league": "3. Liga",
     "group": "A",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.764639,
+    "current_confidence": 0.760609,
     "history": [
       {
         "matchday": "1",
@@ -3403,31 +3403,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "3. Liga",
-        "confidence": 0.560816
+        "confidence": 0.559889
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.698058
+        "confidence": 0.695283
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.660211
+        "confidence": 0.656172
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.77989
+        "confidence": 0.776219
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.764639
+        "confidence": 0.760609
       }
     ]
   },
@@ -3437,7 +3437,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.959046,
+    "current_confidence": 0.958972,
     "history": [
       {
         "matchday": "1",
@@ -3467,19 +3467,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.957408
+        "confidence": 0.957354
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.972171
+        "confidence": 0.972129
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.959046
+        "confidence": 0.958972
       }
     ]
   },
@@ -3489,7 +3489,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.995106,
+    "current_confidence": 0.995078,
     "history": [
       {
         "matchday": "1",
@@ -3501,37 +3501,37 @@
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "4. Liga",
-        "confidence": 0.989135
+        "confidence": 0.989057
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.979869
+        "confidence": 0.979743
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.989891
+        "confidence": 0.98983
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.994352
+        "confidence": 0.994316
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.990987
+        "confidence": 0.990937
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.995106
+        "confidence": 0.995078
       }
     ]
   },
@@ -3541,7 +3541,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.99362,
+    "current_confidence": 0.993588,
     "history": [
       {
         "matchday": "1",
@@ -3559,31 +3559,31 @@
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.91503
+        "confidence": 0.914631
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.977494
+        "confidence": 0.977366
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.993046
+        "confidence": 0.993004
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.987662
+        "confidence": 0.987604
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.99362
+        "confidence": 0.993588
       }
     ]
   },
@@ -3593,7 +3593,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.761792,
+    "current_confidence": 0.762019,
     "history": [
       {
         "matchday": "1",
@@ -3617,25 +3617,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "3. Liga",
-        "confidence": 0.711971
+        "confidence": 0.712279
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.779435
+        "confidence": 0.779645
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.664639
+        "confidence": 0.664919
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.761792
+        "confidence": 0.762019
       }
     ]
   },
@@ -3645,7 +3645,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.964293,
+    "current_confidence": 0.964226,
     "history": [
       {
         "matchday": "1",
@@ -3669,25 +3669,25 @@
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.892665
+        "confidence": 0.892474
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.919046
+        "confidence": 0.918896
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.967764
+        "confidence": 0.967701
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.964293
+        "confidence": 0.964226
       }
     ]
   },
@@ -3697,7 +3697,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "3. Liga",
-    "current_confidence": 0.683006,
+    "current_confidence": 0.68338,
     "history": [
       {
         "matchday": "1",
@@ -3727,19 +3727,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "3. Liga",
-        "confidence": 0.741669
+        "confidence": 0.741826
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "3. Liga",
-        "confidence": 0.784227
+        "confidence": 0.784499
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "3. Liga",
-        "confidence": 0.683006
+        "confidence": 0.68338
       }
     ]
   },
@@ -3749,49 +3749,49 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.840917,
+    "current_confidence": 0.839445,
     "history": [
       {
         "matchday": "1",
         "date": "25.10.2026 21:12",
         "predicted_league": "4. Liga",
-        "confidence": 0.943627
+        "confidence": 0.942421
       },
       {
         "matchday": "2",
         "date": "01.11.2026 22:33",
         "predicted_league": "4. Liga",
-        "confidence": 0.873046
+        "confidence": 0.871162
       },
       {
         "matchday": "3",
         "date": "08.11.2026 21:10",
         "predicted_league": "4. Liga",
-        "confidence": 0.741974
+        "confidence": 0.739696
       },
       {
         "matchday": "4",
         "date": "15.11.2026 22:02",
         "predicted_league": "4. Liga",
-        "confidence": 0.812094
+        "confidence": 0.810332
       },
       {
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.701714
+        "confidence": 0.69962
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.779363
+        "confidence": 0.777562
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.840917
+        "confidence": 0.839445
       }
     ]
   },
@@ -3801,7 +3801,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.698641,
+    "current_confidence": 0.698588,
     "history": [
       {
         "matchday": "1",
@@ -3837,13 +3837,13 @@
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.754749
+        "confidence": 0.754747
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.698641
+        "confidence": 0.698588
       }
     ]
   },
@@ -3853,7 +3853,7 @@
     "league": "4. Liga",
     "group": "N",
     "predicted_league": "4. Liga",
-    "current_confidence": 0.815974,
+    "current_confidence": 0.815703,
     "history": [
       {
         "matchday": "1",
@@ -3883,19 +3883,19 @@
         "matchday": "5",
         "date": "22.11.2026 22:06",
         "predicted_league": "4. Liga",
-        "confidence": 0.7316
+        "confidence": 0.731291
       },
       {
         "matchday": "6",
         "date": "27.11.2026 21:30",
         "predicted_league": "4. Liga",
-        "confidence": 0.692793
+        "confidence": 0.692464
       },
       {
         "matchday": "7",
         "date": "06.12.2026 21:26",
         "predicted_league": "4. Liga",
-        "confidence": 0.815974
+        "confidence": 0.815703
       }
     ]
   }

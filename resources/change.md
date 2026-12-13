@@ -1,3 +1,6 @@
+# 1.2.16-b -- 13.12.2026
+- Datenaktualisierung & MD9 Predictions
+
 # 1.2.15-b -- 10.12.2026
 - Datenaktualisierung
 
@@ -51,7 +54,7 @@
 ## 1.2.6.1
 - Falsches Spielergebnis behoben
 ## 1.2.6.2
-- Datenaktualisierung und MD5 Predictions
+- Datenaktualisierung & MD5 Predictions
 
 # 1.2.5 -- 14.11.2026
 - Datenaktualisierung
@@ -72,7 +75,7 @@
 - Farbliche Überarbeitung
 - Matchpredictions aus dem aktuellen Spieltag werden erst angezeigt, sobald beide Teams des Matches die vorherige Runde abgeschlossen haben.
 ## 1.2.2.1
-- Datenaktualisierung und MD4 Predictions
+- Datenaktualisierung & MD4 Predictions
 
 # 1.2.1 -- 07.11.2026
 - Datenaktualisierung
@@ -110,7 +113,7 @@
 - Nachtrag: Korrektur Spieldaten
 
 # 1.1.5 -- 01.11.2026
-- Datenaktualisierung und MD3 Predctions
+- Datenaktualisierung & MD3 Predctions
 
 # 1.1.4 -- 01.11.2026
 - Datenaktualisierung
@@ -158,7 +161,7 @@
 - Rechschreibfeler in der index.html korrigiert
 
 # 1.0.2 -- 25.10.2026
-- Datenaktualisierung und MD2 Predctions
+- Datenaktualisierung & MD2 Predctions
 
 # 1.0.1 -- 25.10.2026
 - Datenaktualisierung

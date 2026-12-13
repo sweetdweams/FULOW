@@ -3434,3 +3434,21 @@ body[data-page='teams'].ranking-notice-stacked .ranking-notice-box {
   color: var(--ink);
   font-weight: 700;
 }
+
+.ranking-matchday-note {
+  display: inline-block;
+  margin: 0.75rem 0 0;
+  padding: 0.45rem 0.75rem;
+  background: #e0484821;
+  border: 1px solid #e0484845;
+  border-left: 3px solid #d94343;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+.ranking-matchday-note strong {
+  color: var(--ink);
+  font-weight: 700;
+}

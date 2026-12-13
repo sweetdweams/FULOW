@@ -15,6 +15,7 @@ next_steps.md
 test_wildcard_regression.py
 testenhance.py
 *.bat
+index.json
 
 # Local archives and secrets
 *.zip
