@@ -11,6 +11,7 @@ on:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -44,7 +45,26 @@ jobs:
           # Upload entire repository
           path: '.'
       - name: Wait for artifact indexing
-        run: sleep 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          visible_checks=0
+          for attempt in {1..60}; do
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+              --jq '.artifacts[].name' | grep --fixed-strings --line-regexp --quiet "$PAGES_ARTIFACT_NAME"; then
+              visible_checks=$((visible_checks + 1))
+              if [ "$visible_checks" -ge 2 ]; then
+                echo "Artifact $PAGES_ARTIFACT_NAME is consistently visible."
+                exit 0
+              fi
+            else
+              visible_checks=0
+            fi
+            echo "Waiting for artifact $PAGES_ARTIFACT_NAME to be indexed (check $attempt/60)."
+            sleep 5
+          done
+          echo "::error::Artifact $PAGES_ARTIFACT_NAME was not indexed within 5 minutes."
+          exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
