@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.16-b */
+/* Webseite version = 1.2.16.1-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
@@ -258,9 +258,18 @@ function resolveMatchStartInfo(match, nowMs = Date.now()) {
   const timeLabel = isValidTime(time) ? time : '20:00';
   const [hour, minute] = timeLabel.split(':').map(Number);
   const startMs = new Date(year, month - 1, day, hour, minute, 0, 0).getTime();
+  const soonMs = startMs - 60 * 60 * 1000;
   const endMs = startMs + 2 * 60 * 60 * 1000;
+  const now = new Date(nowMs);
+  const isSameDay = now.getFullYear() === year && (now.getMonth() + 1) === month && now.getDate() === day;
 
   if (nowMs < startMs) {
+    if (nowMs >= soonMs) {
+      return { state: 'starting-soon', label: `Startet in Kürze (${timeLabel} Uhr)` };
+    }
+    if (isSameDay) {
+      return { state: 'matchday-pending', label: `Heute · Start um ${timeLabel} Uhr` };
+    }
     return { state: 'upcoming', label: `Anstehend · Start um ${timeLabel} Uhr` };
   }
   if (nowMs < endMs) {
@@ -3592,6 +3601,7 @@ function resultsPanel(team, predictionHistory) {
     const opponentName = isTeamA ? row.team_b : row.team_a;
     const opponentClass = isTeamA ? 'team-link team-link-b' : 'team-link team-link-a';
     const won = row.actual_winner_id === team.id;
+    const isForfeit = Boolean(row.is_forfeit);
     const teamScore = isTeamA ? row.score_a : row.score_b;
     const opponentScore = isTeamA ? row.score_b : row.score_a;
     const scoreText = (teamScore == null || opponentScore == null) ? 'Ergebnis nicht verfügbar' : `Ergebnis: ${teamScore} - ${opponentScore}`;
@@ -3600,7 +3610,7 @@ function resultsPanel(team, predictionHistory) {
     const winrateText = teamProb != null ? probabilityPercent(teamProb) : '-';
     const conf = getConfidenceInfo(row.confidence);
 
-    return element('li', { className: won ? 'result-win' : 'result-loss' }, [
+    return element('li', { className: `${won ? 'result-win' : 'result-loss'}${isForfeit ? ' result-forfeit' : ''}` }, [
       element('span', { className: 'result-mark', text: won ? 'S' : 'N', attributes: { 'aria-label': won ? 'Sieg' : 'Niederlage' } }),
       element('div', { className: 'result-opponent' }, [
         element('span', {}, [
@@ -3609,7 +3619,20 @@ function resultsPanel(team, predictionHistory) {
         ]),
         element('small', { className: 'muted', text: `${dateLabel(row.date)} · ${matchContextLabel(row)}` })
       ]),
-      element('div', { className: 'result-score', text: scoreText }),
+      element('div', { className: 'result-score' }, [
+        element('span', { text: scoreText }),
+        ...(isForfeit
+          ? [
+              element('span', {
+                className: 'result-forfeit-badge',
+                text: won ? 'Sieg durch Aufgabe' : 'Durch Aufgabe',
+                attributes: {
+                  title: 'Dieses Match wurde durch Aufgabe (Forfeit) entschieden und fließt nicht in Rating/Performance ein.',
+                },
+              }),
+            ]
+          : []),
+      ]),
       element('div', { className: 'result-winrate-col' }, [
         element('small', { className: 'muted', text: 'Siegchance:' }),
         element('strong', { text: winrateText })

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:08:09+00:00",
+  "generated_at": "2026-12-14T14:33:11+00:00",
   "source": "performance.json",
   "description": "Historical cumulative performance metrics, dynamic crossover rating boundaries, and model correction weights by season and matchday.",
   "history": [
@@ -1375,11 +1375,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (1)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (1)",
-      "predictions": 437,
-      "accuracy": 0.656751,
-      "log_loss": 0.592172,
-      "brier_score": 0.205764,
-      "calibration_error": 0.092943,
+      "predictions": 436,
+      "accuracy": 0.655963,
+      "log_loss": 0.59208,
+      "brier_score": 0.205733,
+      "calibration_error": 0.092081,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1387,11 +1387,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "25.10.2026 21:12",
-          "predictions": 437,
-          "accuracy": 0.656751,
-          "log_loss": 0.592172,
-          "brier_score": 0.205764,
-          "calibration_error": 0.092943
+          "predictions": 436,
+          "accuracy": 0.655963,
+          "log_loss": 0.59208,
+          "brier_score": 0.205733,
+          "calibration_error": 0.092081
         },
         "season_cumulative": {
           "id": "history",
@@ -1399,11 +1399,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "25.10.2026 21:12",
-          "predictions": 69,
-          "accuracy": 0.623188,
-          "log_loss": 0.673912,
-          "brier_score": 0.23677,
-          "calibration_error": 0.135371
+          "predictions": 68,
+          "accuracy": 0.617647,
+          "log_loss": 0.674524,
+          "brier_score": 0.237023,
+          "calibration_error": 0.130471
         },
         "discrete": {
           "id": "history",
@@ -1411,11 +1411,11 @@
           "season": null,
           "evaluation_start": "21.10.2026 21:00",
           "evaluation_end": "25.10.2026 21:12",
-          "predictions": 36,
-          "accuracy": 0.75,
-          "log_loss": 0.604039,
-          "brier_score": 0.20092,
-          "calibration_error": 0.163629
+          "predictions": 35,
+          "accuracy": 0.742857,
+          "log_loss": 0.603232,
+          "brier_score": 0.200386,
+          "calibration_error": 0.154915
         },
         "moving_average": {
           "id": "history",
@@ -1423,11 +1423,11 @@
           "season": null,
           "evaluation_start": "10.06.2026",
           "evaluation_end": "25.10.2026 21:12",
-          "predictions": 102,
-          "accuracy": 0.676471,
-          "log_loss": 0.621097,
-          "brier_score": 0.213674,
-          "calibration_error": 0.117707
+          "predictions": 101,
+          "accuracy": 0.673267,
+          "log_loss": 0.620987,
+          "brier_score": 0.213616,
+          "calibration_error": 0.114233
         }
       },
       "weights": {
@@ -1471,11 +1471,11 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2298.6976,
-          "sigma": 148.6832
+          "sigma": 148.5986
         },
         "2_3": {
           "rating": 1495.1757,
-          "sigma": 98.8122
+          "sigma": 98.6849
         },
         "3_4": {
           "rating": 1090.6797,
@@ -1491,11 +1491,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (2)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (2)",
-      "predictions": 473,
-      "accuracy": 0.661734,
-      "log_loss": 0.592411,
-      "brier_score": 0.205549,
-      "calibration_error": 0.089777,
+      "predictions": 470,
+      "accuracy": 0.659574,
+      "log_loss": 0.593142,
+      "brier_score": 0.205933,
+      "calibration_error": 0.087975,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1503,11 +1503,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "01.11.2026 22:33",
-          "predictions": 473,
-          "accuracy": 0.661734,
-          "log_loss": 0.592411,
-          "brier_score": 0.205549,
-          "calibration_error": 0.089777
+          "predictions": 470,
+          "accuracy": 0.659574,
+          "log_loss": 0.593142,
+          "brier_score": 0.205933,
+          "calibration_error": 0.087975
         },
         "season_cumulative": {
           "id": "history",
@@ -1515,11 +1515,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "01.11.2026 22:33",
-          "predictions": 105,
-          "accuracy": 0.657143,
-          "log_loss": 0.646964,
-          "brier_score": 0.22517,
-          "calibration_error": 0.125833
+          "predictions": 102,
+          "accuracy": 0.647059,
+          "log_loss": 0.651937,
+          "brier_score": 0.227514,
+          "calibration_error": 0.118593
         },
         "discrete": {
           "id": "history",
@@ -1527,11 +1527,11 @@
           "season": null,
           "evaluation_start": "28.10.2026 00:46",
           "evaluation_end": "01.11.2026 22:33",
-          "predictions": 36,
-          "accuracy": 0.722222,
-          "log_loss": 0.595314,
-          "brier_score": 0.202938,
-          "calibration_error": 0.171127
+          "predictions": 34,
+          "accuracy": 0.705882,
+          "log_loss": 0.606764,
+          "brier_score": 0.208498,
+          "calibration_error": 0.178667
         },
         "moving_average": {
           "id": "history",
@@ -1539,25 +1539,25 @@
           "season": null,
           "evaluation_start": "10.06.2026",
           "evaluation_end": "01.11.2026 22:33",
-          "predictions": 124,
-          "accuracy": 0.677419,
-          "log_loss": 0.628033,
-          "brier_score": 0.216705,
-          "calibration_error": 0.134742
+          "predictions": 121,
+          "accuracy": 0.669421,
+          "log_loss": 0.631756,
+          "brier_score": 0.218471,
+          "calibration_error": 0.128859
         }
       },
       "weights": {
-        "direct": 0.245338,
-        "common_opponent": 0.210665,
-        "logic": 0.308317,
-        "form": 0.23568
+        "direct": 0.24578,
+        "common_opponent": 0.210417,
+        "logic": 0.309908,
+        "form": 0.233896
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.245338,
-          "common_opponent": 0.210665,
-          "logic": 0.308317,
-          "form": 0.23568
+          "direct": 0.24578,
+          "common_opponent": 0.210417,
+          "logic": 0.309908,
+          "form": 0.233896
         },
         "4. Liga": {
           "direct": 0.25,
@@ -1572,10 +1572,10 @@
           "form": 0.272148
         },
         "2. Liga": {
-          "direct": 0.267813,
-          "common_opponent": 0.236136,
-          "logic": 0.246963,
-          "form": 0.249088
+          "direct": 0.271108,
+          "common_opponent": 0.235642,
+          "logic": 0.248759,
+          "form": 0.24449
         },
         "3. Liga": {
           "direct": 0.248009,
@@ -1587,15 +1587,15 @@
       "crossover_zones": {
         "1_2": {
           "rating": 2392.2778,
-          "sigma": 148.0103
+          "sigma": 147.9988
         },
         "2_3": {
           "rating": 1482.2788,
-          "sigma": 102.649
+          "sigma": 102.6324
         },
         "3_4": {
           "rating": 1110.8714,
-          "sigma": 81.6158
+          "sigma": 81.622
         }
       }
     },
@@ -1607,11 +1607,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (3)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (3)",
-      "predictions": 509,
-      "accuracy": 0.658153,
-      "log_loss": 0.598068,
-      "brier_score": 0.20766,
-      "calibration_error": 0.079667,
+      "predictions": 505,
+      "accuracy": 0.655446,
+      "log_loss": 0.599345,
+      "brier_score": 0.20829,
+      "calibration_error": 0.077671,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1619,11 +1619,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "08.11.2026 21:10",
-          "predictions": 509,
-          "accuracy": 0.658153,
-          "log_loss": 0.598068,
-          "brier_score": 0.20766,
-          "calibration_error": 0.079667
+          "predictions": 505,
+          "accuracy": 0.655446,
+          "log_loss": 0.599345,
+          "brier_score": 0.20829,
+          "calibration_error": 0.077671
         },
         "season_cumulative": {
           "id": "history",
@@ -1631,11 +1631,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "08.11.2026 21:10",
-          "predictions": 141,
-          "accuracy": 0.64539,
-          "log_loss": 0.653456,
-          "brier_score": 0.22778,
-          "calibration_error": 0.100409
+          "predictions": 137,
+          "accuracy": 0.635036,
+          "log_loss": 0.659779,
+          "brier_score": 0.230689,
+          "calibration_error": 0.104813
         },
         "discrete": {
           "id": "history",
@@ -1643,11 +1643,11 @@
           "season": null,
           "evaluation_start": "03.11.2026 22:40",
           "evaluation_end": "08.11.2026 21:10",
-          "predictions": 36,
-          "accuracy": 0.611111,
-          "log_loss": 0.672391,
-          "brier_score": 0.235389,
-          "calibration_error": 0.155458
+          "predictions": 35,
+          "accuracy": 0.6,
+          "log_loss": 0.682633,
+          "brier_score": 0.23994,
+          "calibration_error": 0.153
         },
         "moving_average": {
           "id": "history",
@@ -1655,63 +1655,63 @@
           "season": null,
           "evaluation_start": "17.06.2026",
           "evaluation_end": "08.11.2026 21:10",
-          "predictions": 149,
-          "accuracy": 0.644295,
-          "log_loss": 0.652105,
-          "brier_score": 0.227321,
-          "calibration_error": 0.109337
+          "predictions": 145,
+          "accuracy": 0.634483,
+          "log_loss": 0.658042,
+          "brier_score": 0.230057,
+          "calibration_error": 0.111535
         }
       },
       "weights": {
-        "direct": 0.254739,
-        "common_opponent": 0.200719,
-        "logic": 0.308121,
-        "form": 0.236421
+        "direct": 0.258648,
+        "common_opponent": 0.195287,
+        "logic": 0.307743,
+        "form": 0.238322
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.254739,
-          "common_opponent": 0.200719,
-          "logic": 0.308121,
-          "form": 0.236421
+          "direct": 0.258648,
+          "common_opponent": 0.195287,
+          "logic": 0.307743,
+          "form": 0.238322
         },
         "4. Liga": {
-          "direct": 0.265298,
-          "common_opponent": 0.232024,
-          "logic": 0.287973,
-          "form": 0.214704
+          "direct": 0.273972,
+          "common_opponent": 0.224432,
+          "logic": 0.28626,
+          "form": 0.215337
         },
         "1. Liga": {
-          "direct": 0.231545,
-          "common_opponent": 0.176616,
-          "logic": 0.302917,
-          "form": 0.288921
+          "direct": 0.231547,
+          "common_opponent": 0.176614,
+          "logic": 0.302911,
+          "form": 0.288929
         },
         "2. Liga": {
-          "direct": 0.264336,
-          "common_opponent": 0.240015,
-          "logic": 0.257822,
-          "form": 0.237827
+          "direct": 0.27046,
+          "common_opponent": 0.229836,
+          "logic": 0.257071,
+          "form": 0.242633
         },
         "3. Liga": {
-          "direct": 0.285817,
-          "common_opponent": 0.250864,
-          "logic": 0.242697,
-          "form": 0.220622
+          "direct": 0.285836,
+          "common_opponent": 0.250856,
+          "logic": 0.242684,
+          "form": 0.220625
         }
       },
       "crossover_zones": {
         "1_2": {
           "rating": 2392.8355,
-          "sigma": 148.1361
+          "sigma": 148.1342
         },
         "2_3": {
-          "rating": 1438.3115,
-          "sigma": 100.8002
+          "rating": 1436.6401,
+          "sigma": 100.7975
         },
         "3_4": {
           "rating": 1024.8589,
-          "sigma": 80.9721
+          "sigma": 80.7836
         }
       }
     },
@@ -1723,11 +1723,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (4)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (4)",
-      "predictions": 545,
-      "accuracy": 0.66055,
-      "log_loss": 0.59636,
-      "brier_score": 0.206883,
-      "calibration_error": 0.073452,
+      "predictions": 539,
+      "accuracy": 0.656772,
+      "log_loss": 0.598529,
+      "brier_score": 0.207894,
+      "calibration_error": 0.07148,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1735,11 +1735,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "15.11.2026 22:02",
-          "predictions": 545,
-          "accuracy": 0.66055,
-          "log_loss": 0.59636,
-          "brier_score": 0.206883,
-          "calibration_error": 0.073452
+          "predictions": 539,
+          "accuracy": 0.656772,
+          "log_loss": 0.598529,
+          "brier_score": 0.207894,
+          "calibration_error": 0.07148
         },
         "season_cumulative": {
           "id": "history",
@@ -1747,11 +1747,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "15.11.2026 22:02",
-          "predictions": 177,
-          "accuracy": 0.655367,
-          "log_loss": 0.636932,
-          "brier_score": 0.221296,
-          "calibration_error": 0.068068
+          "predictions": 171,
+          "accuracy": 0.643275,
+          "log_loss": 0.645191,
+          "brier_score": 0.22499,
+          "calibration_error": 0.07055
         },
         "discrete": {
           "id": "history",
@@ -1759,11 +1759,11 @@
           "season": null,
           "evaluation_start": "11.11.2026 20:56",
           "evaluation_end": "15.11.2026 22:02",
-          "predictions": 36,
-          "accuracy": 0.694444,
-          "log_loss": 0.572211,
-          "brier_score": 0.195902,
-          "calibration_error": 0.159236
+          "predictions": 34,
+          "accuracy": 0.676471,
+          "log_loss": 0.586408,
+          "brier_score": 0.202026,
+          "calibration_error": 0.135505
         },
         "moving_average": {
           "id": "history",
@@ -1771,63 +1771,63 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "15.11.2026 22:02",
-          "predictions": 177,
-          "accuracy": 0.655367,
-          "log_loss": 0.636932,
-          "brier_score": 0.221296,
-          "calibration_error": 0.068068
+          "predictions": 171,
+          "accuracy": 0.643275,
+          "log_loss": 0.645191,
+          "brier_score": 0.22499,
+          "calibration_error": 0.07055
         }
       },
       "weights": {
-        "direct": 0.260603,
-        "common_opponent": 0.205304,
-        "logic": 0.309065,
-        "form": 0.225028
+        "direct": 0.264415,
+        "common_opponent": 0.200023,
+        "logic": 0.308705,
+        "form": 0.226857
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.260603,
-          "common_opponent": 0.205304,
-          "logic": 0.309065,
-          "form": 0.225028
+          "direct": 0.264415,
+          "common_opponent": 0.200023,
+          "logic": 0.308705,
+          "form": 0.226857
         },
         "4. Liga": {
-          "direct": 0.273123,
-          "common_opponent": 0.210685,
-          "logic": 0.287588,
-          "form": 0.228604
+          "direct": 0.281943,
+          "common_opponent": 0.203662,
+          "logic": 0.285999,
+          "form": 0.228396
         },
         "1. Liga": {
-          "direct": 0.210158,
-          "common_opponent": 0.196803,
-          "logic": 0.310713,
-          "form": 0.282326
+          "direct": 0.210138,
+          "common_opponent": 0.196836,
+          "logic": 0.310698,
+          "form": 0.282328
         },
         "2. Liga": {
-          "direct": 0.264336,
-          "common_opponent": 0.242995,
-          "logic": 0.271277,
-          "form": 0.221392
+          "direct": 0.27046,
+          "common_opponent": 0.233053,
+          "logic": 0.270512,
+          "form": 0.225975
         },
         "3. Liga": {
-          "direct": 0.31962,
-          "common_opponent": 0.241039,
-          "logic": 0.226639,
-          "form": 0.212702
+          "direct": 0.319631,
+          "common_opponent": 0.241038,
+          "logic": 0.226633,
+          "form": 0.212698
         }
       },
       "crossover_zones": {
         "1_2": {
-          "rating": 2395.8576,
-          "sigma": 149.6055
+          "rating": 2396.0132,
+          "sigma": 149.6397
         },
         "2_3": {
-          "rating": 1450.9548,
-          "sigma": 101.2476
+          "rating": 1449.0651,
+          "sigma": 101.1845
         },
         "3_4": {
           "rating": 1039.4188,
-          "sigma": 82.2699
+          "sigma": 81.9884
         }
       }
     },
@@ -1839,11 +1839,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (5)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (5)",
-      "predictions": 581,
-      "accuracy": 0.667814,
-      "log_loss": 0.59104,
-      "brier_score": 0.204511,
-      "calibration_error": 0.082981,
+      "predictions": 571,
+      "accuracy": 0.663748,
+      "log_loss": 0.593336,
+      "brier_score": 0.205627,
+      "calibration_error": 0.080112,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1851,11 +1851,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "22.11.2026 22:06",
-          "predictions": 581,
-          "accuracy": 0.667814,
-          "log_loss": 0.59104,
-          "brier_score": 0.204511,
-          "calibration_error": 0.082981
+          "predictions": 571,
+          "accuracy": 0.663748,
+          "log_loss": 0.593336,
+          "brier_score": 0.205627,
+          "calibration_error": 0.080112
         },
         "season_cumulative": {
           "id": "history",
@@ -1863,11 +1863,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "22.11.2026 22:06",
-          "predictions": 213,
-          "accuracy": 0.676056,
-          "log_loss": 0.615564,
-          "brier_score": 0.212391,
-          "calibration_error": 0.090547
+          "predictions": 203,
+          "accuracy": 0.665025,
+          "log_loss": 0.623229,
+          "brier_score": 0.215916,
+          "calibration_error": 0.085532
         },
         "discrete": {
           "id": "history",
@@ -1875,11 +1875,11 @@
           "season": null,
           "evaluation_start": "17.11.2026 02:16",
           "evaluation_end": "22.11.2026 22:06",
-          "predictions": 36,
-          "accuracy": 0.777778,
-          "log_loss": 0.510508,
-          "brier_score": 0.168606,
-          "calibration_error": 0.271388
+          "predictions": 32,
+          "accuracy": 0.78125,
+          "log_loss": 0.505871,
+          "brier_score": 0.167426,
+          "calibration_error": 0.252245
         },
         "moving_average": {
           "id": "history",
@@ -1887,63 +1887,63 @@
           "season": null,
           "evaluation_start": "21.10.2026 21:00",
           "evaluation_end": "22.11.2026 22:06",
-          "predictions": 180,
-          "accuracy": 0.711111,
-          "log_loss": 0.590893,
-          "brier_score": 0.200751,
-          "calibration_error": 0.075104
+          "predictions": 170,
+          "accuracy": 0.7,
+          "log_loss": 0.598594,
+          "brier_score": 0.204276,
+          "calibration_error": 0.069352
         }
       },
       "weights": {
-        "direct": 0.244001,
-        "common_opponent": 0.19349,
-        "logic": 0.315263,
-        "form": 0.247246
+        "direct": 0.249747,
+        "common_opponent": 0.185562,
+        "logic": 0.31547,
+        "form": 0.249221
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.244001,
-          "common_opponent": 0.19349,
-          "logic": 0.315263,
-          "form": 0.247246
+          "direct": 0.249747,
+          "common_opponent": 0.185562,
+          "logic": 0.31547,
+          "form": 0.249221
         },
         "4. Liga": {
-          "direct": 0.275571,
-          "common_opponent": 0.223968,
-          "logic": 0.293225,
-          "form": 0.207236
+          "direct": 0.285356,
+          "common_opponent": 0.215853,
+          "logic": 0.290589,
+          "form": 0.208202
         },
         "1. Liga": {
-          "direct": 0.189335,
-          "common_opponent": 0.191007,
-          "logic": 0.307779,
-          "form": 0.311879
+          "direct": 0.189318,
+          "common_opponent": 0.191043,
+          "logic": 0.307766,
+          "form": 0.311873
         },
         "2. Liga": {
-          "direct": 0.264336,
-          "common_opponent": 0.201088,
-          "logic": 0.297616,
-          "form": 0.236959
+          "direct": 0.27046,
+          "common_opponent": 0.191338,
+          "logic": 0.296812,
+          "form": 0.24139
         },
         "3. Liga": {
-          "direct": 0.300984,
-          "common_opponent": 0.257852,
-          "logic": 0.215793,
-          "form": 0.225371
+          "direct": 0.304063,
+          "common_opponent": 0.254824,
+          "logic": 0.215629,
+          "form": 0.225484
         }
       },
       "crossover_zones": {
         "1_2": {
-          "rating": 2398.1274,
-          "sigma": 152.2689
+          "rating": 2397.5046,
+          "sigma": 152.2765
         },
         "2_3": {
-          "rating": 1469.8789,
-          "sigma": 104.0512
+          "rating": 1467.2419,
+          "sigma": 103.8702
         },
         "3_4": {
-          "rating": 1067.6942,
-          "sigma": 84.7716
+          "rating": 1067.6515,
+          "sigma": 84.4908
         }
       }
     },
@@ -1955,11 +1955,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (6)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (6)",
-      "predictions": 617,
-      "accuracy": 0.669368,
-      "log_loss": 0.587789,
-      "brier_score": 0.203275,
-      "calibration_error": 0.077456,
+      "predictions": 604,
+      "accuracy": 0.667219,
+      "log_loss": 0.587627,
+      "brier_score": 0.203327,
+      "calibration_error": 0.0771,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -1967,11 +1967,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "27.11.2026 21:30",
-          "predictions": 617,
-          "accuracy": 0.669368,
-          "log_loss": 0.587789,
-          "brier_score": 0.203275,
-          "calibration_error": 0.077456
+          "predictions": 604,
+          "accuracy": 0.667219,
+          "log_loss": 0.587627,
+          "brier_score": 0.203327,
+          "calibration_error": 0.0771
         },
         "season_cumulative": {
           "id": "history",
@@ -1979,11 +1979,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "27.11.2026 21:30",
-          "predictions": 249,
-          "accuracy": 0.678715,
-          "log_loss": 0.603961,
-          "brier_score": 0.208188,
-          "calibration_error": 0.074354
+          "predictions": 236,
+          "accuracy": 0.673729,
+          "log_loss": 0.604437,
+          "brier_score": 0.208592,
+          "calibration_error": 0.074472
         },
         "discrete": {
           "id": "history",
@@ -1991,11 +1991,11 @@
           "season": null,
           "evaluation_start": "24.11.2026 21:26",
           "evaluation_end": "27.11.2026 21:30",
-          "predictions": 36,
-          "accuracy": 0.694444,
-          "log_loss": 0.535309,
-          "brier_score": 0.183323,
-          "calibration_error": 0.105185
+          "predictions": 33,
+          "accuracy": 0.727273,
+          "log_loss": 0.488838,
+          "brier_score": 0.16354,
+          "calibration_error": 0.078055
         },
         "moving_average": {
           "id": "history",
@@ -2003,63 +2003,63 @@
           "season": null,
           "evaluation_start": "28.10.2026 00:46",
           "evaluation_end": "27.11.2026 21:30",
-          "predictions": 180,
-          "accuracy": 0.7,
-          "log_loss": 0.577147,
-          "brier_score": 0.197232,
-          "calibration_error": 0.066126
+          "predictions": 168,
+          "accuracy": 0.696429,
+          "log_loss": 0.576068,
+          "brier_score": 0.197084,
+          "calibration_error": 0.072683
         }
       },
       "weights": {
-        "direct": 0.226841,
-        "common_opponent": 0.201603,
-        "logic": 0.326933,
-        "form": 0.244623
+        "direct": 0.232212,
+        "common_opponent": 0.1948,
+        "logic": 0.328896,
+        "form": 0.244092
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.226841,
-          "common_opponent": 0.201603,
-          "logic": 0.326933,
-          "form": 0.244623
+          "direct": 0.232212,
+          "common_opponent": 0.1948,
+          "logic": 0.328896,
+          "form": 0.244092
         },
         "4. Liga": {
-          "direct": 0.274705,
-          "common_opponent": 0.235254,
-          "logic": 0.287591,
-          "form": 0.20245
+          "direct": 0.284155,
+          "common_opponent": 0.23042,
+          "logic": 0.283092,
+          "form": 0.202332
         },
         "1. Liga": {
-          "direct": 0.168626,
-          "common_opponent": 0.204648,
-          "logic": 0.324763,
-          "form": 0.301963
+          "direct": 0.168603,
+          "common_opponent": 0.204685,
+          "logic": 0.324751,
+          "form": 0.301961
         },
         "2. Liga": {
-          "direct": 0.250804,
-          "common_opponent": 0.206751,
-          "logic": 0.318423,
-          "form": 0.224022
+          "direct": 0.256474,
+          "common_opponent": 0.199385,
+          "logic": 0.323208,
+          "form": 0.220933
         },
         "3. Liga": {
-          "direct": 0.300984,
-          "common_opponent": 0.256358,
-          "logic": 0.20859,
-          "form": 0.234067
+          "direct": 0.304063,
+          "common_opponent": 0.253379,
+          "logic": 0.208401,
+          "form": 0.234157
         }
       },
       "crossover_zones": {
         "1_2": {
-          "rating": 2408.9113,
-          "sigma": 153.5468
+          "rating": 2407.6183,
+          "sigma": 154.9363
         },
         "2_3": {
-          "rating": 1500.1395,
-          "sigma": 103.6322
+          "rating": 1468.4176,
+          "sigma": 105.452
         },
         "3_4": {
-          "rating": 1068.9499,
-          "sigma": 84.4988
+          "rating": 1069.2008,
+          "sigma": 84.4265
         }
       }
     },
@@ -2071,11 +2071,11 @@
       "phase": "Regular Season",
       "phase_label": "Regul\u00e4re Saison \u00b7 Tag (7)",
       "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (7)",
-      "predictions": 653,
-      "accuracy": 0.666156,
-      "log_loss": 0.590908,
-      "brier_score": 0.204575,
-      "calibration_error": 0.071382,
+      "predictions": 635,
+      "accuracy": 0.669291,
+      "log_loss": 0.588108,
+      "brier_score": 0.203366,
+      "calibration_error": 0.071036,
       "modes": {
         "cumulative": {
           "id": "history",
@@ -2083,11 +2083,11 @@
           "season": null,
           "evaluation_start": "22.04.2026",
           "evaluation_end": "06.12.2026 21:26",
-          "predictions": 653,
-          "accuracy": 0.666156,
-          "log_loss": 0.590908,
-          "brier_score": 0.204575,
-          "calibration_error": 0.071382
+          "predictions": 635,
+          "accuracy": 0.669291,
+          "log_loss": 0.588108,
+          "brier_score": 0.203366,
+          "calibration_error": 0.071036
         },
         "season_cumulative": {
           "id": "history",
@@ -2095,11 +2095,11 @@
           "season": null,
           "evaluation_start": "11.10.2026 14:38",
           "evaluation_end": "06.12.2026 21:26",
-          "predictions": 285,
-          "accuracy": 0.670175,
-          "log_loss": 0.609066,
-          "brier_score": 0.210546,
-          "calibration_error": 0.057576
+          "predictions": 267,
+          "accuracy": 0.677903,
+          "log_loss": 0.60363,
+          "brier_score": 0.208073,
+          "calibration_error": 0.059505
         },
         "discrete": {
           "id": "history",
@@ -2107,11 +2107,11 @@
           "season": null,
           "evaluation_start": "30.11.2026 21:47",
           "evaluation_end": "06.12.2026 21:26",
-          "predictions": 36,
-          "accuracy": 0.611111,
-          "log_loss": 0.644373,
-          "brier_score": 0.226853,
-          "calibration_error": 0.213832
+          "predictions": 31,
+          "accuracy": 0.709677,
+          "log_loss": 0.597488,
+          "brier_score": 0.20412,
+          "calibration_error": 0.150773
         },
         "moving_average": {
           "id": "history",
@@ -2119,63 +2119,63 @@
           "season": null,
           "evaluation_start": "03.11.2026 22:40",
           "evaluation_end": "06.12.2026 21:26",
-          "predictions": 180,
-          "accuracy": 0.677778,
-          "log_loss": 0.586958,
-          "brier_score": 0.202015,
-          "calibration_error": 0.057998
+          "predictions": 165,
+          "accuracy": 0.69697,
+          "log_loss": 0.573767,
+          "brier_score": 0.196054,
+          "calibration_error": 0.044438
         }
       },
       "weights": {
-        "direct": 0.193577,
-        "common_opponent": 0.212618,
-        "logic": 0.348356,
-        "form": 0.245448
+        "direct": 0.195981,
+        "common_opponent": 0.202201,
+        "logic": 0.353571,
+        "form": 0.248247
       },
       "weights_by_system": {
         "Ligen 1\u20133": {
-          "direct": 0.193577,
-          "common_opponent": 0.212618,
-          "logic": 0.348356,
-          "form": 0.245448
+          "direct": 0.195981,
+          "common_opponent": 0.202201,
+          "logic": 0.353571,
+          "form": 0.248247
         },
         "4. Liga": {
-          "direct": 0.274705,
-          "common_opponent": 0.214011,
-          "logic": 0.30316,
-          "form": 0.208124
+          "direct": 0.284155,
+          "common_opponent": 0.207734,
+          "logic": 0.297929,
+          "form": 0.210181
         },
         "1. Liga": {
-          "direct": 0.13271,
-          "common_opponent": 0.225006,
-          "logic": 0.350191,
-          "form": 0.292093
+          "direct": 0.132662,
+          "common_opponent": 0.225049,
+          "logic": 0.350184,
+          "form": 0.292105
         },
         "2. Liga": {
-          "direct": 0.250804,
-          "common_opponent": 0.215425,
-          "logic": 0.323512,
-          "form": 0.210258
+          "direct": 0.256474,
+          "common_opponent": 0.19713,
+          "logic": 0.333596,
+          "form": 0.212801
         },
         "3. Liga": {
-          "direct": 0.300984,
-          "common_opponent": 0.239571,
-          "logic": 0.22183,
-          "form": 0.237615
+          "direct": 0.304063,
+          "common_opponent": 0.236646,
+          "logic": 0.221615,
+          "form": 0.237675
         }
       },
       "crossover_zones": {
         "1_2": {
-          "rating": 2416.5161,
-          "sigma": 152.415
+          "rating": 2414.5755,
+          "sigma": 154.2481
         },
         "2_3": {
-          "rating": 1562.5884,
-          "sigma": 100.5779
+          "rating": 1535.9622,
+          "sigma": 103.1276
         },
         "3_4": {
-          "rating": 1038.3484,
-          "sigma": 85.6603
+          "rating": 1038.2948,
+          "sigma": 85.812
         }
       }
     }

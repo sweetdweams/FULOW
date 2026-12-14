@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:08:09+00:00",
+  "generated_at": "2026-12-14T14:33:11+00:00",
   "matchday": 9,
   "predictions": [
     {
@@ -17,9 +17,9 @@
         "id": "T030",
         "name": "Haiground"
       },
-      "probability_a": 0.443984,
-      "probability_b": 0.556016,
-      "confidence": 0.496185
+      "probability_a": 0.464667,
+      "probability_b": 0.535333,
+      "confidence": 0.43464
     },
     {
       "match_id": "ROW_688",
@@ -36,9 +36,9 @@
         "id": "T076",
         "name": "UKG Runaway"
       },
-      "probability_a": 0.600475,
-      "probability_b": 0.399525,
-      "confidence": 0.529558
+      "probability_a": 0.602011,
+      "probability_b": 0.397989,
+      "confidence": 0.501914
     },
     {
       "match_id": "M411",
@@ -55,9 +55,9 @@
         "id": "T057",
         "name": "T\u00dc Wyvern"
       },
-      "probability_a": 0.752083,
-      "probability_b": 0.247917,
-      "confidence": 0.748952
+      "probability_a": 0.751481,
+      "probability_b": 0.248519,
+      "confidence": 0.724382
     },
     {
       "match_id": "M412",
@@ -74,9 +74,9 @@
         "id": "T049",
         "name": "HSK Centauri"
       },
-      "probability_a": 0.923066,
-      "probability_b": 0.076934,
-      "confidence": 0.836845
+      "probability_a": 0.92312,
+      "probability_b": 0.07688,
+      "confidence": 0.81217
     },
     {
       "match_id": "M413",
@@ -93,9 +93,9 @@
         "id": "T040",
         "name": "DG Elysium"
       },
-      "probability_a": 0.743543,
-      "probability_b": 0.256457,
-      "confidence": 0.748076
+      "probability_a": 0.727366,
+      "probability_b": 0.272634,
+      "confidence": 0.715228
     },
     {
       "match_id": "M414",
@@ -112,9 +112,9 @@
         "id": "T062",
         "name": "HGI Amber"
       },
-      "probability_a": 0.895034,
-      "probability_b": 0.104966,
-      "confidence": 0.815216
+      "probability_a": 0.897527,
+      "probability_b": 0.102473,
+      "confidence": 0.792237
     },
     {
       "match_id": "M415",
@@ -131,9 +131,9 @@
         "id": "T056",
         "name": "DG Infinite"
       },
-      "probability_a": 0.194784,
-      "probability_b": 0.805216,
-      "confidence": 0.77155
+      "probability_a": 0.19901,
+      "probability_b": 0.80099,
+      "confidence": 0.745014
     },
     {
       "match_id": "M648",
@@ -150,9 +150,9 @@
         "id": "T002",
         "name": "HsGL Pumas"
       },
-      "probability_a": 0.777032,
-      "probability_b": 0.222968,
-      "confidence": 0.730418
+      "probability_a": 0.780877,
+      "probability_b": 0.219123,
+      "confidence": 0.72725
     },
     {
       "match_id": "M649",
@@ -169,9 +169,9 @@
         "id": "T005",
         "name": "Ilmenauer T.E.E."
       },
-      "probability_a": 0.691683,
-      "probability_b": 0.308317,
-      "confidence": 0.672932
+      "probability_a": 0.691988,
+      "probability_b": 0.308012,
+      "confidence": 0.669708
     },
     {
       "match_id": "M650",
@@ -188,9 +188,9 @@
         "id": "T072",
         "name": "Mia san Meta"
       },
-      "probability_a": 0.447571,
-      "probability_b": 0.552429,
-      "confidence": 0.477121
+      "probability_a": 0.456848,
+      "probability_b": 0.543152,
+      "confidence": 0.457952
     },
     {
       "match_id": "M651",
@@ -207,9 +207,9 @@
         "id": "T075",
         "name": "DA Wasted Pawtential"
       },
-      "probability_a": 0.756079,
-      "probability_b": 0.243921,
-      "confidence": 0.718064
+      "probability_a": 0.75452,
+      "probability_b": 0.24548,
+      "confidence": 0.713713
     },
     {
       "match_id": "M652",
@@ -226,9 +226,9 @@
         "id": "T083",
         "name": "OSGG Pink DinOS"
       },
-      "probability_a": 0.385695,
-      "probability_b": 0.614305,
-      "confidence": 0.638895
+      "probability_a": 0.384875,
+      "probability_b": 0.615125,
+      "confidence": 0.635885
     },
     {
       "match_id": "M653",
@@ -245,9 +245,9 @@
         "id": "T020",
         "name": "Purrfect Aim"
       },
-      "probability_a": 0.643933,
-      "probability_b": 0.356067,
-      "confidence": 0.652304
+      "probability_a": 0.63812,
+      "probability_b": 0.36188,
+      "confidence": 0.642186
     },
     {
       "match_id": "M654",
@@ -264,9 +264,9 @@
         "id": "T019",
         "name": "KIT SC Spezi auf 1"
       },
-      "probability_a": 0.564187,
-      "probability_b": 0.435813,
-      "confidence": 0.488005
+      "probability_a": 0.538685,
+      "probability_b": 0.461315,
+      "confidence": 0.451295
     },
     {
       "match_id": "M655",
@@ -283,9 +283,9 @@
         "id": "T014",
         "name": "Hai Noon"
       },
-      "probability_a": 0.54218,
-      "probability_b": 0.45782,
-      "confidence": 0.610768
+      "probability_a": 0.558139,
+      "probability_b": 0.441861,
+      "confidence": 0.611213
     },
     {
       "match_id": "M656",
@@ -302,9 +302,9 @@
         "id": "T027",
         "name": "KIT SC [k\u0153ri]werk addicted tryhards"
       },
-      "probability_a": 0.373938,
-      "probability_b": 0.626062,
-      "confidence": 0.65047
+      "probability_a": 0.36976,
+      "probability_b": 0.63024,
+      "confidence": 0.640263
     },
     {
       "match_id": "M657",
@@ -321,9 +321,9 @@
         "id": "T016",
         "name": "BeK F\u00f6rdeschwimmer"
       },
-      "probability_a": 0.461969,
-      "probability_b": 0.538031,
-      "confidence": 0.486211
+      "probability_a": 0.449775,
+      "probability_b": 0.550225,
+      "confidence": 0.496867
     },
     {
       "match_id": "M658",
@@ -340,9 +340,9 @@
         "id": "T008",
         "name": "Skill IssUEH"
       },
-      "probability_a": 0.825261,
-      "probability_b": 0.174739,
-      "confidence": 0.755516
+      "probability_a": 0.824943,
+      "probability_b": 0.175057,
+      "confidence": 0.746598
     },
     {
       "match_id": "M659",
@@ -359,9 +359,9 @@
         "id": "T017",
         "name": "LUNA Nova"
       },
-      "probability_a": 0.543776,
-      "probability_b": 0.456224,
-      "confidence": 0.484188
+      "probability_a": 0.543279,
+      "probability_b": 0.456721,
+      "confidence": 0.479783
     },
     {
       "match_id": "M660",
@@ -378,9 +378,9 @@
         "id": "T073",
         "name": "AIX Super C9"
       },
-      "probability_a": 0.816768,
-      "probability_b": 0.183232,
-      "confidence": 0.75184
+      "probability_a": 0.816257,
+      "probability_b": 0.183743,
+      "confidence": 0.745342
     },
     {
       "match_id": "M661",
@@ -397,9 +397,9 @@
         "id": "T079",
         "name": "UKG GutGuterAmGutesten"
       },
-      "probability_a": 0.546495,
-      "probability_b": 0.453505,
-      "confidence": 0.470759
+      "probability_a": 0.549759,
+      "probability_b": 0.450241,
+      "confidence": 0.469066
     },
     {
       "match_id": "M662",
@@ -416,9 +416,9 @@
         "id": "T013",
         "name": "UKGrrrS\u00fc\u00dfm\u00e4use"
       },
-      "probability_a": 0.872884,
-      "probability_b": 0.127116,
-      "confidence": 0.761063
+      "probability_a": 0.866467,
+      "probability_b": 0.133533,
+      "confidence": 0.743439
     }
   ]
 }

@@ -79,45 +79,45 @@
     "abbreviation": "DGL",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 0,
-    "losses_0_to": 3,
+    "losses_0_to": 1,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 3,
-    "total_losses": 4,
-    "total_matches": 7
+    "total_wins": 2,
+    "total_losses": 2,
+    "total_matches": 4
   },
   "2590389199964098559": {
     "team_name": "Skill IssUEH",
     "abbreviation": "IsUEH",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 6,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 2,
+    "total_wins": 1,
     "total_losses": 7,
-    "total_matches": 9
+    "total_matches": 8
   },
   "2590376793699227647": {
     "team_name": "Bremer Wasch Dienst",
     "abbreviation": "BWD",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 3,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2592997859432607743": {
     "team_name": "KIT SC Bober",
@@ -157,57 +157,57 @@
     "wins_to_0": 0,
     "wins_to_1": 0,
     "wins_to_2": 0,
-    "losses_0_to": 7,
+    "losses_0_to": 4,
     "losses_1_to": 0,
     "losses_2_to": 0,
     "total_wins": 0,
-    "total_losses": 7,
-    "total_matches": 7
+    "total_losses": 4,
+    "total_matches": 4
   },
   "2590365030232870911": {
     "team_name": "Hai Noon",
     "abbreviation": "HN",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 4,
+    "wins_to_0": 3,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 3,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 4,
+    "total_wins": 3,
     "total_losses": 3,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590387122881966079": {
     "team_name": "LES Leutzscher Lappen",
     "abbreviation": "LESLL",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 3,
+    "wins_to_0": 2,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 3,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590346092841084927": {
     "team_name": "BeK F\u00f6rdeschwimmer",
     "abbreviation": "BeKF\u00d6",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 3,
+    "wins_to_0": 2,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 1,
     "losses_1_to": 2,
     "losses_2_to": 1,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590330526573187071": {
     "team_name": "LUNA Nova",
@@ -259,30 +259,30 @@
     "abbreviation": "PURR",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 5,
+    "wins_to_0": 4,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 3,
     "losses_1_to": 0,
     "losses_2_to": 2,
-    "total_wins": 5,
+    "total_wins": 4,
     "total_losses": 5,
-    "total_matches": 10
+    "total_matches": 9
   },
   "2590369584813787135": {
     "team_name": "BUW Strays",
     "abbreviation": "BUW",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 3,
+    "wins_to_0": 1,
     "wins_to_1": 0,
     "wins_to_2": 1,
-    "losses_0_to": 3,
+    "losses_0_to": 2,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 4,
-    "total_losses": 3,
-    "total_matches": 7
+    "total_wins": 2,
+    "total_losses": 2,
+    "total_matches": 4
   },
   "2590395688447619071": {
     "team_name": "RUB Goats Venom",
@@ -319,30 +319,30 @@
     "abbreviation": "HsGLF",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 2,
     "wins_to_2": 1,
     "losses_0_to": 2,
     "losses_1_to": 0,
     "losses_2_to": 1,
-    "total_wins": 5,
+    "total_wins": 4,
     "total_losses": 3,
-    "total_matches": 8
+    "total_matches": 7
   },
   "2590389729528520703": {
     "team_name": "Bielefeld Sapphire",
     "abbreviation": "BIAS",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 2,
     "losses_1_to": 3,
     "losses_2_to": 0,
-    "total_wins": 2,
+    "total_wins": 1,
     "total_losses": 5,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590958367687888895": {
     "team_name": "KIT SC [k\u0153ri]werk addicted tryhards",
@@ -352,27 +352,27 @@
     "wins_to_0": 4,
     "wins_to_1": 0,
     "wins_to_2": 1,
-    "losses_0_to": 3,
+    "losses_0_to": 2,
     "losses_1_to": 2,
     "losses_2_to": 0,
     "total_wins": 5,
-    "total_losses": 5,
-    "total_matches": 10
+    "total_losses": 4,
+    "total_matches": 9
   },
   "2590957478285658111": {
     "team_name": "HSMW Esports Medics",
     "abbreviation": "HSMWM",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 0,
     "wins_to_2": 1,
     "losses_0_to": 5,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 6,
-    "total_matches": 9
+    "total_matches": 8
   },
   "2590957835701493759": {
     "team_name": "LES GOOO",
@@ -439,15 +439,15 @@
     "abbreviation": "RUBGA",
     "league": "3. Liga",
     "group": "A",
-    "wins_to_0": 1,
+    "wins_to_0": 0,
     "wins_to_1": 3,
     "wins_to_2": 1,
     "losses_0_to": 1,
     "losses_1_to": 0,
     "losses_2_to": 1,
-    "total_wins": 5,
+    "total_wins": 4,
     "total_losses": 2,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590391281190303743": {
     "team_name": "AIX Au Huur",
@@ -457,12 +457,12 @@
     "wins_to_0": 3,
     "wins_to_1": 1,
     "wins_to_2": 1,
-    "losses_0_to": 2,
+    "losses_0_to": 1,
     "losses_1_to": 2,
     "losses_2_to": 0,
     "total_wins": 5,
-    "total_losses": 4,
-    "total_matches": 9
+    "total_losses": 3,
+    "total_matches": 8
   },
   "2590363675853115391": {
     "team_name": "THM Knights",
@@ -529,15 +529,15 @@
     "abbreviation": "KITWL",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 1,
     "losses_1_to": 1,
     "losses_2_to": 2,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 6
   },
   "2590293821056663551": {
     "team_name": "DG Chronos",
@@ -559,15 +559,15 @@
     "abbreviation": "LESCC",
     "league": "2. Liga",
     "group": "B",
-    "wins_to_0": 3,
+    "wins_to_0": 2,
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 0,
     "losses_1_to": 5,
     "losses_2_to": 0,
-    "total_wins": 4,
+    "total_wins": 3,
     "total_losses": 5,
-    "total_matches": 9
+    "total_matches": 8
   },
   "2585139525469296639": {
     "team_name": "HSK Centauri",
@@ -607,12 +607,12 @@
     "wins_to_0": 0,
     "wins_to_1": 0,
     "wins_to_2": 0,
-    "losses_0_to": 7,
+    "losses_0_to": 2,
     "losses_1_to": 0,
     "losses_2_to": 0,
     "total_wins": 0,
-    "total_losses": 7,
-    "total_matches": 7
+    "total_losses": 2,
+    "total_matches": 2
   },
   "2590331218635223039": {
     "team_name": "bUDSweiser",
@@ -859,30 +859,30 @@
     "abbreviation": "MsM",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 5,
+    "wins_to_0": 4,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 4,
     "losses_1_to": 0,
     "losses_2_to": 0,
-    "total_wins": 5,
+    "total_wins": 4,
     "total_losses": 4,
-    "total_matches": 9
+    "total_matches": 8
   },
   "2590347033693745151": {
     "team_name": "AIX Super C9",
     "abbreviation": "AIXC9",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 1,
+    "wins_to_0": 0,
     "wins_to_1": 0,
     "wins_to_2": 0,
     "losses_0_to": 7,
     "losses_1_to": 1,
     "losses_2_to": 0,
-    "total_wins": 1,
+    "total_wins": 0,
     "total_losses": 8,
-    "total_matches": 9
+    "total_matches": 8
   },
   "2590352747142187007": {
     "team_name": "T\u00dc V\u00ed\u00f0\u00f3pnir",
@@ -952,12 +952,12 @@
     "wins_to_0": 3,
     "wins_to_1": 0,
     "wins_to_2": 0,
-    "losses_0_to": 2,
+    "losses_0_to": 1,
     "losses_1_to": 1,
     "losses_2_to": 1,
     "total_wins": 3,
-    "total_losses": 4,
-    "total_matches": 7
+    "total_losses": 3,
+    "total_matches": 6
   },
   "2590397889941094399": {
     "team_name": "UKG GutGuterAmGutesten",
@@ -967,12 +967,12 @@
     "wins_to_0": 2,
     "wins_to_1": 0,
     "wins_to_2": 0,
-    "losses_0_to": 4,
+    "losses_0_to": 3,
     "losses_1_to": 1,
     "losses_2_to": 0,
     "total_wins": 2,
-    "total_losses": 5,
-    "total_matches": 7
+    "total_losses": 4,
+    "total_matches": 6
   },
   "2590378248028102655": {
     "team_name": "DA Meowfia",
@@ -1012,12 +1012,12 @@
     "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 1,
-    "losses_0_to": 4,
+    "losses_0_to": 3,
     "losses_1_to": 0,
     "losses_2_to": 0,
     "total_wins": 3,
-    "total_losses": 4,
-    "total_matches": 7
+    "total_losses": 3,
+    "total_matches": 6
   },
   "2590366953442781183": {
     "team_name": "OSGG Pink DinOS",
@@ -1042,12 +1042,12 @@
     "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 1,
-    "losses_0_to": 4,
+    "losses_0_to": 2,
     "losses_1_to": 0,
     "losses_2_to": 0,
     "total_wins": 3,
-    "total_losses": 4,
-    "total_matches": 7
+    "total_losses": 2,
+    "total_matches": 5
   },
   "2590956252586708991": {
     "team_name": "OVGU Esports",
@@ -1069,14 +1069,14 @@
     "abbreviation": "HSMWQ",
     "league": "4. Liga",
     "group": "N",
-    "wins_to_0": 2,
+    "wins_to_0": 1,
     "wins_to_1": 1,
     "wins_to_2": 0,
     "losses_0_to": 2,
     "losses_1_to": 1,
     "losses_2_to": 1,
-    "total_wins": 3,
+    "total_wins": 2,
     "total_losses": 4,
-    "total_matches": 7
+    "total_matches": 6
   }
 }

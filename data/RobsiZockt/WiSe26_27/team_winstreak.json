@@ -89,7 +89,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 0,
+    "current_winstreak": 3,
     "longest_streak_matchdays": [
       "4",
       "5",
@@ -101,13 +101,12 @@
     "abbreviation": "RUBGA",
     "league": "3. Liga",
     "group": "A",
-    "longest_winstreak": 4,
+    "longest_winstreak": 3,
     "current_winstreak": 1,
     "longest_streak_matchdays": [
       "1",
       "2",
-      "3",
-      "4"
+      "3"
     ]
   },
   "2590391281190303743": {
