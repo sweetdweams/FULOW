@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:51:16+00:00",
+  "generated_at": "2026-12-14T09:08:09+00:00",
   "matchday": 9,
   "predictions": [
     {
@@ -23,7 +23,7 @@
     },
     {
       "match_id": "ROW_688",
-      "date": "14.12.2026 20:00",
+      "date": "09.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "3. Liga",
       "phase": "Regular Season",
@@ -36,13 +36,13 @@
         "id": "T076",
         "name": "UKG Runaway"
       },
-      "probability_a": 0.599705,
-      "probability_b": 0.400295,
-      "confidence": 0.529173
+      "probability_a": 0.600475,
+      "probability_b": 0.399525,
+      "confidence": 0.529558
     },
     {
       "match_id": "M411",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -55,13 +55,13 @@
         "id": "T057",
         "name": "T\u00dc Wyvern"
       },
-      "probability_a": 0.791063,
-      "probability_b": 0.208937,
-      "confidence": 0.793745
+      "probability_a": 0.752083,
+      "probability_b": 0.247917,
+      "confidence": 0.748952
     },
     {
       "match_id": "M412",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -74,13 +74,13 @@
         "id": "T049",
         "name": "HSK Centauri"
       },
-      "probability_a": 0.925019,
-      "probability_b": 0.074981,
-      "confidence": 0.837822
+      "probability_a": 0.923066,
+      "probability_b": 0.076934,
+      "confidence": 0.836845
     },
     {
       "match_id": "M413",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -93,13 +93,13 @@
         "id": "T040",
         "name": "DG Elysium"
       },
-      "probability_a": 0.790911,
-      "probability_b": 0.209089,
-      "confidence": 0.77176
+      "probability_a": 0.743543,
+      "probability_b": 0.256457,
+      "confidence": 0.748076
     },
     {
       "match_id": "M414",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -112,13 +112,13 @@
         "id": "T062",
         "name": "HGI Amber"
       },
-      "probability_a": 0.924479,
-      "probability_b": 0.075521,
-      "confidence": 0.855329
+      "probability_a": 0.895034,
+      "probability_b": 0.104966,
+      "confidence": 0.815216
     },
     {
       "match_id": "M415",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "1. Liga",
       "phase": "Regular Season",
@@ -131,13 +131,13 @@
         "id": "T056",
         "name": "DG Infinite"
       },
-      "probability_a": 0.156688,
-      "probability_b": 0.843312,
-      "confidence": 0.803207
+      "probability_a": 0.194784,
+      "probability_b": 0.805216,
+      "confidence": 0.77155
     },
     {
       "match_id": "M648",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -150,13 +150,13 @@
         "id": "T002",
         "name": "HsGL Pumas"
       },
-      "probability_a": 0.77552,
-      "probability_b": 0.22448,
-      "confidence": 0.729662
+      "probability_a": 0.777032,
+      "probability_b": 0.222968,
+      "confidence": 0.730418
     },
     {
       "match_id": "M649",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -169,13 +169,13 @@
         "id": "T005",
         "name": "Ilmenauer T.E.E."
       },
-      "probability_a": 0.7028,
-      "probability_b": 0.2972,
-      "confidence": 0.679183
+      "probability_a": 0.691683,
+      "probability_b": 0.308317,
+      "confidence": 0.672932
     },
     {
       "match_id": "M650",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -188,13 +188,13 @@
         "id": "T072",
         "name": "Mia san Meta"
       },
-      "probability_a": 0.450728,
-      "probability_b": 0.549272,
-      "confidence": 0.473752
+      "probability_a": 0.447571,
+      "probability_b": 0.552429,
+      "confidence": 0.477121
     },
     {
       "match_id": "M651",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -207,13 +207,13 @@
         "id": "T075",
         "name": "DA Wasted Pawtential"
       },
-      "probability_a": 0.753675,
-      "probability_b": 0.246325,
-      "confidence": 0.716862
+      "probability_a": 0.756079,
+      "probability_b": 0.243921,
+      "confidence": 0.718064
     },
     {
       "match_id": "M652",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -226,13 +226,13 @@
         "id": "T083",
         "name": "OSGG Pink DinOS"
       },
-      "probability_a": 0.369999,
-      "probability_b": 0.630001,
-      "confidence": 0.647703
+      "probability_a": 0.385695,
+      "probability_b": 0.614305,
+      "confidence": 0.638895
     },
     {
       "match_id": "M653",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -245,13 +245,13 @@
         "id": "T020",
         "name": "Purrfect Aim"
       },
-      "probability_a": 0.615927,
-      "probability_b": 0.384073,
-      "confidence": 0.644657
+      "probability_a": 0.643933,
+      "probability_b": 0.356067,
+      "confidence": 0.652304
     },
     {
       "match_id": "M654",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -264,13 +264,13 @@
         "id": "T019",
         "name": "KIT SC Spezi auf 1"
       },
-      "probability_a": 0.564239,
-      "probability_b": 0.435761,
-      "confidence": 0.488053
+      "probability_a": 0.564187,
+      "probability_b": 0.435813,
+      "confidence": 0.488005
     },
     {
       "match_id": "M655",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -283,13 +283,13 @@
         "id": "T014",
         "name": "Hai Noon"
       },
-      "probability_a": 0.563378,
-      "probability_b": 0.436622,
-      "confidence": 0.621367
+      "probability_a": 0.54218,
+      "probability_b": 0.45782,
+      "confidence": 0.610768
     },
     {
       "match_id": "M656",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -302,13 +302,13 @@
         "id": "T027",
         "name": "KIT SC [k\u0153ri]werk addicted tryhards"
       },
-      "probability_a": 0.351365,
-      "probability_b": 0.648635,
-      "confidence": 0.662657
+      "probability_a": 0.373938,
+      "probability_b": 0.626062,
+      "confidence": 0.65047
     },
     {
       "match_id": "M657",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -321,13 +321,13 @@
         "id": "T016",
         "name": "BeK F\u00f6rdeschwimmer"
       },
-      "probability_a": 0.402706,
-      "probability_b": 0.597294,
-      "confidence": 0.578945
+      "probability_a": 0.461969,
+      "probability_b": 0.538031,
+      "confidence": 0.486211
     },
     {
       "match_id": "M658",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -340,13 +340,13 @@
         "id": "T008",
         "name": "Skill IssUEH"
       },
-      "probability_a": 0.826615,
-      "probability_b": 0.173385,
-      "confidence": 0.756193
+      "probability_a": 0.825261,
+      "probability_b": 0.174739,
+      "confidence": 0.755516
     },
     {
       "match_id": "M659",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -359,13 +359,13 @@
         "id": "T017",
         "name": "LUNA Nova"
       },
-      "probability_a": 0.649619,
-      "probability_b": 0.350381,
-      "confidence": 0.656332
+      "probability_a": 0.543776,
+      "probability_b": 0.456224,
+      "confidence": 0.484188
     },
     {
       "match_id": "M660",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -378,13 +378,13 @@
         "id": "T073",
         "name": "AIX Super C9"
       },
-      "probability_a": 0.826319,
-      "probability_b": 0.173681,
-      "confidence": 0.756616
+      "probability_a": 0.816768,
+      "probability_b": 0.183232,
+      "confidence": 0.75184
     },
     {
       "match_id": "M661",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -397,13 +397,13 @@
         "id": "T079",
         "name": "UKG GutGuterAmGutesten"
       },
-      "probability_a": 0.573103,
-      "probability_b": 0.426897,
-      "confidence": 0.507289
+      "probability_a": 0.546495,
+      "probability_b": 0.453505,
+      "confidence": 0.470759
     },
     {
       "match_id": "M662",
-      "date": "",
+      "date": "16.12.2026 20:00",
       "season": "Season WiSe26/27",
       "league": "4. Liga",
       "phase": "Regular Season",
@@ -416,9 +416,9 @@
         "id": "T013",
         "name": "UKGrrrS\u00fc\u00dfm\u00e4use"
       },
-      "probability_a": 0.850962,
-      "probability_b": 0.149038,
-      "confidence": 0.750102
+      "probability_a": 0.872884,
+      "probability_b": 0.127116,
+      "confidence": 0.761063
     }
   ]
 }

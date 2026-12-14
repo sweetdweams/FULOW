@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="application-version" content="1.2.16-b" />
     <meta name="engine-version" content="1.1.6.1-stable" />
-    <meta name="dataset-updated" content="2026-12-13" />
+    <meta name="dataset-updated" content="2026-12-14" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script
       src="../js/site-metadata.js"
@@ -83,6 +83,13 @@
         <small>Daten vom: <span id="home-updated">Wird geladen...</span></small>
       </div>
 
+      <aside
+        id="ranking-matchday-note"
+        class="ranking-matchday-note"
+        role="note"
+        hidden
+      ></aside>
+
       <aside id="ranking-notice" class="ranking-notice-box" aria-label="Hinweis zum Performance Ranking">
         <div class="ranking-notice-header">
           <svg
@@ -115,12 +122,9 @@
         <p>
           Die aus dem Modell hervorgehenden Teamstärken über alle Divisionen der
           Uniliga.<br />
-          <strong>Hinweis:</strong> Die "Predicted Crosszone" beschreibt die vom
+          <strong>Info:</strong> Die "Predicted Crosszone" beschreibt die vom
           Modell erwarteten Cutoff zwischen den Ligen (siehe
           <a href="../about/about.html#crosszone">Glossar</a>).
-        </p>
-        <p class="ranking-matchday-note" role="note">
-          <strong>Info zum Rating-Stand:</strong> Da zwei Games der dritten Liga noch nicht gespielt wurden, ist dies noch der Stand nach dem 7. Spieltag.
         </p>
       </section>
 

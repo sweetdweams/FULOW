@@ -1384,7 +1384,15 @@ textarea:focus-visible {
   gap: 0.35rem;
 }
 
-.match-date-input {
+.match-date-inputs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.match-date-input,
+.match-time-input {
   padding: 0.25rem 0.45rem;
   border: 1px solid var(--line);
   border-radius: 6px;

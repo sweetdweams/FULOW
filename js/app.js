@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.15-b */
+/* Webseite version = 1.2.16-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;
@@ -21,7 +21,12 @@ let matchDateLoadPromise = null;
 
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const GERMAN_DATE_RE = /^(\d{2})\.(\d{2})\.(\d{4})$/;
+const TIME_RE = /^([01]\d|2[0-3]):([0-5]\d)$/;
 const MATCH_ID_RE = /^[A-Za-z0-9_-]{1,32}$/;
+
+function isValidTime(value) {
+  return typeof value === 'string' && TIME_RE.test(value.trim());
+}
 
 function normalizeSeasonKey(value) {
   return String(value || '')
@@ -65,6 +70,18 @@ function toIsoDate(value) {
   return '';
 }
 
+function isoWeekKey(isoDate) {
+  if (!isValidIsoDate(isoDate)) return '';
+  const [year, month, day] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(year, month - 1, day));
+  const dayNum = dt.getUTCDay() || 7;
+  dt.setUTCDate(dt.getUTCDate() + 4 - dayNum);
+  const isoYear = dt.getUTCFullYear();
+  const yearStart = new Date(Date.UTC(isoYear, 0, 1));
+  const weekNo = Math.ceil((((dt - yearStart) / 86400000) + 1) / 7);
+  return `${isoYear}-W${String(weekNo).padStart(2, '0')}`;
+}
+
 function formatGermanDate(value) {
   const iso = toIsoDate(value);
   if (iso) {
@@ -95,8 +112,13 @@ async function loadMatchDateOverrides(force = false) {
       for (const doc of payload.documents || []) {
         const matchId = typeof doc.name === 'string' ? doc.name.split('/').pop() : '';
         const dateVal = doc.fields?.date?.stringValue;
+        const timeVal = doc.fields?.time?.stringValue;
         if (MATCH_ID_RE.test(matchId) && isValidIsoDate(dateVal)) {
-          next[matchId] = { date: dateVal, confirmed: true };
+          next[matchId] = {
+            date: dateVal,
+            time: isValidTime(timeVal) ? timeVal.trim() : '',
+            confirmed: true
+          };
         }
       }
       matchDateOverrides = next;
@@ -109,7 +131,7 @@ async function loadMatchDateOverrides(force = false) {
   return matchDateLoadPromise;
 }
 
-async function saveMatchDateOverride(matchId, isoDate) {
+async function saveMatchDateOverride(matchId, isoDate, timeStr = '') {
   if (!isFirebaseConfigured()) {
     throw new Error('Firebase ist noch nicht konfiguriert (js/firebase-config.js).');
   }
@@ -119,24 +141,31 @@ async function saveMatchDateOverride(matchId, isoDate) {
   if (!isValidIsoDate(isoDate)) {
     throw new Error('Bitte ein gültiges Datum wählen.');
   }
+  const normalizedTime = typeof timeStr === 'string' ? timeStr.trim() : '';
+  if (normalizedTime && !isValidTime(normalizedTime)) {
+    throw new Error('Bitte eine gültige Uhrzeit wählen.');
+  }
+
+  const fields = {
+    date: { stringValue: isoDate },
+    updated_at: { stringValue: new Date().toISOString() }
+  };
+  if (normalizedTime) {
+    fields.time = { stringValue: normalizedTime };
+  }
 
   const url = `${firestoreCollectionUrl()}/${encodeURIComponent(matchId)}?key=${encodeURIComponent(FIREBASE_CONFIG.apiKey)}`;
   const response = await fetch(url, {
     method: 'PATCH',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      fields: {
-        date: { stringValue: isoDate },
-        updated_at: { stringValue: new Date().toISOString() }
-      }
-    })
+    body: JSON.stringify({ fields })
   });
   if (!response.ok) {
     throw new Error(`Speichern fehlgeschlagen (HTTP ${response.status}).`);
   }
   matchDateOverrides = {
     ...matchDateOverrides,
-    [matchId]: { date: isoDate, confirmed: true }
+    [matchId]: { date: isoDate, time: normalizedTime, confirmed: true }
   };
   document.dispatchEvent(new CustomEvent('fulow:match-dates-updated', { detail: { matchId } }));
 }
@@ -160,22 +189,47 @@ async function deleteMatchDateOverride(matchId) {
   document.dispatchEvent(new CustomEvent('fulow:match-dates-updated', { detail: { matchId } }));
 }
 
+function extractMatchTime(rawDate) {
+  if (typeof rawDate !== 'string') return { hour: 20, minute: 0, label: '20:00', hasTime: false };
+  const match = rawDate.trim().match(/(?:\s+|T)(\d{1,2}):(\d{2})/);
+  if (!match) return { hour: 20, minute: 0, label: '20:00', hasTime: false };
+  const hour = Number(match[1]);
+  const minute = Number(match[2]);
+  if (!Number.isInteger(hour) || !Number.isInteger(minute) || hour < 0 || hour > 23 || minute < 0 || minute > 59) {
+    return { hour: 20, minute: 0, label: '20:00', hasTime: false };
+  }
+  return {
+    hour,
+    minute,
+    label: `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`,
+    hasTime: true
+  };
+}
+
 function resolveMatchDateInfo(match) {
   const matchId = match?.match_id ? String(match.match_id) : '';
   const override = matchId ? matchDateOverrides[matchId] : null;
+  const rawDate = typeof match?.date === 'string' ? match.date.trim() : '';
+  const rawTime = extractMatchTime(rawDate);
+
   if (override && isValidIsoDate(override.date)) {
+    const time = isValidTime(override.time)
+      ? override.time
+      : (rawTime.hasTime ? rawTime.label : '');
     return {
       isoDate: override.date,
+      time,
       displayDate: formatGermanDate(override.date),
       status: 'confirmed',
       label: 'Bestätigt',
       hasOverride: true
     };
   }
-  const rawDate = typeof match?.date === 'string' ? match.date.trim() : '';
   if (rawDate) {
+    const time = rawTime.hasTime ? rawTime.label : '';
     return {
       isoDate: toIsoDate(rawDate),
+      time,
       displayDate: formatGermanDate(rawDate),
       status: 'general',
       label: 'Standard',
@@ -184,11 +238,71 @@ function resolveMatchDateInfo(match) {
   }
   return {
     isoDate: '',
+    time: '',
     displayDate: 'Kein Datum hinterlegt',
     status: 'none',
     label: '',
     hasOverride: false
   };
+}
+
+const matchStatusMap = new WeakMap();
+let matchStatusTimerStarted = false;
+
+function resolveMatchStartInfo(match, nowMs = Date.now()) {
+  const { isoDate, time } = resolveMatchDateInfo(match);
+  if (!isoDate) {
+    return { state: 'no-date', label: 'Datum ausstehend' };
+  }
+  const [year, month, day] = isoDate.split('-').map(Number);
+  const timeLabel = isValidTime(time) ? time : '20:00';
+  const [hour, minute] = timeLabel.split(':').map(Number);
+  const startMs = new Date(year, month - 1, day, hour, minute, 0, 0).getTime();
+  const endMs = startMs + 2 * 60 * 60 * 1000;
+
+  if (nowMs < startMs) {
+    return { state: 'upcoming', label: `Anstehend · Start um ${timeLabel} Uhr` };
+  }
+  if (nowMs < endMs) {
+    return { state: 'live', label: `Läuft gerade (seit ${timeLabel} Uhr)` };
+  }
+  return { state: 'finished', label: 'Match sollte beendet sein · Ergebnis ausstehend' };
+}
+
+function applyMatchStatusState(el, match, nowMs = Date.now()) {
+  const { state, label } = resolveMatchStartInfo(match, nowMs);
+  el.className = `match-status-indicator is-${state}`;
+  el.setAttribute('title', label);
+  el.setAttribute('aria-label', label);
+}
+
+function refreshMatchStatusIndicators() {
+  const nowMs = Date.now();
+  document.querySelectorAll('.match-status-indicator').forEach(el => {
+    const match = matchStatusMap.get(el);
+    if (match) applyMatchStatusState(el, match, nowMs);
+  });
+}
+
+function ensureMatchStatusListeners() {
+  if (matchStatusTimerStarted) return;
+  matchStatusTimerStarted = true;
+  document.addEventListener('fulow:match-dates-updated', refreshMatchStatusIndicators);
+  window.setInterval(refreshMatchStatusIndicators, 30000);
+}
+
+function matchStatusIndicator(match) {
+  ensureMatchStatusListeners();
+  const indicator = element('span', {
+    className: 'match-status-indicator',
+    attributes: { role: 'status' }
+  }, [
+    element('i', { className: 'match-status-dot', attributes: { 'aria-hidden': 'true' } }),
+    element('i', { className: 'match-status-dot', attributes: { 'aria-hidden': 'true' } })
+  ]);
+  matchStatusMap.set(indicator, match);
+  applyMatchStatusState(indicator, match);
+  return indicator;
 }
 
 function pencilIconSvg() {
@@ -271,6 +385,15 @@ function editableMatchDate(match) {
       }
     });
 
+    const timeInput = element('input', {
+      className: 'match-time-input',
+      attributes: {
+        type: 'time',
+        value: info.time || '20:00',
+        'aria-label': 'Neue Match-Uhrzeit wählen'
+      }
+    });
+
     const saveBtn = element('button', {
       className: 'match-date-action-btn is-primary',
       text: isSaving ? 'Speichert...' : 'Speichern',
@@ -279,8 +402,14 @@ function editableMatchDate(match) {
         click: async () => {
           if (isSaving) return;
           const nextIso = input.value;
+          const nextTime = timeInput.value;
           if (!isValidIsoDate(nextIso)) {
             feedbackMsg = 'Bitte ein gültiges Datum wählen.';
+            renderControl();
+            return;
+          }
+          if (!isValidTime(nextTime)) {
+            feedbackMsg = 'Bitte eine gültige Uhrzeit wählen.';
             renderControl();
             return;
           }
@@ -288,7 +417,7 @@ function editableMatchDate(match) {
           feedbackMsg = '';
           renderControl();
           try {
-            await saveMatchDateOverride(matchId, nextIso);
+            await saveMatchDateOverride(matchId, nextIso, nextTime);
             isEditing = false;
           } catch (error) {
             feedbackMsg = error.message || 'Fehler beim Speichern.';
@@ -343,7 +472,7 @@ function editableMatchDate(match) {
       : null;
 
     const editor = element('div', { className: 'match-date-editor' }, [
-      input,
+      element('div', { className: 'match-date-inputs' }, [input, timeInput]),
       element('div', { className: 'match-date-editor-actions' }, [saveBtn, cancelBtn, resetBtn].filter(Boolean)),
       feedback
     ].filter(Boolean));
@@ -872,7 +1001,10 @@ function heroMatchCard(match) {
     element('div', { className: 'featured-card-top-title', text: 'HERVORGEHOBENES SPIEL' }),
     element('div', { className: 'featured-match-header' }, [
       editableMatchDate(match),
-      element('span', { text: `${match.league || 'Liga'} · Matchday ${match.id || match.matchday || '-'} · ${match.phase || 'Phase'}` })
+      element('span', { className: 'prediction-meta-right' }, [
+        element('span', { text: `${match.league || 'Liga'} · Matchday ${match.id || match.matchday || '-'} · ${match.phase || 'Phase'}` }),
+        matchStatusIndicator(match)
+      ])
     ]),
     element('div', { className: 'featured-match-teams' }, [
       element('div', { className: 'hero-team hero-team-a' }, [
@@ -1693,12 +1825,11 @@ function compareMatchesByRelevance(a, b, teamsById = {}) {
 }
 
 /**
- * Select up to `limit` matches for the home page, ordered by matchday ascending
- * and relevance within each matchday. Later matchdays are only included when
- * earlier matchdays have fewer than `limit` matches combined.
+ * Select up to `limitPerMatchday` matches per matchday for the home page,
+ * ordered by matchday ascending and relevance within each matchday.
  */
-function selectHomeUpcomingMatches(matches, teamsById = {}, limit = 6) {
-  if (!Array.isArray(matches) || !matches.length || limit <= 0) return [];
+function selectHomeUpcomingMatches(matches, teamsById = {}, limitPerMatchday = 6) {
+  if (!Array.isArray(matches) || !matches.length || limitPerMatchday <= 0) return [];
 
   const groups = new Map();
   matches.forEach(match => {
@@ -1711,10 +1842,8 @@ function selectHomeUpcomingMatches(matches, teamsById = {}, limit = 6) {
   const selected = [];
 
   for (const key of sortedKeys) {
-    const remaining = limit - selected.length;
-    if (remaining <= 0) break;
     const ranked = [...groups.get(key)].sort((a, b) => compareMatchesByRelevance(a, b, teamsById));
-    selected.push(...ranked.slice(0, remaining));
+    selected.push(...ranked.slice(0, limitPerMatchday));
   }
 
   return selected;
@@ -1773,7 +1902,8 @@ function card(match) {
       editableMatchDate(match),
       element('span', { className: 'prediction-meta-right' }, [
         element('span', { text: `${match.league || 'Liga'} · ` }),
-        element('span', { className: 'prediction-matchday-tag', text: matchdayStr })
+        element('span', { className: 'prediction-matchday-tag', text: matchdayStr }),
+        matchStatusIndicator(match)
       ])
     ]),
     element('div', { className: 'teams-line-striped' }, [
@@ -1827,7 +1957,7 @@ async function home() {
     if (heroContainer) replaceChildren(heroContainer, [heroMatchCard(heroMatch)]);
   }
 
-  // Upcoming matches (max 6 cards across matchdays, excluding featured hero match)
+  // Upcoming matches (max 6 cards per matchday, excluding featured hero match)
   const homePreds = document.querySelector('#home-predictions');
   if (homePreds) {
     const isHeroMatch = match => Boolean(
@@ -1980,12 +2110,67 @@ async function predictionsPage() {
   render();
 }
 
+function updateRankingMatchdayNotice(predictionsData) {
+  const noteEl = document.getElementById('ranking-matchday-note');
+  if (!noteEl) return;
+
+  const shiftedMatches = (predictionsData?.predictions || []).filter(match => {
+    const matchId = match?.match_id ? String(match.match_id) : '';
+    if (!matchId) return false;
+    const standardIso = toIsoDate(typeof match.date === 'string' ? match.date : '');
+    const overrideIso = matchDateOverrides[matchId]?.date;
+    if (!standardIso || !isValidIsoDate(overrideIso)) return false;
+    return isoWeekKey(overrideIso) > isoWeekKey(standardIso);
+  });
+
+  if (!shiftedMatches.length) {
+    noteEl.hidden = true;
+    replaceChildren(noteEl, []);
+    scheduleDataStampPosition();
+    return;
+  }
+
+  const groups = new Map();
+  shiftedMatches.forEach(match => {
+    const md = match.matchday ? String(match.matchday) : '';
+    const league = match.league ? String(match.league) : '';
+    const key = `${md}|${league}`;
+    const entry = groups.get(key) || { matchday: md, league, count: 0 };
+    entry.count += 1;
+    groups.set(key, entry);
+  });
+
+  const parts = [...groups.values()]
+    .sort((a, b) => (Number(a.matchday) || 0) - (Number(b.matchday) || 0) || a.league.localeCompare(b.league))
+    .map(({ count, matchday, league }) => {
+      const noun = count === 1 ? 'Match' : 'Matches';
+      const verb = count === 1 ? 'wurde' : 'wurden';
+      const mdPart = matchday ? ` von Spieltag ${matchday}` : '';
+      const leaguePart = league ? ` aus der ${league}` : '';
+      return `${count} ${noun}${mdPart}${leaguePart} ${verb} noch nicht gespielt.`;
+    });
+
+  replaceChildren(noteEl, [
+    element('strong', { text: 'Hinweis:' }),
+    document.createTextNode(` ${parts.join(' ')}`)
+  ]);
+  noteEl.hidden = false;
+  scheduleDataStampPosition();
+}
+
 async function teamsPage() {
-  const [data, ratingHistory, performanceHistory] = await Promise.all([
+  const [data, ratingHistory, performanceHistory, predictionsData] = await Promise.all([
     load('teams'),
     load('ratingHistory').catch(() => ({ history: [] })),
-    load('performanceHistory').catch(() => ({ history: [] }))
+    load('performanceHistory').catch(() => ({ history: [] })),
+    load('predictions').catch(() => ({ predictions: [] })),
+    loadMatchDateOverrides()
   ]);
+
+  updateRankingMatchdayNotice(predictionsData);
+  document.addEventListener('fulow:match-dates-updated', () => {
+    updateRankingMatchdayNotice(predictionsData);
+  });
 
   const topMatchday = data.matchday || Math.max(...(data.teams || []).map(t => t.matchday || 0), 0);
 
@@ -3987,10 +4172,16 @@ function positionHomeDataStamp() {
     ? window.innerWidth < 1280 || anchorRect.left <= stampWidth + mainGap + viewportGap
     : anchorRect.left <= stampWidth + mainGap + viewportGap;
 
+  const matchdayNote = page === 'teams' ? document.getElementById('ranking-matchday-note') : null;
   document.body.classList.toggle('data-stamp-below-intro', shouldStackStamp);
   if (shouldStackStamp) {
     stamp.style.removeProperty('--data-stamp-left');
     stamp.style.removeProperty('--data-stamp-top');
+    if (matchdayNote) {
+      matchdayNote.style.removeProperty('--matchday-note-left');
+      matchdayNote.style.removeProperty('--matchday-note-top');
+      matchdayNote.style.removeProperty('--matchday-note-width');
+    }
     if (page !== 'home') {
       if (!dataStampPlaceholders.has(stamp)) {
         const placeholder = document.createComment('data-stamp-position');
@@ -4001,8 +4192,14 @@ function positionHomeDataStamp() {
       const target = (notice && notice.parentNode === anchor.parentNode && notice.nextElementSibling === anchor)
         ? notice
         : anchor;
-      if (stamp.nextElementSibling !== target) {
+      const expectedAfterStamp = (matchdayNote && matchdayNote.parentNode === anchor.parentNode && stamp.nextElementSibling === matchdayNote)
+        ? matchdayNote.nextElementSibling
+        : stamp.nextElementSibling;
+      if (expectedAfterStamp !== target) {
         target.before(stamp);
+      }
+      if (matchdayNote && stamp.nextElementSibling !== matchdayNote) {
+        stamp.after(matchdayNote);
       }
     }
   }
@@ -4013,9 +4210,17 @@ function positionHomeDataStamp() {
       if (placeholder && placeholder.parentNode && stamp.previousSibling !== placeholder) {
         placeholder.after(stamp);
       }
+      if (matchdayNote && stamp.nextElementSibling !== matchdayNote) {
+        stamp.after(matchdayNote);
+      }
     }
     stamp.style.setProperty('--data-stamp-left', `${stampLeft}px`);
     stamp.style.setProperty('--data-stamp-top', `${top}px`);
+    if (matchdayNote) {
+      matchdayNote.style.setProperty('--matchday-note-left', `${stampLeft}px`);
+      matchdayNote.style.setProperty('--matchday-note-top', `${top + stamp.offsetHeight + 12}px`);
+      matchdayNote.style.setProperty('--matchday-note-width', `${stampWidth}px`);
+    }
   }
 }
 
