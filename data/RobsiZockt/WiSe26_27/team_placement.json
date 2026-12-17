@@ -48,6 +48,11 @@
         "matchday": "7",
         "overall_rank": 38,
         "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 38,
+        "league_rank": 10
       }
     ]
   },
@@ -56,9 +61,9 @@
     "abbreviation": "HsGLP",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 46,
+    "current_overall_rank": 44,
     "total_teams": 72,
-    "current_league_rank": 6,
+    "current_league_rank": 5,
     "league_teams": 30,
     "history": [
       {
@@ -95,6 +100,11 @@
         "matchday": "7",
         "overall_rank": 46,
         "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 44,
+        "league_rank": 5
       }
     ]
   },
@@ -147,6 +157,11 @@
         "matchday": "7",
         "overall_rank": 29,
         "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 29,
+        "league_rank": 5
       }
     ]
   },
@@ -155,9 +170,9 @@
     "abbreviation": "TEE",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 53,
+    "current_overall_rank": 52,
     "total_teams": 72,
-    "current_league_rank": 12,
+    "current_league_rank": 11,
     "league_teams": 30,
     "history": [
       {
@@ -194,6 +209,11 @@
         "matchday": "7",
         "overall_rank": 53,
         "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 52,
+        "league_rank": 11
       }
     ]
   },
@@ -202,9 +222,9 @@
     "abbreviation": "PBE",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 42,
+    "current_overall_rank": 40,
     "total_teams": 72,
-    "current_league_rank": 13,
+    "current_league_rank": 12,
     "league_teams": 16,
     "history": [
       {
@@ -241,6 +261,11 @@
         "matchday": "7",
         "overall_rank": 42,
         "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 40,
+        "league_rank": 12
       }
     ]
   },
@@ -288,6 +313,11 @@
         "matchday": "7",
         "overall_rank": 58,
         "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 58,
+        "league_rank": 16
       }
     ]
   },
@@ -296,9 +326,9 @@
     "abbreviation": "IsUEH",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 68,
+    "current_overall_rank": 65,
     "total_teams": 72,
-    "current_league_rank": 26,
+    "current_league_rank": 23,
     "league_teams": 30,
     "history": [
       {
@@ -340,6 +370,11 @@
         "matchday": "7",
         "overall_rank": 68,
         "league_rank": 26
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 65,
+        "league_rank": 23
       }
     ]
   },
@@ -348,9 +383,9 @@
     "abbreviation": "BWD",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 67,
+    "current_overall_rank": 69,
     "total_teams": 72,
-    "current_league_rank": 25,
+    "current_league_rank": 27,
     "league_teams": 30,
     "history": [
       {
@@ -387,6 +422,11 @@
         "matchday": "7",
         "overall_rank": 67,
         "league_rank": 25
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 69,
+        "league_rank": 27
       }
     ]
   },
@@ -434,6 +474,11 @@
         "matchday": "7",
         "overall_rank": 50,
         "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 50,
+        "league_rank": 9
       }
     ]
   },
@@ -442,9 +487,9 @@
     "abbreviation": "ESUGPP",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 45,
+    "current_overall_rank": 46,
     "total_teams": 72,
-    "current_league_rank": 5,
+    "current_league_rank": 6,
     "league_teams": 30,
     "history": [
       {
@@ -481,6 +526,11 @@
         "matchday": "7",
         "overall_rank": 45,
         "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 46,
+        "league_rank": 6
       }
     ]
   },
@@ -528,6 +578,11 @@
         "matchday": "7",
         "overall_rank": 72,
         "league_rank": 30
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 72,
+        "league_rank": 30
       }
     ]
   },
@@ -536,9 +591,9 @@
     "abbreviation": "HN",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 62,
+    "current_overall_rank": 61,
     "total_teams": 72,
-    "current_league_rank": 20,
+    "current_league_rank": 19,
     "league_teams": 30,
     "history": [
       {
@@ -575,6 +630,11 @@
         "matchday": "7",
         "overall_rank": 62,
         "league_rank": 20
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 61,
+        "league_rank": 19
       }
     ]
   },
@@ -622,6 +682,11 @@
         "matchday": "7",
         "overall_rank": 64,
         "league_rank": 22
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 64,
+        "league_rank": 22
       }
     ]
   },
@@ -630,9 +695,9 @@
     "abbreviation": "BeKF\u00d6",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 61,
+    "current_overall_rank": 62,
     "total_teams": 72,
-    "current_league_rank": 19,
+    "current_league_rank": 20,
     "league_teams": 30,
     "history": [
       {
@@ -669,6 +734,11 @@
         "matchday": "7",
         "overall_rank": 61,
         "league_rank": 19
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 62,
+        "league_rank": 20
       }
     ]
   },
@@ -677,9 +747,9 @@
     "abbreviation": "LUNV",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 70,
+    "current_overall_rank": 68,
     "total_teams": 72,
-    "current_league_rank": 28,
+    "current_league_rank": 26,
     "league_teams": 30,
     "history": [
       {
@@ -716,6 +786,11 @@
         "matchday": "7",
         "overall_rank": 70,
         "league_rank": 28
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 68,
+        "league_rank": 26
       }
     ]
   },
@@ -724,9 +799,9 @@
     "abbreviation": "DGS",
     "league": "3. Liga",
     "group": "B",
-    "current_overall_rank": 26,
+    "current_overall_rank": 28,
     "total_teams": 72,
-    "current_league_rank": 3,
+    "current_league_rank": 4,
     "league_teams": 16,
     "history": [
       {
@@ -768,6 +843,11 @@
         "matchday": "7",
         "overall_rank": 26,
         "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 28,
+        "league_rank": 4
       }
     ]
   },
@@ -776,9 +856,9 @@
     "abbreviation": "KITSP",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 59,
+    "current_overall_rank": 60,
     "total_teams": 72,
-    "current_league_rank": 17,
+    "current_league_rank": 18,
     "league_teams": 30,
     "history": [
       {
@@ -815,6 +895,11 @@
         "matchday": "7",
         "overall_rank": 59,
         "league_rank": 17
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 60,
+        "league_rank": 18
       }
     ]
   },
@@ -867,6 +952,11 @@
         "matchday": "7",
         "overall_rank": 54,
         "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 54,
+        "league_rank": 13
       }
     ]
   },
@@ -875,9 +965,9 @@
     "abbreviation": "BUW",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 65,
+    "current_overall_rank": 66,
     "total_teams": 72,
-    "current_league_rank": 23,
+    "current_league_rank": 24,
     "league_teams": 30,
     "history": [
       {
@@ -914,6 +1004,11 @@
         "matchday": "7",
         "overall_rank": 65,
         "league_rank": 23
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 66,
+        "league_rank": 24
       }
     ]
   },
@@ -966,6 +1061,11 @@
         "matchday": "7",
         "overall_rank": 39,
         "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 39,
+        "league_rank": 11
       }
     ]
   },
@@ -974,9 +1074,9 @@
     "abbreviation": "UKGF",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 22,
+    "current_overall_rank": 24,
     "total_teams": 72,
-    "current_league_rank": 12,
+    "current_league_rank": 13,
     "league_teams": 16,
     "history": [
       {
@@ -1013,6 +1113,11 @@
         "matchday": "7",
         "overall_rank": 22,
         "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 24,
+        "league_rank": 13
       }
     ]
   },
@@ -1021,9 +1126,9 @@
     "abbreviation": "HsGLF",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 16,
+    "current_overall_rank": 20,
     "total_teams": 72,
-    "current_league_rank": 6,
+    "current_league_rank": 10,
     "league_teams": 16,
     "history": [
       {
@@ -1065,6 +1170,11 @@
         "matchday": "7",
         "overall_rank": 16,
         "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 20,
+        "league_rank": 10
       }
     ]
   },
@@ -1073,9 +1183,9 @@
     "abbreviation": "BIAS",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 28,
+    "current_overall_rank": 30,
     "total_teams": 72,
-    "current_league_rank": 14,
+    "current_league_rank": 15,
     "league_teams": 16,
     "history": [
       {
@@ -1112,6 +1222,11 @@
         "matchday": "7",
         "overall_rank": 28,
         "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 30,
+        "league_rank": 15
       }
     ]
   },
@@ -1120,7 +1235,7 @@
     "abbreviation": "KITKAT",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 47,
+    "current_overall_rank": 48,
     "total_teams": 72,
     "current_league_rank": 7,
     "league_teams": 30,
@@ -1164,6 +1279,11 @@
         "matchday": "7",
         "overall_rank": 47,
         "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 48,
+        "league_rank": 7
       }
     ]
   },
@@ -1172,9 +1292,9 @@
     "abbreviation": "HSMWM",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 33,
+    "current_overall_rank": 27,
     "total_teams": 72,
-    "current_league_rank": 16,
+    "current_league_rank": 14,
     "league_teams": 16,
     "history": [
       {
@@ -1216,6 +1336,11 @@
         "matchday": "7",
         "overall_rank": 33,
         "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 27,
+        "league_rank": 14
       }
     ]
   },
@@ -1224,7 +1349,7 @@
     "abbreviation": "LESGO",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 34,
+    "current_overall_rank": 33,
     "total_teams": 72,
     "current_league_rank": 8,
     "league_teams": 16,
@@ -1268,6 +1393,11 @@
         "matchday": "7",
         "overall_rank": 34,
         "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 33,
+        "league_rank": 8
       }
     ]
   },
@@ -1276,7 +1406,7 @@
     "abbreviation": "HG",
     "league": "3. Liga",
     "group": "B",
-    "current_overall_rank": 55,
+    "current_overall_rank": 57,
     "total_teams": 72,
     "current_league_rank": 16,
     "league_teams": 16,
@@ -1315,6 +1445,11 @@
         "matchday": "7",
         "overall_rank": 55,
         "league_rank": 16
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 57,
+        "league_rank": 16
       }
     ]
   },
@@ -1323,9 +1458,9 @@
     "abbreviation": "MOGO",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 20,
+    "current_overall_rank": 21,
     "total_teams": 72,
-    "current_league_rank": 10,
+    "current_league_rank": 11,
     "league_teams": 16,
     "history": [
       {
@@ -1367,6 +1502,11 @@
         "matchday": "7",
         "overall_rank": 20,
         "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 21,
+        "league_rank": 11
       }
     ]
   },
@@ -1375,9 +1515,9 @@
     "abbreviation": "ESUGLF",
     "league": "3. Liga",
     "group": "B",
-    "current_overall_rank": 44,
+    "current_overall_rank": 47,
     "total_teams": 72,
-    "current_league_rank": 14,
+    "current_league_rank": 15,
     "league_teams": 16,
     "history": [
       {
@@ -1414,6 +1554,11 @@
         "matchday": "7",
         "overall_rank": 44,
         "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 47,
+        "league_rank": 15
       }
     ]
   },
@@ -1422,7 +1567,7 @@
     "abbreviation": "RUBGA",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 30,
+    "current_overall_rank": 31,
     "total_teams": 72,
     "current_league_rank": 6,
     "league_teams": 16,
@@ -1461,6 +1606,11 @@
         "matchday": "7",
         "overall_rank": 30,
         "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 31,
+        "league_rank": 6
       }
     ]
   },
@@ -1469,9 +1619,9 @@
     "abbreviation": "AIXAH",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 35,
+    "current_overall_rank": 32,
     "total_teams": 72,
-    "current_league_rank": 9,
+    "current_league_rank": 7,
     "league_teams": 16,
     "history": [
       {
@@ -1513,6 +1663,11 @@
         "matchday": "7",
         "overall_rank": 35,
         "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 32,
+        "league_rank": 7
       }
     ]
   },
@@ -1521,9 +1676,9 @@
     "abbreviation": "THM",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 36,
+    "current_overall_rank": 37,
     "total_teams": 72,
-    "current_league_rank": 1,
+    "current_league_rank": 2,
     "league_teams": 30,
     "history": [
       {
@@ -1560,6 +1715,11 @@
         "matchday": "7",
         "overall_rank": 36,
         "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 37,
+        "league_rank": 2
       }
     ]
   },
@@ -1568,7 +1728,7 @@
     "abbreviation": "RUBG",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 9,
+    "current_overall_rank": 8,
     "total_teams": 72,
     "current_league_rank": 1,
     "league_teams": 16,
@@ -1606,6 +1766,11 @@
       {
         "matchday": "7",
         "overall_rank": 9,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 8,
         "league_rank": 1
       }
     ]
@@ -1659,6 +1824,11 @@
         "matchday": "7",
         "overall_rank": 10,
         "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 10,
+        "league_rank": 9
       }
     ]
   },
@@ -1667,9 +1837,9 @@
     "abbreviation": "LU",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 13,
+    "current_overall_rank": 12,
     "total_teams": 72,
-    "current_league_rank": 3,
+    "current_league_rank": 2,
     "league_teams": 16,
     "history": [
       {
@@ -1706,6 +1876,11 @@
         "matchday": "7",
         "overall_rank": 13,
         "league_rank": 3
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 12,
+        "league_rank": 2
       }
     ]
   },
@@ -1714,9 +1889,9 @@
     "abbreviation": "KITWL",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 21,
+    "current_overall_rank": 18,
     "total_teams": 72,
-    "current_league_rank": 11,
+    "current_league_rank": 8,
     "league_teams": 16,
     "history": [
       {
@@ -1753,6 +1928,11 @@
         "matchday": "7",
         "overall_rank": 21,
         "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 18,
+        "league_rank": 8
       }
     ]
   },
@@ -1761,9 +1941,9 @@
     "abbreviation": "DGC",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 27,
+    "current_overall_rank": 25,
     "total_teams": 72,
-    "current_league_rank": 4,
+    "current_league_rank": 2,
     "league_teams": 16,
     "history": [
       {
@@ -1800,6 +1980,11 @@
         "matchday": "7",
         "overall_rank": 27,
         "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 25,
+        "league_rank": 2
       }
     ]
   },
@@ -1808,9 +1993,9 @@
     "abbreviation": "LESCC",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 14,
+    "current_overall_rank": 15,
     "total_teams": 72,
-    "current_league_rank": 4,
+    "current_league_rank": 5,
     "league_teams": 16,
     "history": [
       {
@@ -1852,6 +2037,11 @@
         "matchday": "7",
         "overall_rank": 14,
         "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 15,
+        "league_rank": 5
       }
     ]
   },
@@ -1860,7 +2050,7 @@
     "abbreviation": "HSKC",
     "league": "1. Liga",
     "group": "N",
-    "current_overall_rank": 12,
+    "current_overall_rank": 11,
     "total_teams": 72,
     "current_league_rank": 10,
     "league_teams": 10,
@@ -1904,6 +2094,11 @@
         "matchday": "7",
         "overall_rank": 12,
         "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 11,
+        "league_rank": 10
       }
     ]
   },
@@ -1912,9 +2107,9 @@
     "abbreviation": "DGA",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 15,
+    "current_overall_rank": 13,
     "total_teams": 72,
-    "current_league_rank": 5,
+    "current_league_rank": 3,
     "league_teams": 16,
     "history": [
       {
@@ -1951,6 +2146,11 @@
         "matchday": "7",
         "overall_rank": 15,
         "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 13,
+        "league_rank": 3
       }
     ]
   },
@@ -1959,9 +2159,9 @@
     "abbreviation": "BeKFL",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 31,
+    "current_overall_rank": 35,
     "total_teams": 72,
-    "current_league_rank": 15,
+    "current_league_rank": 16,
     "league_teams": 16,
     "history": [
       {
@@ -1998,6 +2198,11 @@
         "matchday": "7",
         "overall_rank": 31,
         "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 35,
+        "league_rank": 16
       }
     ]
   },
@@ -2006,9 +2211,9 @@
     "abbreviation": "UDS",
     "league": "3. Liga",
     "group": "B",
-    "current_overall_rank": 32,
+    "current_overall_rank": 34,
     "total_teams": 72,
-    "current_league_rank": 7,
+    "current_league_rank": 9,
     "league_teams": 16,
     "history": [
       {
@@ -2045,6 +2250,11 @@
         "matchday": "7",
         "overall_rank": 32,
         "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 34,
+        "league_rank": 9
       }
     ]
   },
@@ -2092,59 +2302,17 @@
         "matchday": "7",
         "overall_rank": 19,
         "league_rank": 9
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 19,
+        "league_rank": 9
       }
     ]
   },
   "2585108322625959935": {
     "team_name": "Hamburger Delfine",
     "abbreviation": "HD",
-    "league": "1. Liga",
-    "group": "N",
-    "current_overall_rank": 1,
-    "total_teams": 72,
-    "current_league_rank": 1,
-    "league_teams": 10,
-    "history": [
-      {
-        "matchday": "1",
-        "overall_rank": 2,
-        "league_rank": 2
-      },
-      {
-        "matchday": "2",
-        "overall_rank": 1,
-        "league_rank": 1
-      },
-      {
-        "matchday": "3",
-        "overall_rank": 1,
-        "league_rank": 1
-      },
-      {
-        "matchday": "4",
-        "overall_rank": 1,
-        "league_rank": 1
-      },
-      {
-        "matchday": "5",
-        "overall_rank": 1,
-        "league_rank": 1
-      },
-      {
-        "matchday": "6",
-        "overall_rank": 1,
-        "league_rank": 1
-      },
-      {
-        "matchday": "7",
-        "overall_rank": 1,
-        "league_rank": 1
-      }
-    ]
-  },
-  "2590308275345852415": {
-    "team_name": "DG Infinite",
-    "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
     "current_overall_rank": 2,
@@ -2154,6 +2322,58 @@
     "history": [
       {
         "matchday": "1",
+        "overall_rank": 2,
+        "league_rank": 2
+      },
+      {
+        "matchday": "2",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "3",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "4",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "5",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "6",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "7",
+        "overall_rank": 1,
+        "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 2,
+        "league_rank": 2
+      }
+    ]
+  },
+  "2590308275345852415": {
+    "team_name": "DG Infinite",
+    "abbreviation": "DGI",
+    "league": "1. Liga",
+    "group": "N",
+    "current_overall_rank": 1,
+    "total_teams": 72,
+    "current_league_rank": 1,
+    "league_teams": 10,
+    "history": [
+      {
+        "matchday": "1",
         "overall_rank": 1,
         "league_rank": 1
       },
@@ -2186,6 +2406,11 @@
         "matchday": "7",
         "overall_rank": 2,
         "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 1,
+        "league_rank": 1
       }
     ]
   },
@@ -2194,7 +2419,7 @@
     "abbreviation": "T\u00dcW",
     "league": "1. Liga",
     "group": "N",
-    "current_overall_rank": 8,
+    "current_overall_rank": 9,
     "total_teams": 72,
     "current_league_rank": 8,
     "league_teams": 10,
@@ -2232,6 +2457,11 @@
       {
         "matchday": "7",
         "overall_rank": 8,
+        "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 9,
         "league_rank": 8
       }
     ]
@@ -2280,6 +2510,11 @@
         "matchday": "7",
         "overall_rank": 5,
         "league_rank": 5
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 5,
+        "league_rank": 5
       }
     ]
   },
@@ -2288,9 +2523,9 @@
     "abbreviation": "404",
     "league": "1. Liga",
     "group": "N",
-    "current_overall_rank": 7,
+    "current_overall_rank": 6,
     "total_teams": 72,
-    "current_league_rank": 7,
+    "current_league_rank": 6,
     "league_teams": 10,
     "history": [
       {
@@ -2327,6 +2562,11 @@
         "matchday": "7",
         "overall_rank": 7,
         "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 6,
+        "league_rank": 6
       }
     ]
   },
@@ -2335,9 +2575,9 @@
     "abbreviation": "HGI",
     "league": "1. Liga",
     "group": "N",
-    "current_overall_rank": 6,
+    "current_overall_rank": 7,
     "total_teams": 72,
-    "current_league_rank": 6,
+    "current_league_rank": 7,
     "league_teams": 10,
     "history": [
       {
@@ -2374,6 +2614,11 @@
         "matchday": "7",
         "overall_rank": 6,
         "league_rank": 6
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 7,
+        "league_rank": 7
       }
     ]
   },
@@ -2419,6 +2664,11 @@
       },
       {
         "matchday": "7",
+        "overall_rank": 3,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
         "overall_rank": 3,
         "league_rank": 3
       }
@@ -2468,6 +2718,11 @@
         "matchday": "7",
         "overall_rank": 4,
         "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 4,
+        "league_rank": 4
       }
     ]
   },
@@ -2476,9 +2731,9 @@
     "abbreviation": "DAP",
     "league": "2. Liga",
     "group": "B",
-    "current_overall_rank": 11,
+    "current_overall_rank": 14,
     "total_teams": 72,
-    "current_league_rank": 2,
+    "current_league_rank": 4,
     "league_teams": 16,
     "history": [
       {
@@ -2520,6 +2775,11 @@
         "matchday": "7",
         "overall_rank": 11,
         "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 14,
+        "league_rank": 4
       }
     ]
   },
@@ -2528,9 +2788,9 @@
     "abbreviation": "clUEH",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 24,
+    "current_overall_rank": 23,
     "total_teams": 72,
-    "current_league_rank": 13,
+    "current_league_rank": 12,
     "league_teams": 16,
     "history": [
       {
@@ -2572,6 +2832,11 @@
         "matchday": "7",
         "overall_rank": 24,
         "league_rank": 13
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 23,
+        "league_rank": 12
       }
     ]
   },
@@ -2580,7 +2845,7 @@
     "abbreviation": "ECFS",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 23,
+    "current_overall_rank": 22,
     "total_teams": 72,
     "current_league_rank": 1,
     "league_teams": 16,
@@ -2624,6 +2889,11 @@
         "matchday": "7",
         "overall_rank": 23,
         "league_rank": 1
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 22,
+        "league_rank": 1
       }
     ]
   },
@@ -2632,9 +2902,9 @@
     "abbreviation": "RUBGN\u00d6",
     "league": "2. Liga",
     "group": "A",
-    "current_overall_rank": 18,
+    "current_overall_rank": 16,
     "total_teams": 72,
-    "current_league_rank": 8,
+    "current_league_rank": 6,
     "league_teams": 16,
     "history": [
       {
@@ -2676,6 +2946,11 @@
         "matchday": "7",
         "overall_rank": 18,
         "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 16,
+        "league_rank": 6
       }
     ]
   },
@@ -2728,6 +3003,11 @@
         "matchday": "7",
         "overall_rank": 17,
         "league_rank": 7
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 17,
+        "league_rank": 7
       }
     ]
   },
@@ -2736,9 +3016,9 @@
     "abbreviation": "DAMD",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 49,
+    "current_overall_rank": 45,
     "total_teams": 72,
-    "current_league_rank": 15,
+    "current_league_rank": 14,
     "league_teams": 16,
     "history": [
       {
@@ -2780,6 +3060,11 @@
         "matchday": "7",
         "overall_rank": 49,
         "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 45,
+        "league_rank": 14
       }
     ]
   },
@@ -2788,9 +3073,9 @@
     "abbreviation": "MsM",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 48,
+    "current_overall_rank": 51,
     "total_teams": 72,
-    "current_league_rank": 8,
+    "current_league_rank": 10,
     "league_teams": 30,
     "history": [
       {
@@ -2832,6 +3117,11 @@
         "matchday": "7",
         "overall_rank": 48,
         "league_rank": 8
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 51,
+        "league_rank": 10
       }
     ]
   },
@@ -2884,6 +3174,11 @@
         "matchday": "7",
         "overall_rank": 71,
         "league_rank": 29
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 71,
+        "league_rank": 29
       }
     ]
   },
@@ -2892,9 +3187,9 @@
     "abbreviation": "T\u00dcV",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 37,
+    "current_overall_rank": 36,
     "total_teams": 72,
-    "current_league_rank": 2,
+    "current_league_rank": 1,
     "league_teams": 30,
     "history": [
       {
@@ -2936,6 +3231,11 @@
         "matchday": "7",
         "overall_rank": 37,
         "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 36,
+        "league_rank": 1
       }
     ]
   },
@@ -2944,9 +3244,9 @@
     "abbreviation": "DAWP",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 52,
+    "current_overall_rank": 53,
     "total_teams": 72,
-    "current_league_rank": 11,
+    "current_league_rank": 12,
     "league_teams": 30,
     "history": [
       {
@@ -2988,6 +3288,11 @@
         "matchday": "7",
         "overall_rank": 52,
         "league_rank": 11
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 53,
+        "league_rank": 12
       }
     ]
   },
@@ -2996,9 +3301,9 @@
     "abbreviation": "UKGR",
     "league": "3. Liga",
     "group": "B",
-    "current_overall_rank": 25,
+    "current_overall_rank": 26,
     "total_teams": 72,
-    "current_league_rank": 2,
+    "current_league_rank": 3,
     "league_teams": 16,
     "history": [
       {
@@ -3040,6 +3345,11 @@
         "matchday": "7",
         "overall_rank": 25,
         "league_rank": 2
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 26,
+        "league_rank": 3
       }
     ]
   },
@@ -3048,9 +3358,9 @@
     "abbreviation": "LUNA",
     "league": "3. Liga",
     "group": "A",
-    "current_overall_rank": 40,
+    "current_overall_rank": 42,
     "total_teams": 72,
-    "current_league_rank": 12,
+    "current_league_rank": 13,
     "league_teams": 16,
     "history": [
       {
@@ -3087,6 +3397,11 @@
         "matchday": "7",
         "overall_rank": 40,
         "league_rank": 12
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 42,
+        "league_rank": 13
       }
     ]
   },
@@ -3095,9 +3410,9 @@
     "abbreviation": "KITRR",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 60,
+    "current_overall_rank": 59,
     "total_teams": 72,
-    "current_league_rank": 18,
+    "current_league_rank": 17,
     "league_teams": 30,
     "history": [
       {
@@ -3134,6 +3449,11 @@
         "matchday": "7",
         "overall_rank": 60,
         "league_rank": 18
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 59,
+        "league_rank": 17
       }
     ]
   },
@@ -3142,9 +3462,9 @@
     "abbreviation": "UKGGGG",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 69,
+    "current_overall_rank": 70,
     "total_teams": 72,
-    "current_league_rank": 27,
+    "current_league_rank": 28,
     "league_teams": 30,
     "history": [
       {
@@ -3181,6 +3501,11 @@
         "matchday": "7",
         "overall_rank": 69,
         "league_rank": 27
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 70,
+        "league_rank": 28
       }
     ]
   },
@@ -3189,9 +3514,9 @@
     "abbreviation": "DAM",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 66,
+    "current_overall_rank": 67,
     "total_teams": 72,
-    "current_league_rank": 24,
+    "current_league_rank": 25,
     "league_teams": 30,
     "history": [
       {
@@ -3228,6 +3553,11 @@
         "matchday": "7",
         "overall_rank": 66,
         "league_rank": 24
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 67,
+        "league_rank": 25
       }
     ]
   },
@@ -3273,6 +3603,11 @@
       },
       {
         "matchday": "7",
+        "overall_rank": 41,
+        "league_rank": 3
+      },
+      {
+        "matchday": "8",
         "overall_rank": 41,
         "league_rank": 3
       }
@@ -3322,6 +3657,11 @@
         "matchday": "7",
         "overall_rank": 63,
         "league_rank": 21
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 63,
+        "league_rank": 21
       }
     ]
   },
@@ -3369,6 +3709,11 @@
         "matchday": "7",
         "overall_rank": 43,
         "league_rank": 4
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 43,
+        "league_rank": 4
       }
     ]
   },
@@ -3377,9 +3722,9 @@
     "abbreviation": "UKGKP",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 57,
+    "current_overall_rank": 55,
     "total_teams": 72,
-    "current_league_rank": 15,
+    "current_league_rank": 14,
     "league_teams": 30,
     "history": [
       {
@@ -3416,6 +3761,11 @@
         "matchday": "7",
         "overall_rank": 57,
         "league_rank": 15
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 55,
+        "league_rank": 14
       }
     ]
   },
@@ -3424,9 +3774,9 @@
     "abbreviation": "OVGU",
     "league": "4. Liga",
     "group": "N",
-    "current_overall_rank": 51,
+    "current_overall_rank": 49,
     "total_teams": 72,
-    "current_league_rank": 10,
+    "current_league_rank": 8,
     "league_teams": 30,
     "history": [
       {
@@ -3463,6 +3813,11 @@
         "matchday": "7",
         "overall_rank": 51,
         "league_rank": 10
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 49,
+        "league_rank": 8
       }
     ]
   },
@@ -3473,7 +3828,7 @@
     "group": "N",
     "current_overall_rank": 56,
     "total_teams": 72,
-    "current_league_rank": 14,
+    "current_league_rank": 15,
     "league_teams": 30,
     "history": [
       {
@@ -3510,6 +3865,11 @@
         "matchday": "7",
         "overall_rank": 56,
         "league_rank": 14
+      },
+      {
+        "matchday": "8",
+        "overall_rank": 56,
+        "league_rank": 15
       }
     ]
   }

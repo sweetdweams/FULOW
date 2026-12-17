@@ -4,13 +4,13 @@
     "abbreviation": "BMAK",
     "league": "3. Liga",
     "group": "B",
-    "actual_wins": 4,
-    "expected_wins": 4.4346,
-    "wins_over_expected": -0.4346,
+    "actual_wins": 6,
+    "expected_wins": 5.5775,
+    "wins_over_expected": 0.4225,
     "upset_wins": 2,
     "upset_losses": 2,
     "favorite_record": {
-      "wins": 2,
+      "wins": 4,
       "losses": 2
     },
     "underdog_record": {
@@ -60,17 +60,17 @@
     "abbreviation": "HSKS",
     "league": "3. Liga",
     "group": "B",
-    "actual_wins": 8,
-    "expected_wins": 5.3553,
-    "wins_over_expected": 2.6447,
-    "upset_wins": 3,
+    "actual_wins": 10,
+    "expected_wins": 6.3056,
+    "wins_over_expected": 3.6944,
+    "upset_wins": 5,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 5,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 3,
+      "wins": 5,
       "losses": 1
     },
     "biggest_upset_win": {
@@ -88,33 +88,41 @@
     "abbreviation": "TEE",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 4,
-    "expected_wins": 4.2435,
-    "wins_over_expected": -0.2435,
-    "upset_wins": 0,
+    "actual_wins": 5,
+    "expected_wins": 4.4863,
+    "wins_over_expected": 0.5137,
+    "upset_wins": 1,
     "upset_losses": 2,
     "favorite_record": {
       "wins": 4,
       "losses": 2
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 1,
       "losses": 1
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "M636",
+      "matchday": "8",
+      "date": "09.12.2026 22:36",
+      "opponent_toornament_id": "2590366953442781183",
+      "opponent_name": "OSGG Pink DinOS",
+      "win_probability": 0.242836,
+      "score": "3:0"
+    }
   },
   "2590309754596816895": {
     "team_name": "PBE Mondhasen",
     "abbreviation": "PBE",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 2,
-    "expected_wins": 2.7663,
-    "wins_over_expected": -0.7663,
+    "actual_wins": 4,
+    "expected_wins": 3.8282,
+    "wins_over_expected": 0.1718,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 0,
+      "wins": 2,
       "losses": 1
     },
     "underdog_record": {
@@ -136,13 +144,13 @@
     "abbreviation": "DGL",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 2,
-    "expected_wins": 2.4448,
-    "wins_over_expected": -0.4448,
+    "actual_wins": 3,
+    "expected_wins": 3.0784,
+    "wins_over_expected": -0.0784,
     "upset_wins": 0,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 2,
+      "wins": 3,
       "losses": 1
     },
     "underdog_record": {
@@ -156,20 +164,28 @@
     "abbreviation": "IsUEH",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 1,
-    "expected_wins": 3.098,
-    "wins_over_expected": -2.098,
-    "upset_wins": 0,
+    "actual_wins": 2,
+    "expected_wins": 3.5957,
+    "wins_over_expected": -1.5957,
+    "upset_wins": 1,
     "upset_losses": 2,
     "favorite_record": {
       "wins": 1,
       "losses": 2
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 1,
       "losses": 5
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "M645",
+      "matchday": "8",
+      "date": "09.12.2026 22:28",
+      "opponent_toornament_id": "2590397889941094399",
+      "opponent_name": "UKG GutGuterAmGutesten",
+      "win_probability": 0.497689,
+      "score": "3:0"
+    }
   },
   "2590376793699227647": {
     "team_name": "Bremer Wasch Dienst",
@@ -177,8 +193,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 3.6985,
-    "wins_over_expected": -1.6985,
+    "expected_wins": 4.065,
+    "wins_over_expected": -2.065,
     "upset_wins": 0,
     "upset_losses": 3,
     "favorite_record": {
@@ -187,7 +203,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 1
+      "losses": 2
     },
     "biggest_upset_win": null
   },
@@ -196,13 +212,13 @@
     "abbreviation": "KITB",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 4,
-    "expected_wins": 3.3298,
-    "wins_over_expected": 0.6702,
+    "actual_wins": 5,
+    "expected_wins": 3.8394,
+    "wins_over_expected": 1.1606,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 2,
+      "wins": 3,
       "losses": 1
     },
     "underdog_record": {
@@ -273,8 +289,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 3,
-    "expected_wins": 2.9276,
-    "wins_over_expected": 0.0724,
+    "expected_wins": 3.1464,
+    "wins_over_expected": -0.1464,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
@@ -283,7 +299,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 2
+      "losses": 3
     },
     "biggest_upset_win": {
       "match_id": "M585",
@@ -301,8 +317,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 2.2377,
-    "wins_over_expected": -0.2377,
+    "expected_wins": 2.6578,
+    "wins_over_expected": -0.6578,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
@@ -311,7 +327,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 4
+      "losses": 5
     },
     "biggest_upset_win": {
       "match_id": "M629",
@@ -329,13 +345,13 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 2.7817,
-    "wins_over_expected": -0.7817,
+    "expected_wins": 3.4733,
+    "wins_over_expected": -1.4733,
     "upset_wins": 1,
-    "upset_losses": 2,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 1,
-      "losses": 2
+      "losses": 3
     },
     "underdog_record": {
       "wins": 1,
@@ -356,13 +372,13 @@
     "abbreviation": "LUNV",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 2,
-    "expected_wins": 1.967,
-    "wins_over_expected": 0.033,
+    "actual_wins": 3,
+    "expected_wins": 2.6933,
+    "wins_over_expected": 0.3067,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
-      "wins": 0,
+      "wins": 1,
       "losses": 0
     },
     "underdog_record": {
@@ -385,13 +401,13 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 8,
-    "expected_wins": 5.2559,
-    "wins_over_expected": 2.7441,
+    "expected_wins": 6.6116,
+    "wins_over_expected": 1.3884,
     "upset_wins": 2,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 6,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 2,
@@ -412,13 +428,13 @@
     "abbreviation": "KITSP",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 3,
-    "expected_wins": 3.0041,
-    "wins_over_expected": -0.0041,
+    "actual_wins": 4,
+    "expected_wins": 3.584,
+    "wins_over_expected": 0.416,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
-      "wins": 1,
+      "wins": 2,
       "losses": 0
     },
     "underdog_record": {
@@ -441,8 +457,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 4,
-    "expected_wins": 3.1963,
-    "wins_over_expected": 0.8037,
+    "expected_wins": 3.6867,
+    "wins_over_expected": 0.3133,
     "upset_wins": 4,
     "upset_losses": 3,
     "favorite_record": {
@@ -451,7 +467,7 @@
     },
     "underdog_record": {
       "wins": 4,
-      "losses": 2
+      "losses": 3
     },
     "biggest_upset_win": {
       "match_id": "M541",
@@ -469,8 +485,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 0.9697,
-    "wins_over_expected": 1.0303,
+    "expected_wins": 1.1985,
+    "wins_over_expected": 0.8015,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
@@ -479,7 +495,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 2
+      "losses": 3
     },
     "biggest_upset_win": {
       "match_id": "M538",
@@ -497,17 +513,17 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 4,
-    "expected_wins": 5.3491,
-    "wins_over_expected": -1.3491,
+    "expected_wins": 6.3263,
+    "wins_over_expected": -2.3263,
     "upset_wins": 0,
-    "upset_losses": 3,
+    "upset_losses": 4,
     "favorite_record": {
       "wins": 4,
-      "losses": 3
+      "losses": 4
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 3
+      "losses": 4
     },
     "biggest_upset_win": null
   },
@@ -517,13 +533,13 @@
     "league": "2. Liga",
     "group": "A",
     "actual_wins": 3,
-    "expected_wins": 2.4794,
-    "wins_over_expected": 0.5206,
+    "expected_wins": 4.0883,
+    "wins_over_expected": -1.0883,
     "upset_wins": 2,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 1,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 2,
@@ -545,8 +561,8 @@
     "league": "2. Liga",
     "group": "B",
     "actual_wins": 4,
-    "expected_wins": 3.4821,
-    "wins_over_expected": 0.5179,
+    "expected_wins": 4.2469,
+    "wins_over_expected": -0.2469,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
@@ -555,7 +571,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 2
+      "losses": 4
     },
     "biggest_upset_win": {
       "match_id": "M451",
@@ -573,8 +589,8 @@
     "league": "2. Liga",
     "group": "B",
     "actual_wins": 1,
-    "expected_wins": 1.8287,
-    "wins_over_expected": -0.8287,
+    "expected_wins": 2.6047,
+    "wins_over_expected": -1.6047,
     "upset_wins": 0,
     "upset_losses": 0,
     "favorite_record": {
@@ -583,7 +599,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 5
+      "losses": 7
     },
     "biggest_upset_win": null
   },
@@ -620,17 +636,17 @@
     "abbreviation": "HSMWM",
     "league": "2. Liga",
     "group": "B",
-    "actual_wins": 2,
-    "expected_wins": 2.0091,
-    "wins_over_expected": -0.0091,
-    "upset_wins": 2,
+    "actual_wins": 4,
+    "expected_wins": 2.4003,
+    "wins_over_expected": 1.5997,
+    "upset_wins": 4,
     "upset_losses": 0,
     "favorite_record": {
       "wins": 0,
       "losses": 0
     },
     "underdog_record": {
-      "wins": 2,
+      "wins": 4,
       "losses": 6
     },
     "biggest_upset_win": {
@@ -648,17 +664,17 @@
     "abbreviation": "LESGO",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 5,
-    "expected_wins": 4.1956,
-    "wins_over_expected": 0.8044,
-    "upset_wins": 3,
+    "actual_wins": 7,
+    "expected_wins": 4.9409,
+    "wins_over_expected": 2.0591,
+    "upset_wins": 5,
     "upset_losses": 2,
     "favorite_record": {
       "wins": 2,
       "losses": 2
     },
     "underdog_record": {
-      "wins": 3,
+      "wins": 5,
       "losses": 3
     },
     "biggest_upset_win": {
@@ -677,13 +693,13 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 0,
-    "expected_wins": 1.701,
-    "wins_over_expected": -1.701,
+    "expected_wins": 2.2329,
+    "wins_over_expected": -2.2329,
     "upset_wins": 0,
-    "upset_losses": 0,
+    "upset_losses": 1,
     "favorite_record": {
       "wins": 0,
-      "losses": 0
+      "losses": 1
     },
     "underdog_record": {
       "wins": 0,
@@ -697,13 +713,13 @@
     "league": "2. Liga",
     "group": "A",
     "actual_wins": 3,
-    "expected_wins": 3.4532,
-    "wins_over_expected": -0.4532,
+    "expected_wins": 4.5011,
+    "wins_over_expected": -1.5011,
     "upset_wins": 2,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 1,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 2,
@@ -725,8 +741,8 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 1,
-    "expected_wins": 2.2752,
-    "wins_over_expected": -1.2752,
+    "expected_wins": 3.2134,
+    "wins_over_expected": -2.2134,
     "upset_wins": 0,
     "upset_losses": 0,
     "favorite_record": {
@@ -735,7 +751,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 6
+      "losses": 8
     },
     "biggest_upset_win": null
   },
@@ -745,13 +761,13 @@
     "league": "3. Liga",
     "group": "A",
     "actual_wins": 4,
-    "expected_wins": 4.3166,
-    "wins_over_expected": -0.3166,
+    "expected_wins": 5.3662,
+    "wins_over_expected": -1.3662,
     "upset_wins": 0,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 4,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 0,
@@ -764,17 +780,17 @@
     "abbreviation": "AIXAH",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 5,
-    "expected_wins": 3.5318,
-    "wins_over_expected": 1.4682,
-    "upset_wins": 3,
+    "actual_wins": 7,
+    "expected_wins": 4.5545,
+    "wins_over_expected": 2.4455,
+    "upset_wins": 4,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 2,
+      "wins": 3,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 3,
+      "wins": 4,
       "losses": 2
     },
     "biggest_upset_win": {
@@ -792,13 +808,13 @@
     "abbreviation": "THM",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 6,
-    "expected_wins": 3.7279,
-    "wins_over_expected": 2.2721,
+    "actual_wins": 7,
+    "expected_wins": 4.5691,
+    "wins_over_expected": 2.4309,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 4,
+      "wins": 5,
       "losses": 1
     },
     "underdog_record": {
@@ -820,13 +836,13 @@
     "abbreviation": "RUBG",
     "league": "2. Liga",
     "group": "B",
-    "actual_wins": 7,
-    "expected_wins": 5.6338,
-    "wins_over_expected": 1.3662,
+    "actual_wins": 9,
+    "expected_wins": 6.9424,
+    "wins_over_expected": 2.0576,
     "upset_wins": 0,
     "upset_losses": 0,
     "favorite_record": {
-      "wins": 7,
+      "wins": 9,
       "losses": 0
     },
     "underdog_record": {
@@ -841,8 +857,8 @@
     "league": "1. Liga",
     "group": "N",
     "actual_wins": 5,
-    "expected_wins": 3.5765,
-    "wins_over_expected": 1.4235,
+    "expected_wins": 3.6884,
+    "wins_over_expected": 1.3116,
     "upset_wins": 3,
     "upset_losses": 0,
     "favorite_record": {
@@ -851,7 +867,7 @@
     },
     "underdog_record": {
       "wins": 3,
-      "losses": 6
+      "losses": 7
     },
     "biggest_upset_win": {
       "match_id": "M379",
@@ -869,8 +885,8 @@
     "league": "2. Liga",
     "group": "A",
     "actual_wins": 6,
-    "expected_wins": 4.9074,
-    "wins_over_expected": 1.0926,
+    "expected_wins": 5.5987,
+    "wins_over_expected": 0.4013,
     "upset_wins": 0,
     "upset_losses": 1,
     "favorite_record": {
@@ -879,7 +895,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 0
+      "losses": 2
     },
     "biggest_upset_win": null
   },
@@ -888,47 +904,55 @@
     "abbreviation": "KITWL",
     "league": "2. Liga",
     "group": "B",
-    "actual_wins": 2,
-    "expected_wins": 3.0005,
-    "wins_over_expected": -1.0005,
-    "upset_wins": 0,
+    "actual_wins": 4,
+    "expected_wins": 3.9526,
+    "wins_over_expected": 0.0474,
+    "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 2,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 2,
       "losses": 3
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "ROW_683",
+      "matchday": "8",
+      "date": "09.12.2026 20:00",
+      "opponent_toornament_id": "2586483836587278335",
+      "opponent_name": "Mogontiacum",
+      "win_probability": 0.461401,
+      "score": "3:0"
+    }
   },
   "2590293821056663551": {
     "team_name": "DG Chronos",
     "abbreviation": "DGC",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 5,
-    "expected_wins": 4.2067,
-    "wins_over_expected": 0.7933,
-    "upset_wins": 1,
+    "actual_wins": 7,
+    "expected_wins": 4.8511,
+    "wins_over_expected": 2.1489,
+    "upset_wins": 3,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 4,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 1,
+      "wins": 3,
       "losses": 1
     },
     "biggest_upset_win": {
-      "match_id": "M492",
-      "matchday": "6",
-      "date": "25.11.2026 20:55",
-      "opponent_toornament_id": "2590351879733934079",
-      "opponent_name": "RUB Goats Aqua",
-      "win_probability": 0.35938,
-      "score": "3:0"
+      "match_id": "ROW_691",
+      "matchday": "8",
+      "date": "09.12.2026 20:00",
+      "opponent_toornament_id": "2590371840929994751",
+      "opponent_name": "DG Strix",
+      "win_probability": 0.30936,
+      "score": "3:2"
     }
   },
   "2585145856863547391": {
@@ -936,13 +960,13 @@
     "abbreviation": "LESCC",
     "league": "2. Liga",
     "group": "B",
-    "actual_wins": 3,
-    "expected_wins": 4.4185,
-    "wins_over_expected": -1.4185,
+    "actual_wins": 5,
+    "expected_wins": 5.6696,
+    "wins_over_expected": -0.6696,
     "upset_wins": 0,
     "upset_losses": 2,
     "favorite_record": {
-      "wins": 3,
+      "wins": 5,
       "losses": 2
     },
     "underdog_record": {
@@ -957,8 +981,8 @@
     "league": "1. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 3.2686,
-    "wins_over_expected": -1.2686,
+    "expected_wins": 3.4165,
+    "wins_over_expected": -1.4165,
     "upset_wins": 0,
     "upset_losses": 0,
     "favorite_record": {
@@ -967,7 +991,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 7
+      "losses": 8
     },
     "biggest_upset_win": null
   },
@@ -976,20 +1000,28 @@
     "abbreviation": "DGA",
     "league": "2. Liga",
     "group": "A",
-    "actual_wins": 5,
-    "expected_wins": 4.5077,
-    "wins_over_expected": 0.4923,
-    "upset_wins": 0,
+    "actual_wins": 7,
+    "expected_wins": 5.1383,
+    "wins_over_expected": 1.8617,
+    "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 5,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 2,
       "losses": 1
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "ROW_686",
+      "matchday": "8",
+      "date": "09.12.2026 20:00",
+      "opponent_toornament_id": "2585138453276159999",
+      "opponent_name": "DA Purrgatory",
+      "win_probability": 0.284202,
+      "score": "3:2"
+    }
   },
   "2590385460707395583": {
     "team_name": "BeK Flotten Sprotten",
@@ -1017,13 +1049,13 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 4,
-    "expected_wins": 3.4784,
-    "wins_over_expected": 0.5216,
+    "expected_wins": 4.7331,
+    "wins_over_expected": -0.7331,
     "upset_wins": 2,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 2,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 2,
@@ -1044,13 +1076,13 @@
     "abbreviation": "MH",
     "league": "2. Liga",
     "group": "A",
-    "actual_wins": 3,
-    "expected_wins": 3.0476,
-    "wins_over_expected": -0.0476,
+    "actual_wins": 5,
+    "expected_wins": 4.2716,
+    "wins_over_expected": 0.7284,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 1,
+      "wins": 3,
       "losses": 1
     },
     "underdog_record": {
@@ -1073,13 +1105,13 @@
     "league": "1. Liga",
     "group": "N",
     "actual_wins": 7,
-    "expected_wins": 6.0873,
-    "wins_over_expected": 0.9127,
+    "expected_wins": 6.6351,
+    "wins_over_expected": 0.3649,
     "upset_wins": 0,
-    "upset_losses": 0,
+    "upset_losses": 1,
     "favorite_record": {
       "wins": 7,
-      "losses": 0
+      "losses": 1
     },
     "underdog_record": {
       "wins": 0,
@@ -1092,20 +1124,28 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "actual_wins": 7,
-    "expected_wins": 5.9604,
-    "wins_over_expected": 1.0396,
-    "upset_wins": 0,
+    "actual_wins": 8,
+    "expected_wins": 6.4125,
+    "wins_over_expected": 1.5875,
+    "upset_wins": 1,
     "upset_losses": 0,
     "favorite_record": {
       "wins": 7,
       "losses": 0
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 1,
       "losses": 0
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "M406",
+      "matchday": "8",
+      "date": "09.12.2026 21:40",
+      "opponent_toornament_id": "2585108322625959935",
+      "opponent_name": "Hamburger Delfine",
+      "win_probability": 0.452135,
+      "score": "3:1"
+    }
   },
   "2590295683919237119": {
     "team_name": "T\u00dc Wyvern",
@@ -1113,13 +1153,13 @@
     "league": "1. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 2.4788,
-    "wins_over_expected": -0.4788,
+    "expected_wins": 2.998,
+    "wins_over_expected": -0.998,
     "upset_wins": 1,
-    "upset_losses": 1,
+    "upset_losses": 2,
     "favorite_record": {
       "wins": 1,
-      "losses": 1
+      "losses": 2
     },
     "underdog_record": {
       "wins": 1,
@@ -1140,13 +1180,13 @@
     "abbreviation": "WUE",
     "league": "1. Liga",
     "group": "N",
-    "actual_wins": 3,
-    "expected_wins": 3.5328,
-    "wins_over_expected": -0.5328,
+    "actual_wins": 4,
+    "expected_wins": 4.3849,
+    "wins_over_expected": -0.3849,
     "upset_wins": 0,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 3,
+      "wins": 4,
       "losses": 1
     },
     "underdog_record": {
@@ -1160,20 +1200,28 @@
     "abbreviation": "404",
     "league": "1. Liga",
     "group": "N",
-    "actual_wins": 1,
-    "expected_wins": 2.3914,
-    "wins_over_expected": -1.3914,
-    "upset_wins": 0,
+    "actual_wins": 2,
+    "expected_wins": 2.8722,
+    "wins_over_expected": -0.8722,
+    "upset_wins": 1,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 1,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 0,
+      "wins": 1,
       "losses": 5
     },
-    "biggest_upset_win": null
+    "biggest_upset_win": {
+      "match_id": "M409",
+      "matchday": "8",
+      "date": "10.12.2026 23:40",
+      "opponent_toornament_id": "2590295683919237119",
+      "opponent_name": "T\u00dc Wyvern",
+      "win_probability": 0.480826,
+      "score": "3:1"
+    }
   },
   "2585130224314968063": {
     "team_name": "HGI Amber",
@@ -1181,8 +1229,8 @@
     "league": "1. Liga",
     "group": "N",
     "actual_wins": 3,
-    "expected_wins": 3.5332,
-    "wins_over_expected": -0.5332,
+    "expected_wins": 3.7567,
+    "wins_over_expected": -0.7567,
     "upset_wins": 1,
     "upset_losses": 1,
     "favorite_record": {
@@ -1191,7 +1239,7 @@
     },
     "underdog_record": {
       "wins": 1,
-      "losses": 3
+      "losses": 4
     },
     "biggest_upset_win": {
       "match_id": "M389",
@@ -1208,13 +1256,13 @@
     "abbreviation": "KITE",
     "league": "1. Liga",
     "group": "N",
-    "actual_wins": 5,
-    "expected_wins": 2.9748,
-    "wins_over_expected": 2.0252,
+    "actual_wins": 6,
+    "expected_wins": 3.8629,
+    "wins_over_expected": 2.1371,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
-      "wins": 3,
+      "wins": 4,
       "losses": 0
     },
     "underdog_record": {
@@ -1236,13 +1284,13 @@
     "abbreviation": "UEB",
     "league": "1. Liga",
     "group": "N",
-    "actual_wins": 5,
-    "expected_wins": 4.302,
-    "wins_over_expected": 0.698,
+    "actual_wins": 6,
+    "expected_wins": 5.0785,
+    "wins_over_expected": 0.9215,
     "upset_wins": 0,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 5,
+      "wins": 6,
       "losses": 1
     },
     "underdog_record": {
@@ -1257,13 +1305,13 @@
     "league": "2. Liga",
     "group": "B",
     "actual_wins": 9,
-    "expected_wins": 7.2232,
-    "wins_over_expected": 1.7768,
+    "expected_wins": 8.5926,
+    "wins_over_expected": 0.4074,
     "upset_wins": 1,
-    "upset_losses": 1,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 8,
-      "losses": 1
+      "losses": 3
     },
     "underdog_record": {
       "wins": 1,
@@ -1312,13 +1360,13 @@
     "abbreviation": "ECFS",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 9,
-    "expected_wins": 6.817,
-    "wins_over_expected": 2.183,
+    "actual_wins": 10,
+    "expected_wins": 7.4051,
+    "wins_over_expected": 2.5949,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
-      "wins": 7,
+      "wins": 8,
       "losses": 0
     },
     "underdog_record": {
@@ -1340,13 +1388,13 @@
     "abbreviation": "RUBGN\u00d6",
     "league": "2. Liga",
     "group": "A",
-    "actual_wins": 4,
-    "expected_wins": 4.0786,
-    "wins_over_expected": -0.0786,
+    "actual_wins": 6,
+    "expected_wins": 5.3138,
+    "wins_over_expected": 0.6862,
     "upset_wins": 2,
     "upset_losses": 2,
     "favorite_record": {
-      "wins": 2,
+      "wins": 4,
       "losses": 2
     },
     "underdog_record": {
@@ -1369,8 +1417,8 @@
     "league": "2. Liga",
     "group": "A",
     "actual_wins": 5,
-    "expected_wins": 5.1956,
-    "wins_over_expected": -0.1956,
+    "expected_wins": 5.9445,
+    "wins_over_expected": -0.9445,
     "upset_wins": 2,
     "upset_losses": 3,
     "favorite_record": {
@@ -1379,7 +1427,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 0
+      "losses": 2
     },
     "biggest_upset_win": {
       "match_id": "M420",
@@ -1396,17 +1444,17 @@
     "abbreviation": "DAMD",
     "league": "3. Liga",
     "group": "A",
-    "actual_wins": 1,
-    "expected_wins": 4.4333,
-    "wins_over_expected": -3.4333,
-    "upset_wins": 1,
+    "actual_wins": 2,
+    "expected_wins": 4.9014,
+    "wins_over_expected": -2.9014,
+    "upset_wins": 2,
     "upset_losses": 3,
     "favorite_record": {
       "wins": 0,
       "losses": 3
     },
     "underdog_record": {
-      "wins": 1,
+      "wins": 2,
       "losses": 7
     },
     "biggest_upset_win": {
@@ -1425,8 +1473,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 4,
-    "expected_wins": 4.0534,
-    "wins_over_expected": -0.0534,
+    "expected_wins": 4.2123,
+    "wins_over_expected": -0.2123,
     "upset_wins": 3,
     "upset_losses": 2,
     "favorite_record": {
@@ -1435,7 +1483,7 @@
     },
     "underdog_record": {
       "wins": 3,
-      "losses": 2
+      "losses": 3
     },
     "biggest_upset_win": {
       "match_id": "M545",
@@ -1453,8 +1501,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 0,
-    "expected_wins": 3.2896,
-    "wins_over_expected": -3.2896,
+    "expected_wins": 3.5633,
+    "wins_over_expected": -3.5633,
     "upset_wins": 0,
     "upset_losses": 2,
     "favorite_record": {
@@ -1463,7 +1511,7 @@
     },
     "underdog_record": {
       "wins": 0,
-      "losses": 6
+      "losses": 7
     },
     "biggest_upset_win": null
   },
@@ -1472,13 +1520,13 @@
     "abbreviation": "T\u00dcV",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 7,
-    "expected_wins": 6.1748,
-    "wins_over_expected": 0.8252,
+    "actual_wins": 8,
+    "expected_wins": 6.8383,
+    "wins_over_expected": 1.1617,
     "upset_wins": 2,
     "upset_losses": 2,
     "favorite_record": {
-      "wins": 5,
+      "wins": 6,
       "losses": 2
     },
     "underdog_record": {
@@ -1500,13 +1548,13 @@
     "abbreviation": "DAWP",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 5,
-    "expected_wins": 5.8281,
-    "wins_over_expected": -0.8281,
+    "actual_wins": 6,
+    "expected_wins": 6.6093,
+    "wins_over_expected": -0.6093,
     "upset_wins": 1,
     "upset_losses": 4,
     "favorite_record": {
-      "wins": 4,
+      "wins": 5,
       "losses": 4
     },
     "underdog_record": {
@@ -1529,8 +1577,8 @@
     "league": "3. Liga",
     "group": "B",
     "actual_wins": 7,
-    "expected_wins": 6.2061,
-    "wins_over_expected": 0.7939,
+    "expected_wins": 6.618,
+    "wins_over_expected": 0.382,
     "upset_wins": 1,
     "upset_losses": 1,
     "favorite_record": {
@@ -1539,7 +1587,7 @@
     },
     "underdog_record": {
       "wins": 1,
-      "losses": 0
+      "losses": 1
     },
     "biggest_upset_win": {
       "match_id": "M026",
@@ -1557,8 +1605,8 @@
     "league": "3. Liga",
     "group": "A",
     "actual_wins": 3,
-    "expected_wins": 2.136,
-    "wins_over_expected": 0.864,
+    "expected_wins": 2.9931,
+    "wins_over_expected": 0.0069,
     "upset_wins": 2,
     "upset_losses": 0,
     "favorite_record": {
@@ -1567,7 +1615,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 4
+      "losses": 6
     },
     "biggest_upset_win": {
       "match_id": "M473",
@@ -1584,27 +1632,27 @@
     "abbreviation": "KITRR",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 3,
-    "expected_wins": 3.0925,
-    "wins_over_expected": -0.0925,
-    "upset_wins": 1,
+    "actual_wins": 4,
+    "expected_wins": 3.4008,
+    "wins_over_expected": 0.5992,
+    "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
       "wins": 2,
       "losses": 1
     },
     "underdog_record": {
-      "wins": 1,
+      "wins": 2,
       "losses": 2
     },
     "biggest_upset_win": {
-      "match_id": "M599",
-      "matchday": "5",
-      "date": "22.11.2026 22:06",
-      "opponent_toornament_id": "2590378248028102655",
-      "opponent_name": "DA Meowfia",
-      "win_probability": 0.473614,
-      "score": "3:0"
+      "match_id": "M640",
+      "matchday": "8",
+      "date": "09.12.2026 22:37",
+      "opponent_toornament_id": "2590346092841084927",
+      "opponent_name": "BeK F\u00f6rdeschwimmer",
+      "win_probability": 0.308309,
+      "score": "3:1"
     }
   },
   "2590397889941094399": {
@@ -1613,13 +1661,13 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 2,
-    "expected_wins": 2.7873,
-    "wins_over_expected": -0.7873,
+    "expected_wins": 3.2896,
+    "wins_over_expected": -1.2896,
     "upset_wins": 0,
-    "upset_losses": 0,
+    "upset_losses": 1,
     "favorite_record": {
       "wins": 2,
-      "losses": 0
+      "losses": 1
     },
     "underdog_record": {
       "wins": 0,
@@ -1661,8 +1709,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 5,
-    "expected_wins": 4.0724,
-    "wins_over_expected": 0.9276,
+    "expected_wins": 4.4089,
+    "wins_over_expected": 0.5911,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
@@ -1671,7 +1719,7 @@
     },
     "underdog_record": {
       "wins": 2,
-      "losses": 1
+      "losses": 2
     },
     "biggest_upset_win": {
       "match_id": "M619",
@@ -1689,8 +1737,8 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 3,
-    "expected_wins": 3.2386,
-    "wins_over_expected": -0.2386,
+    "expected_wins": 3.5677,
+    "wins_over_expected": -0.5677,
     "upset_wins": 1,
     "upset_losses": 2,
     "favorite_record": {
@@ -1699,7 +1747,7 @@
     },
     "underdog_record": {
       "wins": 1,
-      "losses": 1
+      "losses": 2
     },
     "biggest_upset_win": {
       "match_id": "M568",
@@ -1717,13 +1765,13 @@
     "league": "4. Liga",
     "group": "N",
     "actual_wins": 5,
-    "expected_wins": 4.2021,
-    "wins_over_expected": 0.7979,
+    "expected_wins": 4.9593,
+    "wins_over_expected": 0.0407,
     "upset_wins": 1,
-    "upset_losses": 2,
+    "upset_losses": 3,
     "favorite_record": {
       "wins": 4,
-      "losses": 2
+      "losses": 3
     },
     "underdog_record": {
       "wins": 1,
@@ -1744,13 +1792,13 @@
     "abbreviation": "UKGKP",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 3,
-    "expected_wins": 2.3192,
-    "wins_over_expected": 0.6808,
+    "actual_wins": 4,
+    "expected_wins": 2.9901,
+    "wins_over_expected": 1.0099,
     "upset_wins": 2,
     "upset_losses": 1,
     "favorite_record": {
-      "wins": 1,
+      "wins": 2,
       "losses": 1
     },
     "underdog_record": {
@@ -1772,13 +1820,13 @@
     "abbreviation": "OVGU",
     "league": "4. Liga",
     "group": "N",
-    "actual_wins": 4,
-    "expected_wins": 4.6589,
-    "wins_over_expected": -0.6589,
+    "actual_wins": 5,
+    "expected_wins": 5.4301,
+    "wins_over_expected": -0.4301,
     "upset_wins": 0,
     "upset_losses": 2,
     "favorite_record": {
-      "wins": 4,
+      "wins": 5,
       "losses": 2
     },
     "underdog_record": {

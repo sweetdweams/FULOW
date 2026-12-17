@@ -1,6 +1,9 @@
+# 1.2.17-b -- 17.12.2026
+- Datenaktualisierung
+
 # 1.2.16-b -- 13.12.2026
 - Datenaktualisierung & MD9 Predictions
-# 1.2.16.2-b
+# 1.2.16.1-b
 - Hinweis für fehlende Matches eines Spieltags beim Performance Rating zugefügt
 - Startseite zeigt pro Spieltag jetzt sechs Matches, nicht sechs Matches insgesamt
 - Statusanzeige für Matches zugefügt

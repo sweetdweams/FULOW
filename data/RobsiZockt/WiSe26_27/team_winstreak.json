@@ -17,13 +17,15 @@
     "abbreviation": "HSKS",
     "league": "3. Liga",
     "group": "B",
-    "longest_winstreak": 4,
-    "current_winstreak": 4,
+    "longest_winstreak": 6,
+    "current_winstreak": 6,
     "longest_streak_matchdays": [
       "4",
       "5",
       "6",
-      "7"
+      "7",
+      "8",
+      "8"
     ]
   },
   "2592997859432607743": {
@@ -32,7 +34,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 0,
+    "current_winstreak": 1,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -45,7 +47,7 @@
     "league": "3. Liga",
     "group": "B",
     "longest_winstreak": 7,
-    "current_winstreak": 1,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "0",
       "0",
@@ -62,7 +64,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 0,
+    "current_winstreak": 1,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -96,13 +98,26 @@
       "6"
     ]
   },
+  "2590957478285658111": {
+    "team_name": "HSMW Esports Medics",
+    "abbreviation": "HSMWM",
+    "league": "2. Liga",
+    "group": "B",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "7",
+      "8",
+      "8"
+    ]
+  },
   "2590351879733934079": {
     "team_name": "RUB Goats Aqua",
     "abbreviation": "RUBGA",
     "league": "3. Liga",
     "group": "A",
     "longest_winstreak": 3,
-    "current_winstreak": 1,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -114,12 +129,14 @@
     "abbreviation": "AIXAH",
     "league": "3. Liga",
     "group": "A",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
     "longest_streak_matchdays": [
       "5",
       "6",
-      "7"
+      "7",
+      "8",
+      "8"
     ]
   },
   "2590363675853115391": {
@@ -127,12 +144,13 @@
     "abbreviation": "THM",
     "league": "4. Liga",
     "group": "N",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 4,
+    "current_winstreak": 4,
     "longest_streak_matchdays": [
-      "1",
-      "2",
-      "3"
+      "5",
+      "6",
+      "7",
+      "8"
     ]
   },
   "2590340016575748095": {
@@ -140,8 +158,8 @@
     "abbreviation": "RUBG",
     "league": "2. Liga",
     "group": "B",
-    "longest_winstreak": 7,
-    "current_winstreak": 7,
+    "longest_winstreak": 9,
+    "current_winstreak": 9,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -149,7 +167,9 @@
       "4",
       "5",
       "6",
-      "7"
+      "7",
+      "8",
+      "8"
     ]
   },
   "2586525734124064767": {
@@ -171,7 +191,7 @@
     "league": "2. Liga",
     "group": "A",
     "longest_winstreak": 5,
-    "current_winstreak": 5,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -185,12 +205,14 @@
     "abbreviation": "DGC",
     "league": "3. Liga",
     "group": "A",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
     "longest_streak_matchdays": [
       "5",
       "6",
-      "7"
+      "7",
+      "8",
+      "8"
     ]
   },
   "2585145856863547391": {
@@ -199,7 +221,7 @@
     "league": "2. Liga",
     "group": "B",
     "longest_winstreak": 3,
-    "current_winstreak": 0,
+    "current_winstreak": 2,
     "longest_streak_matchdays": [
       "4",
       "5",
@@ -212,7 +234,7 @@
     "league": "2. Liga",
     "group": "A",
     "longest_winstreak": 5,
-    "current_winstreak": 0,
+    "current_winstreak": 2,
     "longest_streak_matchdays": [
       "2",
       "3",
@@ -227,11 +249,24 @@
     "league": "3. Liga",
     "group": "B",
     "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "5",
       "6",
       "7"
+    ]
+  },
+  "2590379344771510271": {
+    "team_name": "Mainhardt",
+    "abbreviation": "MH",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "7",
+      "8",
+      "8"
     ]
   },
   "2585108322625959935": {
@@ -240,7 +275,7 @@
     "league": "1. Liga",
     "group": "N",
     "longest_winstreak": 7,
-    "current_winstreak": 7,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -256,8 +291,8 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 7,
-    "current_winstreak": 7,
+    "longest_winstreak": 8,
+    "current_winstreak": 8,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -265,7 +300,21 @@
       "4",
       "5",
       "6",
-      "7"
+      "7",
+      "8"
+    ]
+  },
+  "2590310476602314751": {
+    "team_name": "WUE X-Rays",
+    "abbreviation": "WUE",
+    "league": "1. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "6",
+      "7",
+      "8"
     ]
   },
   "2585128015468699647": {
@@ -273,12 +322,13 @@
     "abbreviation": "KITE",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 4,
+    "current_winstreak": 4,
     "longest_streak_matchdays": [
       "5",
       "6",
-      "7"
+      "7",
+      "8"
     ]
   },
   "2590296913800220671": {
@@ -287,7 +337,7 @@
     "league": "1. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 1,
+    "current_winstreak": 2,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -300,7 +350,7 @@
     "league": "2. Liga",
     "group": "B",
     "longest_winstreak": 5,
-    "current_winstreak": 5,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -314,8 +364,8 @@
     "abbreviation": "ECFS",
     "league": "3. Liga",
     "group": "A",
-    "longest_winstreak": 9,
-    "current_winstreak": 9,
+    "longest_winstreak": 10,
+    "current_winstreak": 10,
     "longest_streak_matchdays": [
       "0",
       "0",
@@ -325,7 +375,21 @@
       "4",
       "5",
       "6",
-      "7"
+      "7",
+      "8"
+    ]
+  },
+  "2590392939621117951": {
+    "team_name": "RUB Goats N\u00f6 LG",
+    "abbreviation": "RUBGN\u00d6",
+    "league": "2. Liga",
+    "group": "A",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "7",
+      "8",
+      "8"
     ]
   },
   "2590958711318716415": {
@@ -347,7 +411,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 6,
-    "current_winstreak": 0,
+    "current_winstreak": 1,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -355,6 +419,19 @@
       "4",
       "5",
       "6"
+    ]
+  },
+  "2590381236360687615": {
+    "team_name": "DA Wasted Pawtential",
+    "abbreviation": "DAWP",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "6",
+      "7",
+      "8"
     ]
   },
   "2590401095831134207": {
@@ -393,12 +470,13 @@
     "abbreviation": "OVGU",
     "league": "4. Liga",
     "group": "N",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 4,
+    "current_winstreak": 4,
     "longest_streak_matchdays": [
       "5",
       "6",
-      "7"
+      "7",
+      "8"
     ]
   }
 }
