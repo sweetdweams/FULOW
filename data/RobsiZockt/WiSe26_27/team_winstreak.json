@@ -5,7 +5,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 1,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -28,13 +28,26 @@
       "8"
     ]
   },
+  "2592369415724564479": {
+    "team_name": "Ilmenauer T.E.E.",
+    "abbreviation": "TEE",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "7",
+      "8",
+      "9"
+    ]
+  },
   "2592997859432607743": {
     "team_name": "KIT SC Bober",
     "abbreviation": "KITB",
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 1,
+    "current_winstreak": 2,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -64,7 +77,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 1,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -90,12 +103,13 @@
     "abbreviation": "KITKAT",
     "league": "4. Liga",
     "group": "N",
-    "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "longest_winstreak": 4,
+    "current_winstreak": 4,
     "longest_streak_matchdays": [
       "4",
       "5",
-      "6"
+      "6",
+      "9"
     ]
   },
   "2590957478285658111": {
@@ -145,7 +159,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 4,
-    "current_winstreak": 4,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "5",
       "6",
@@ -275,7 +289,7 @@
     "league": "1. Liga",
     "group": "N",
     "longest_winstreak": 7,
-    "current_winstreak": 0,
+    "current_winstreak": 1,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -291,8 +305,8 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 8,
-    "current_winstreak": 8,
+    "longest_winstreak": 9,
+    "current_winstreak": 9,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -301,7 +315,8 @@
       "5",
       "6",
       "7",
-      "8"
+      "8",
+      "9"
     ]
   },
   "2590310476602314751": {
@@ -310,7 +325,7 @@
     "league": "1. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "6",
       "7",
@@ -322,13 +337,14 @@
     "abbreviation": "KITE",
     "league": "1. Liga",
     "group": "N",
-    "longest_winstreak": 4,
-    "current_winstreak": 4,
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
     "longest_streak_matchdays": [
       "5",
       "6",
       "7",
-      "8"
+      "8",
+      "9"
     ]
   },
   "2590296913800220671": {
@@ -337,7 +353,7 @@
     "league": "1. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 2,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "3",
       "4",
@@ -411,7 +427,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 6,
-    "current_winstreak": 1,
+    "current_winstreak": 2,
     "longest_streak_matchdays": [
       "1",
       "2",
@@ -427,7 +443,7 @@
     "league": "4. Liga",
     "group": "N",
     "longest_winstreak": 3,
-    "current_winstreak": 3,
+    "current_winstreak": 0,
     "longest_streak_matchdays": [
       "6",
       "7",
@@ -451,6 +467,19 @@
       "6"
     ]
   },
+  "2590358203097108479": {
+    "team_name": "KIT SC Ragebait Raudis",
+    "abbreviation": "KITRR",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "7",
+      "8",
+      "9"
+    ]
+  },
   "2590366953442781183": {
     "team_name": "OSGG Pink DinOS",
     "abbreviation": "OSGG",
@@ -465,18 +494,32 @@
       "4"
     ]
   },
+  "2590397154150111231": {
+    "team_name": "UKGarKeinPlan",
+    "abbreviation": "UKGKP",
+    "league": "4. Liga",
+    "group": "N",
+    "longest_winstreak": 3,
+    "current_winstreak": 3,
+    "longest_streak_matchdays": [
+      "5",
+      "8",
+      "9"
+    ]
+  },
   "2590956252586708991": {
     "team_name": "OVGU Esports",
     "abbreviation": "OVGU",
     "league": "4. Liga",
     "group": "N",
-    "longest_winstreak": 4,
-    "current_winstreak": 4,
+    "longest_winstreak": 5,
+    "current_winstreak": 5,
     "longest_streak_matchdays": [
       "5",
       "6",
       "7",
-      "8"
+      "8",
+      "9"
     ]
   }
 }

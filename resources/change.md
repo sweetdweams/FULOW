@@ -1,3 +1,6 @@
+# 1.2.18-b -- 18.12.2026
+- Datenaktualisierung & Relegations Prediction
+
 # 1.2.17-b -- 17.12.2026
 - Datenaktualisierung
 

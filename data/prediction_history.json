@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:34:01+00:00",
+  "generated_at": "2026-12-18T09:01:57+00:00",
   "crosszone_history": [
     {
       "key": "Season SoSe26|0",
@@ -642,6 +642,34 @@
           "label": "3. Liga \u2194 4. Liga",
           "rating": 1029.2547,
           "sigma": 87.8799
+        }
+      ]
+    },
+    {
+      "key": "Season WiSe26/27|9",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "date": "18.12.2026 00:29",
+      "phase": "regular_season",
+      "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (9)",
+      "zones": [
+        {
+          "id": "1_2",
+          "label": "1. Liga \u2194 2. Liga",
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        {
+          "id": "2_3",
+          "label": "2. Liga \u2194 3. Liga",
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        {
+          "id": "3_4",
+          "label": "3. Liga \u2194 4. Liga",
+          "rating": 1034.9816,
+          "sigma": 87.8562
         }
       ]
     }
@@ -23760,7 +23788,20 @@
       "correct": true,
       "actual_winner_id": "T027",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M414",
@@ -23780,7 +23821,20 @@
       "correct": true,
       "actual_winner_id": "T055",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M651",
@@ -23800,7 +23854,20 @@
       "correct": true,
       "actual_winner_id": "T081",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M411",
@@ -23820,7 +23887,20 @@
       "correct": false,
       "actual_winner_id": "T057",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M412",
@@ -23840,7 +23920,20 @@
       "correct": true,
       "actual_winner_id": "T063",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M649",
@@ -23860,7 +23953,20 @@
       "correct": false,
       "actual_winner_id": "T005",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M650",
@@ -23880,7 +23986,20 @@
       "correct": false,
       "actual_winner_id": "T085",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M413",
@@ -23900,7 +24019,20 @@
       "correct": true,
       "actual_winner_id": "T061",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M652",
@@ -23920,7 +24052,20 @@
       "correct": false,
       "actual_winner_id": "T010",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M654",
@@ -23940,7 +24085,20 @@
       "correct": true,
       "actual_winner_id": "T086",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M655",
@@ -23960,7 +24118,20 @@
       "correct": true,
       "actual_winner_id": "T078",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M657",
@@ -23980,7 +24151,20 @@
       "correct": true,
       "actual_winner_id": "T016",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M659",
@@ -24000,7 +24184,20 @@
       "correct": true,
       "actual_winner_id": "T015",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M660",
@@ -24020,7 +24217,20 @@
       "correct": true,
       "actual_winner_id": "T080",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M648",
@@ -24040,7 +24250,20 @@
       "correct": true,
       "actual_winner_id": "T074",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M658",
@@ -24060,7 +24283,20 @@
       "correct": true,
       "actual_winner_id": "T084",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M661",
@@ -24080,7 +24316,20 @@
       "correct": true,
       "actual_winner_id": "T009",
       "is_forfeit": false,
-      "crossover_zones": {}
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     },
     {
       "match_id": "M662",
@@ -24099,6 +24348,105 @@
       "confidence": 0.743439,
       "correct": true,
       "actual_winner_id": "T082",
+      "is_forfeit": true,
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
+    },
+    {
+      "match_id": "M653",
+      "date": "17.12.2026 23:48",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "phase": "Regular Season",
+      "team_a_id": "T012",
+      "team_b_id": "T020",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "ESUG PlatParty",
+      "team_b": "Purrfect Aim",
+      "probability_a": 0.642744,
+      "probability_b": 0.357256,
+      "confidence": 0.656318,
+      "correct": false,
+      "actual_winner_id": "T020",
+      "is_forfeit": false,
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
+    },
+    {
+      "match_id": "M415",
+      "date": "18.12.2026 00:29",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "phase": "Regular Season",
+      "team_a_id": "T064",
+      "team_b_id": "T056",
+      "score_a": 1,
+      "score_b": 3,
+      "team_a": "UEBertrieben gutaussehend",
+      "team_b": "DG Infinite",
+      "probability_a": 0.193174,
+      "probability_b": 0.806826,
+      "confidence": 0.777667,
+      "correct": true,
+      "actual_winner_id": "T056",
+      "is_forfeit": false,
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
+    },
+    {
+      "match_id": "M683",
+      "date": "18.12.2026 00:36",
+      "season": "Season WiSe26/27",
+      "matchday": "14",
+      "phase": "Relegation",
+      "team_a_id": "T051",
+      "team_b_id": "T067",
+      "score_a": 0,
+      "score_b": 3,
+      "team_a": "BeK Flotten Sprotten",
+      "team_b": "1. ECF SendHelpAgain",
+      "probability_a": 0.443985,
+      "probability_b": 0.556015,
+      "confidence": 0.480213,
+      "correct": true,
+      "actual_winner_id": "T067",
       "is_forfeit": true,
       "crossover_zones": {}
     }

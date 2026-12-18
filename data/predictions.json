@@ -1,44 +1,405 @@
 {
-  "generated_at": "2026-12-17T08:34:01+00:00",
-  "matchday": 9,
+  "generated_at": "2026-12-18T09:01:57+00:00",
+  "matchday": 14,
   "predictions": [
     {
-      "match_id": "M415",
-      "date": "16.12.2026 20:00",
+      "match_id": "M668",
+      "date": "13.01.2027 20:00",
       "season": "Season WiSe26/27",
-      "league": "1. Liga",
-      "phase": "Regular Season",
-      "matchday": "9",
+      "league": "relegation 2/1. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
       "team_a": {
-        "id": "T064",
-        "name": "UEBertrieben gutaussehend"
+        "id": "T057",
+        "name": "T\u00dc Wyvern"
       },
       "team_b": {
-        "id": "T056",
-        "name": "DG Infinite"
+        "id": "T065",
+        "name": "DA Purrgatory"
       },
-      "probability_a": 0.193174,
-      "probability_b": 0.806826,
-      "confidence": 0.777667
+      "probability_a": 0.699581,
+      "probability_b": 0.300419,
+      "confidence": 0.635586
     },
     {
-      "match_id": "M653",
-      "date": "16.12.2026 20:00",
+      "match_id": "M669",
+      "date": "13.01.2027 20:00",
       "season": "Season WiSe26/27",
-      "league": "4. Liga",
-      "phase": "Regular Season",
-      "matchday": "9",
+      "league": "relegation 2/1. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
       "team_a": {
-        "id": "T012",
-        "name": "ESUG PlatParty"
+        "id": "T049",
+        "name": "HSK Centauri"
+      },
+      "team_b": {
+        "id": "T039",
+        "name": "RUB Goats"
+      },
+      "probability_a": 0.204695,
+      "probability_b": 0.795305,
+      "confidence": 0.785086
+    },
+    {
+      "match_id": "M670",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 2/1. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T061",
+        "name": "404 Average Cake Enjoyer"
+      },
+      "team_b": {
+        "id": "T050",
+        "name": "DG Athena"
+      },
+      "probability_a": 0.799142,
+      "probability_b": 0.200858,
+      "confidence": 0.712637
+    },
+    {
+      "match_id": "M671",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 2/1. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T040",
+        "name": "DG Elysium"
+      },
+      "team_b": {
+        "id": "T041",
+        "name": "LUnatics Ludwigshafen"
+      },
+      "probability_a": 0.42622,
+      "probability_b": 0.57378,
+      "confidence": 0.54494
+    },
+    {
+      "match_id": "M682",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T043",
+        "name": "KIT SC White Lotus"
+      },
+      "team_b": {
+        "id": "T053",
+        "name": "bUDSweiser"
+      },
+      "probability_a": 0.799021,
+      "probability_b": 0.200979,
+      "confidence": 0.739516
+    },
+    {
+      "match_id": "M684",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T026",
+        "name": "Bielefeld Sapphire"
+      },
+      "team_b": {
+        "id": "T003",
+        "name": "HSK Satyrus"
+      },
+      "probability_a": 0.315434,
+      "probability_b": 0.684566,
+      "confidence": 0.699525
+    },
+    {
+      "match_id": "M685",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T028",
+        "name": "HSMW Esports Medics"
+      },
+      "team_b": {
+        "id": "T018",
+        "name": "DG Strix"
+      },
+      "probability_a": 0.485084,
+      "probability_b": 0.514916,
+      "confidence": 0.435154
+    },
+    {
+      "match_id": "M686",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T032",
+        "name": "Mogontiacum"
+      },
+      "team_b": {
+        "id": "T029",
+        "name": "LES GOOO"
+      },
+      "probability_a": 0.780995,
+      "probability_b": 0.219005,
+      "confidence": 0.761169
+    },
+    {
+      "match_id": "M687",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T066",
+        "name": "clUEHless"
+      },
+      "team_b": {
+        "id": "T076",
+        "name": "UKG Runaway"
+      },
+      "probability_a": 0.587385,
+      "probability_b": 0.412615,
+      "confidence": 0.457551
+    },
+    {
+      "match_id": "M688",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T054",
+        "name": "Mainhardt"
+      },
+      "team_b": {
+        "id": "T034",
+        "name": "RUB Goats Aqua"
+      },
+      "probability_a": 0.788848,
+      "probability_b": 0.211152,
+      "confidence": 0.760011
+    },
+    {
+      "match_id": "M689",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 3/2. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T024",
+        "name": "UKG Fehler"
+      },
+      "team_b": {
+        "id": "T046",
+        "name": "DG Chronos"
+      },
+      "probability_a": 0.532354,
+      "probability_b": 0.467646,
+      "confidence": 0.489418
+    },
+    {
+      "match_id": "M702",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T001",
+        "name": "Berlin Makaken"
       },
       "team_b": {
         "id": "T020",
         "name": "Purrfect Aim"
       },
-      "probability_a": 0.642744,
-      "probability_b": 0.357256,
-      "confidence": 0.656318
+      "probability_a": 0.804814,
+      "probability_b": 0.195186,
+      "confidence": 0.762469
+    },
+    {
+      "match_id": "M703",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T030",
+        "name": "Haiground"
+      },
+      "team_b": {
+        "id": "T074",
+        "name": "T\u00dc V\u00ed\u00f0\u00f3pnir"
+      },
+      "probability_a": 0.202207,
+      "probability_b": 0.797793,
+      "confidence": 0.759525
+    },
+    {
+      "match_id": "M704",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T023",
+        "name": "RUB Goats Venom"
+      },
+      "team_b": {
+        "id": "T081",
+        "name": "DA Katerstrophe"
+      },
+      "probability_a": 0.598828,
+      "probability_b": 0.401172,
+      "confidence": 0.554758
+    },
+    {
+      "match_id": "M705",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T033",
+        "name": "ESUG L\u00fcckenf\u00fcller"
+      },
+      "team_b": {
+        "id": "T085",
+        "name": "OVGU Esports"
+      },
+      "probability_a": 0.344377,
+      "probability_b": 0.655623,
+      "confidence": 0.594178
+    },
+    {
+      "match_id": "M706",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T077",
+        "name": "LUNA Void Veterans"
+      },
+      "team_b": {
+        "id": "T010",
+        "name": "KIT SC Bober"
+      },
+      "probability_a": 0.621729,
+      "probability_b": 0.378271,
+      "confidence": 0.622991
+    },
+    {
+      "match_id": "M707",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T071",
+        "name": "DA Meowntain Dew"
+      },
+      "team_b": {
+        "id": "T038",
+        "name": "THM Knights"
+      },
+      "probability_a": 0.239556,
+      "probability_b": 0.760444,
+      "confidence": 0.745277
+    },
+    {
+      "match_id": "M708",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T036",
+        "name": "AIX Au Huur"
+      },
+      "team_b": {
+        "id": "T002",
+        "name": "HsGL Pumas"
+      },
+      "probability_a": 0.825399,
+      "probability_b": 0.174601,
+      "confidence": 0.776535
+    },
+    {
+      "match_id": "M709",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "relegation 4/3. Liga",
+      "phase": "Relegation",
+      "matchday": "14",
+      "team_a": {
+        "id": "T006",
+        "name": "PBE Mondhasen"
+      },
+      "team_b": {
+        "id": "T005",
+        "name": "Ilmenauer T.E.E."
+      },
+      "probability_a": 0.540599,
+      "probability_b": 0.459401,
+      "confidence": 0.50528
+    },
+    {
+      "match_id": "M663",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "playoffs_1. Liga",
+      "phase": "Playoffs",
+      "matchday": "14",
+      "team_a": {
+        "id": "T064",
+        "name": "UEBertrieben gutaussehend"
+      },
+      "team_b": {
+        "id": "T059",
+        "name": "WUE X-Rays"
+      },
+      "probability_a": 0.585401,
+      "probability_b": 0.414599,
+      "confidence": 0.662121
+    },
+    {
+      "match_id": "M664",
+      "date": "13.01.2027 20:00",
+      "season": "Season WiSe26/27",
+      "league": "playoffs_1. Liga",
+      "phase": "Playoffs",
+      "matchday": "14",
+      "team_a": {
+        "id": "T063",
+        "name": "KIT SC Eclipse"
+      },
+      "team_b": {
+        "id": "T062",
+        "name": "HGI Amber"
+      },
+      "probability_a": 0.843114,
+      "probability_b": 0.156886,
+      "confidence": 0.829142
     }
   ]
 }

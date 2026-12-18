@@ -58,7 +58,7 @@
     "abbreviation": "HsGLP",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 988.76,
+    "current_rating": 965.06,
     "history": [
       {
         "matchday": "1",
@@ -99,6 +99,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 988.76
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 965.06
       }
     ]
   },
@@ -161,7 +166,7 @@
     "abbreviation": "TEE",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 913.82,
+    "current_rating": 982.96,
     "history": [
       {
         "matchday": "1",
@@ -202,6 +207,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 913.82
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 982.96
       }
     ]
   },
@@ -259,7 +269,7 @@
     "abbreviation": "DGL",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 683.74,
+    "current_rating": 652.75,
     "history": [
       {
         "matchday": "1",
@@ -300,6 +310,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 683.74
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 652.75
       }
     ]
   },
@@ -308,7 +323,7 @@
     "abbreviation": "IsUEH",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 491.21,
+    "current_rating": 482.83,
     "history": [
       {
         "matchday": "0",
@@ -354,6 +369,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 491.21
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 482.83
       }
     ]
   },
@@ -362,7 +382,7 @@
     "abbreviation": "BWD",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 414.35,
+    "current_rating": 511.3,
     "history": [
       {
         "matchday": "1",
@@ -403,6 +423,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 414.35
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 511.3
       }
     ]
   },
@@ -411,7 +436,7 @@
     "abbreviation": "KITB",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 926.86,
+    "current_rating": 981.43,
     "history": [
       {
         "matchday": "1",
@@ -452,6 +477,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 926.86
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 981.43
       }
     ]
   },
@@ -460,7 +490,7 @@
     "abbreviation": "ESUGPP",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 956.05,
+    "current_rating": 891.57,
     "history": [
       {
         "matchday": "1",
@@ -501,6 +531,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 956.05
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 891.57
       }
     ]
   },
@@ -509,7 +544,7 @@
     "abbreviation": "UKGS",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": -29.33,
+    "current_rating": -65.46,
     "history": [
       {
         "matchday": "1",
@@ -550,6 +585,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": -29.33
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": -65.46
       }
     ]
   },
@@ -558,7 +598,7 @@
     "abbreviation": "HN",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 579.86,
+    "current_rating": 539.84,
     "history": [
       {
         "matchday": "1",
@@ -599,6 +639,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 579.86
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 539.84
       }
     ]
   },
@@ -607,7 +652,7 @@
     "abbreviation": "LESLL",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 537.82,
+    "current_rating": 562.07,
     "history": [
       {
         "matchday": "1",
@@ -648,6 +693,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 537.82
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 562.07
       }
     ]
   },
@@ -656,7 +706,7 @@
     "abbreviation": "BeKF\u00d6",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 565.61,
+    "current_rating": 592.9,
     "history": [
       {
         "matchday": "1",
@@ -697,6 +747,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 565.61
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 592.9
       }
     ]
   },
@@ -705,7 +760,7 @@
     "abbreviation": "LUNV",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 420.54,
+    "current_rating": 381.48,
     "history": [
       {
         "matchday": "1",
@@ -746,6 +801,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 420.54
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 381.48
       }
     ]
   },
@@ -808,7 +868,7 @@
     "abbreviation": "KITSP",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 657.26,
+    "current_rating": 628.19,
     "history": [
       {
         "matchday": "1",
@@ -849,6 +909,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 657.26
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 628.19
       }
     ]
   },
@@ -857,7 +922,7 @@
     "abbreviation": "PURR",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 798.07,
+    "current_rating": 848.19,
     "history": [
       {
         "matchday": "0",
@@ -903,6 +968,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 798.07
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 848.19
       }
     ]
   },
@@ -911,7 +981,7 @@
     "abbreviation": "BUW",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 467.17,
+    "current_rating": 412.22,
     "history": [
       {
         "matchday": "1",
@@ -952,6 +1022,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 467.17
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 412.22
       }
     ]
   },
@@ -1166,7 +1241,7 @@
     "abbreviation": "KITKAT",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 931.63,
+    "current_rating": 958.96,
     "history": [
       {
         "matchday": "0",
@@ -1212,6 +1287,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 931.63
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 958.96
       }
     ]
   },
@@ -1583,7 +1663,7 @@
     "abbreviation": "THM",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 1265.83,
+    "current_rating": 1199.03,
     "history": [
       {
         "matchday": "1",
@@ -1624,6 +1704,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 1265.83
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 1199.03
       }
     ]
   },
@@ -1681,7 +1766,7 @@
     "abbreviation": "DGE",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2364.12,
+    "current_rating": 2355.31,
     "history": [
       {
         "matchday": "0",
@@ -1727,6 +1812,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2364.12
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2355.31
       }
     ]
   },
@@ -1936,7 +2026,7 @@
     "abbreviation": "HSKC",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2313.47,
+    "current_rating": 2313.09,
     "history": [
       {
         "matchday": "0",
@@ -1982,6 +2072,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2313.47
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2313.09
       }
     ]
   },
@@ -2186,7 +2281,7 @@
     "abbreviation": "HD",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 3391.97,
+    "current_rating": 3378.82,
     "history": [
       {
         "matchday": "1",
@@ -2227,6 +2322,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 3391.97
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 3378.82
       }
     ]
   },
@@ -2235,7 +2335,7 @@
     "abbreviation": "DGI",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 3492.58,
+    "current_rating": 3495.97,
     "history": [
       {
         "matchday": "1",
@@ -2276,6 +2376,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 3492.58
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 3495.97
       }
     ]
   },
@@ -2284,7 +2389,7 @@
     "abbreviation": "T\u00dcW",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2529.51,
+    "current_rating": 2597.77,
     "history": [
       {
         "matchday": "1",
@@ -2325,6 +2430,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2529.51
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2597.77
       }
     ]
   },
@@ -2333,7 +2443,7 @@
     "abbreviation": "WUE",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2846.93,
+    "current_rating": 2781.95,
     "history": [
       {
         "matchday": "1",
@@ -2374,6 +2484,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2846.93
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2781.95
       }
     ]
   },
@@ -2382,7 +2497,7 @@
     "abbreviation": "404",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2655.52,
+    "current_rating": 2686.44,
     "history": [
       {
         "matchday": "1",
@@ -2423,6 +2538,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2655.52
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2686.44
       }
     ]
   },
@@ -2431,7 +2551,7 @@
     "abbreviation": "HGI",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2605.54,
+    "current_rating": 2603.45,
     "history": [
       {
         "matchday": "1",
@@ -2472,6 +2592,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2605.54
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2603.45
       }
     ]
   },
@@ -2480,7 +2605,7 @@
     "abbreviation": "KITE",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 3050.8,
+    "current_rating": 3052.01,
     "history": [
       {
         "matchday": "1",
@@ -2521,6 +2646,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 3050.8
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 3052.01
       }
     ]
   },
@@ -2529,7 +2659,7 @@
     "abbreviation": "UEB",
     "league": "1. Liga",
     "group": "N",
-    "current_rating": 2976.1,
+    "current_rating": 2969.7,
     "history": [
       {
         "matchday": "1",
@@ -2570,6 +2700,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 2976.1
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 2969.7
       }
     ]
   },
@@ -2902,7 +3037,7 @@
     "abbreviation": "MsM",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 922.22,
+    "current_rating": 879.66,
     "history": [
       {
         "matchday": "0",
@@ -2948,6 +3083,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 922.22
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 879.66
       }
     ]
   },
@@ -2956,7 +3096,7 @@
     "abbreviation": "AIXC9",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 278.32,
+    "current_rating": 263.96,
     "history": [
       {
         "matchday": "0",
@@ -3002,6 +3142,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 278.32
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 263.96
       }
     ]
   },
@@ -3010,7 +3155,7 @@
     "abbreviation": "T\u00dcV",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 1268.32,
+    "current_rating": 1278.47,
     "history": [
       {
         "matchday": "0",
@@ -3056,6 +3201,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 1268.32
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 1278.47
       }
     ]
   },
@@ -3064,7 +3214,7 @@
     "abbreviation": "DAWP",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 856.92,
+    "current_rating": 844.85,
     "history": [
       {
         "matchday": "0",
@@ -3110,6 +3260,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 856.92
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 844.85
       }
     ]
   },
@@ -3221,7 +3376,7 @@
     "abbreviation": "KITRR",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 666.92,
+    "current_rating": 708.43,
     "history": [
       {
         "matchday": "1",
@@ -3262,6 +3417,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 666.92
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 708.43
       }
     ]
   },
@@ -3270,7 +3430,7 @@
     "abbreviation": "UKGGGG",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 378.46,
+    "current_rating": 341.68,
     "history": [
       {
         "matchday": "1",
@@ -3311,6 +3471,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 378.46
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 341.68
       }
     ]
   },
@@ -3319,7 +3484,7 @@
     "abbreviation": "DAM",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 460.11,
+    "current_rating": 495.27,
     "history": [
       {
         "matchday": "1",
@@ -3360,6 +3525,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 460.11
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 495.27
       }
     ]
   },
@@ -3368,7 +3538,7 @@
     "abbreviation": "DAK",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 1133.32,
+    "current_rating": 1145.24,
     "history": [
       {
         "matchday": "1",
@@ -3409,6 +3579,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 1133.32
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 1145.24
       }
     ]
   },
@@ -3458,6 +3633,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 560.6
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 560.6
       }
     ]
   },
@@ -3466,7 +3646,7 @@
     "abbreviation": "OSGG",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 1020.75,
+    "current_rating": 959.11,
     "history": [
       {
         "matchday": "1",
@@ -3507,6 +3687,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 1020.75
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 959.11
       }
     ]
   },
@@ -3515,7 +3700,7 @@
     "abbreviation": "UKGKP",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 791.01,
+    "current_rating": 806.95,
     "history": [
       {
         "matchday": "1",
@@ -3556,6 +3741,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 791.01
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 806.95
       }
     ]
   },
@@ -3564,7 +3754,7 @@
     "abbreviation": "OVGU",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 927.05,
+    "current_rating": 997.35,
     "history": [
       {
         "matchday": "1",
@@ -3605,6 +3795,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 927.05
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 997.35
       }
     ]
   },
@@ -3613,7 +3808,7 @@
     "abbreviation": "HSMWQ",
     "league": "4. Liga",
     "group": "N",
-    "current_rating": 778.69,
+    "current_rating": 817.5,
     "history": [
       {
         "matchday": "1",
@@ -3654,6 +3849,11 @@
         "matchday": "8",
         "date": "13.12.2026 20:16",
         "rating": 778.69
+      },
+      {
+        "matchday": "9",
+        "date": "18.12.2026 00:29",
+        "rating": 817.5
       }
     ]
   }

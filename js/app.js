@@ -1,4 +1,4 @@
-/* Webseite version = 1.2.16.1-b */
+/* Webseite version = 1.2.17-b */
 import { FIREBASE_CONFIG, isFirebaseConfigured } from './firebase-config.js';
 
 const { page } = document.body.dataset;

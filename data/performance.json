@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-17T08:34:01+00:00",
+  "generated_at": "2026-12-18T09:01:57+00:00",
   "season": "Season WiSe26/27",
   "available_seasons": [
     "Season SoSe26",
     "Season WiSe26/27"
   ],
   "evaluation_start": "22.04.2026",
-  "evaluation_end": "16.12.2026 23:35",
-  "predictions": 697,
-  "accuracy": 0.66571,
-  "log_loss": 0.59261,
-  "brier_score": 0.205311,
-  "calibration_error": 0.070127,
-  "runtime_seconds": 3.76,
-  "runtime_display": "3,76 Sekunden",
-  "runtime_generated_at": "2026-12-17T08:34:02+00:00",
+  "evaluation_end": "18.12.2026 00:29",
+  "predictions": 699,
+  "accuracy": 0.665236,
+  "log_loss": 0.592694,
+  "brier_score": 0.205368,
+  "calibration_error": 0.069284,
+  "runtime_seconds": 3.6,
+  "runtime_display": "3,60 Sekunden",
+  "runtime_generated_at": "2026-12-18T09:01:58+00:00",
   "periods": [
     {
       "id": "all_time",
       "label": "All Time",
       "season": null,
       "evaluation_start": "22.04.2026",
-      "evaluation_end": "16.12.2026 23:35",
-      "predictions": 697,
-      "accuracy": 0.66571,
-      "log_loss": 0.59261,
-      "brier_score": 0.205311,
-      "calibration_error": 0.070127
+      "evaluation_end": "18.12.2026 00:29",
+      "predictions": 699,
+      "accuracy": 0.665236,
+      "log_loss": 0.592694,
+      "brier_score": 0.205368,
+      "calibration_error": 0.069284
     },
     {
       "id": "last_20",
       "label": "Last 20",
       "season": null,
-      "evaluation_start": "09.12.2026 20:00",
-      "evaluation_end": "16.12.2026 23:35",
+      "evaluation_start": "10.12.2026 20:00",
+      "evaluation_end": "18.12.2026 00:29",
       "predictions": 20,
       "accuracy": 0.7,
-      "log_loss": 0.586966,
-      "brier_score": 0.205349,
-      "calibration_error": 0.253409
+      "log_loss": 0.569611,
+      "brier_score": 0.198027,
+      "calibration_error": 0.241928
     },
     {
       "id": "last_50",
       "label": "Last 50",
       "season": null,
       "evaluation_start": "07.12.2026 20:00",
-      "evaluation_end": "16.12.2026 23:35",
+      "evaluation_end": "18.12.2026 00:29",
       "predictions": 50,
-      "accuracy": 0.66,
-      "log_loss": 0.603122,
-      "brier_score": 0.210235,
-      "calibration_error": 0.11553
+      "accuracy": 0.64,
+      "log_loss": 0.61974,
+      "brier_score": 0.217807,
+      "calibration_error": 0.1309
     },
     {
       "id": "season_Season SoSe26",
@@ -69,12 +69,12 @@
       "label": "Season WiSe26/27",
       "season": "Season WiSe26/27",
       "evaluation_start": "11.10.2026 14:38",
-      "evaluation_end": "16.12.2026 23:35",
-      "predictions": 329,
-      "accuracy": 0.668693,
-      "log_loss": 0.610242,
-      "brier_score": 0.211306,
-      "calibration_error": 0.050016
+      "evaluation_end": "18.12.2026 00:29",
+      "predictions": 331,
+      "accuracy": 0.667674,
+      "log_loss": 0.610313,
+      "brier_score": 0.21139,
+      "calibration_error": 0.047189
     }
   ],
   "matchday_history": [
@@ -2369,6 +2369,122 @@
           "sigma": 87.8799
         }
       }
+    },
+    {
+      "key": "Season WiSe26/27|9",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "date": "18.12.2026 00:29",
+      "phase": "Regular Season",
+      "phase_label": "Regul\u00e4re Saison \u00b7 Tag (9)",
+      "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (9)",
+      "predictions": 699,
+      "accuracy": 0.665236,
+      "log_loss": 0.592694,
+      "brier_score": 0.205368,
+      "calibration_error": 0.069284,
+      "modes": {
+        "cumulative": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "22.04.2026",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 699,
+          "accuracy": 0.665236,
+          "log_loss": 0.592694,
+          "brier_score": 0.205368,
+          "calibration_error": 0.069284
+        },
+        "season_cumulative": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "11.10.2026 14:38",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 331,
+          "accuracy": 0.667674,
+          "log_loss": 0.610313,
+          "brier_score": 0.21139,
+          "calibration_error": 0.047189
+        },
+        "discrete": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "15.12.2026 00:05",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 19,
+          "accuracy": 0.736842,
+          "log_loss": 0.550117,
+          "brier_score": 0.188906,
+          "calibration_error": 0.222589
+        },
+        "moving_average": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "17.11.2026 02:16",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 160,
+          "accuracy": 0.69375,
+          "log_loss": 0.573038,
+          "brier_score": 0.196855,
+          "calibration_error": 0.061886
+        }
+      },
+      "weights": {
+        "direct": 0.190077,
+        "common_opponent": 0.188054,
+        "logic": 0.36388,
+        "form": 0.257988
+      },
+      "weights_by_system": {
+        "Ligen 1\u20133": {
+          "direct": 0.190077,
+          "common_opponent": 0.188054,
+          "logic": 0.36388,
+          "form": 0.257988
+        },
+        "4. Liga": {
+          "direct": 0.283211,
+          "common_opponent": 0.144675,
+          "logic": 0.326427,
+          "form": 0.245686
+        },
+        "1. Liga": {
+          "direct": 0.078486,
+          "common_opponent": 0.237757,
+          "logic": 0.368437,
+          "form": 0.315321
+        },
+        "2. Liga": {
+          "direct": 0.286226,
+          "common_opponent": 0.177679,
+          "logic": 0.345863,
+          "form": 0.190232
+        },
+        "3. Liga": {
+          "direct": 0.283042,
+          "common_opponent": 0.21245,
+          "logic": 0.235655,
+          "form": 0.268853
+        }
+      },
+      "crossover_zones": {
+        "1_2": {
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        "2_3": {
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        "3_4": {
+          "rating": 1034.9816,
+          "sigma": 87.8562
+        }
+      }
     }
   ],
   "history": [
@@ -4313,6 +4429,108 @@
           "form": 0.237241
         }
       }
+    },
+    {
+      "key": "Season WiSe26/27|9",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "date": "18.12.2026 00:29",
+      "phase": "Regular Season",
+      "phase_label": "Regul\u00e4re Saison \u00b7 Tag (9)",
+      "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (9)",
+      "predictions": 699,
+      "accuracy": 0.665236,
+      "log_loss": 0.592694,
+      "brier_score": 0.205368,
+      "calibration_error": 0.069284,
+      "modes": {
+        "cumulative": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "22.04.2026",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 699,
+          "accuracy": 0.665236,
+          "log_loss": 0.592694,
+          "brier_score": 0.205368,
+          "calibration_error": 0.069284
+        },
+        "season_cumulative": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "11.10.2026 14:38",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 331,
+          "accuracy": 0.667674,
+          "log_loss": 0.610313,
+          "brier_score": 0.21139,
+          "calibration_error": 0.047189
+        },
+        "discrete": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "15.12.2026 00:05",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 19,
+          "accuracy": 0.736842,
+          "log_loss": 0.550117,
+          "brier_score": 0.188906,
+          "calibration_error": 0.222589
+        },
+        "moving_average": {
+          "id": "history",
+          "label": "History",
+          "season": null,
+          "evaluation_start": "17.11.2026 02:16",
+          "evaluation_end": "18.12.2026 00:29",
+          "predictions": 160,
+          "accuracy": 0.69375,
+          "log_loss": 0.573038,
+          "brier_score": 0.196855,
+          "calibration_error": 0.061886
+        }
+      },
+      "weights": {
+        "direct": 0.190077,
+        "common_opponent": 0.188054,
+        "logic": 0.36388,
+        "form": 0.257988
+      },
+      "weights_by_system": {
+        "Ligen 1\u20133": {
+          "direct": 0.190077,
+          "common_opponent": 0.188054,
+          "logic": 0.36388,
+          "form": 0.257988
+        },
+        "4. Liga": {
+          "direct": 0.283211,
+          "common_opponent": 0.144675,
+          "logic": 0.326427,
+          "form": 0.245686
+        },
+        "1. Liga": {
+          "direct": 0.078486,
+          "common_opponent": 0.237757,
+          "logic": 0.368437,
+          "form": 0.315321
+        },
+        "2. Liga": {
+          "direct": 0.286226,
+          "common_opponent": 0.177679,
+          "logic": 0.345863,
+          "form": 0.190232
+        },
+        "3. Liga": {
+          "direct": 0.283042,
+          "common_opponent": 0.21245,
+          "logic": 0.235655,
+          "form": 0.268853
+        }
+      }
     }
   ],
   "crosszones": [
@@ -4957,6 +5175,34 @@
           "label": "3. Liga \u2194 4. Liga",
           "rating": 1029.2547,
           "sigma": 87.8799
+        }
+      ]
+    },
+    {
+      "key": "Season WiSe26/27|9",
+      "season": "Season WiSe26/27",
+      "matchday": "9",
+      "date": "18.12.2026 00:29",
+      "phase": "regular_season",
+      "label": "Season WiSe26/27 \u00b7 Regul\u00e4re Saison \u00b7 Tag (9)",
+      "zones": [
+        {
+          "id": "1_2",
+          "label": "1. Liga \u2194 2. Liga",
+          "rating": 2432.0003,
+          "sigma": 152.5971
+        },
+        {
+          "id": "2_3",
+          "label": "2. Liga \u2194 3. Liga",
+          "rating": 1597.8905,
+          "sigma": 103.3516
+        },
+        {
+          "id": "3_4",
+          "label": "3. Liga \u2194 4. Liga",
+          "rating": 1034.9816,
+          "sigma": 87.8562
         }
       ]
     }
